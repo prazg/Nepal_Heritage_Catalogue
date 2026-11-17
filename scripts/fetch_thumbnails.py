@@ -33,7 +33,16 @@ THUMBS.mkdir(parents=True, exist_ok=True)
 MAX_SIDE = 480
 UA = {"User-Agent": "nepal-heritage-abroad/1.0 (non-commercial research catalogue; thumbnails of open-licence images)"}
 
-SELF_HOST = {"Metropolitan Museum of Art", "Cleveland Museum of Art", "Wellcome Collection", "Art Institute of Chicago", "Los Angeles County Museum of Art"}
+SELF_HOST = {
+    "Metropolitan Museum of Art",
+    "Cleveland Museum of Art",
+    "Wellcome Collection",
+    "Art Institute of Chicago",
+    "Los Angeles County Museum of Art",
+    "Minneapolis Institute of Art",
+    "Yale University Art Gallery",
+    "Rijksmuseum",
+}
 WELLCOME_OK = ("Public Domain Mark", "CC0", "Attribution 4.0 International (CC BY 4.0)")
 
 
@@ -68,11 +77,13 @@ def fetch(o):
         return o["id"], f"error {type(e).__name__}"
 
 
-objects = json.load(open(ROOT / "data" / "objects.json"))
-for extra in ("smithsonian_objects.json", "lacma_objects.json"):
+with open(ROOT / "data" / "objects.json", encoding="utf-8") as _f:
+    objects = json.load(_f)
+for extra in ("smithsonian_objects.json", "lacma_objects.json", "mia_objects.json", "yale_objects.json", "rijksmuseum_objects.json"):
     pth = ROOT / "data" / extra
     if pth.exists():
-        objects += json.load(open(pth))
+        with open(pth, encoding="utf-8") as _ef:
+            objects += json.load(_ef)
 todo = [o for o in objects if eligible(o)]
 SOURCE_COUNTS = counts([o["id"] for o in todo])
 aic = [o for o in todo if o["source"] == "Art Institute of Chicago"]
@@ -102,7 +113,8 @@ for i, o in enumerate(aic, 1):
     time.sleep(1.0)
 
 have = {p.stem: p.relative_to(ROOT).as_posix() for p in THUMBS.rglob("*.jpg")}
-json.dump(have, open(ROOT / "data" / "thumbs.json", "w"), indent=0, sort_keys=True)
+with open(ROOT / "data" / "thumbs.json", "w", encoding="utf-8") as _f:
+    json.dump(have, _f, indent=0, sort_keys=True)
 biggest = max((len(list(d.rglob("*.jpg"))), d.name) for d in THUMBS.iterdir() if d.is_dir())
 print(f"largest thumbnail folder: {biggest[1]} ({biggest[0]} files)")
 from collections import Counter

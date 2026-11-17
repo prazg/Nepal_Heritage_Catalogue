@@ -25,8 +25,25 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Ensure index exists
-        run: test -f index.html
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate catalogue data & run tests
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 scripts/validate_data.py
+
+      - name: Stage lean production site (_site)
+        run: |
+          mkdir -p _site/data
+          cp index.html llms.txt _site/
+          cp -r assets images _site/
+          for f in data.js all_objects.json objects.csv curated.json catalogue_summary.json provenance_report.json; do
+            cp "data/$f" "_site/data/$f"
+          done
+          du -sh _site _site/data _site/images
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -34,7 +51,7 @@ jobs:
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment

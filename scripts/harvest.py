@@ -11,6 +11,9 @@ Run:    python3 scripts/harvest.py
 import json, time, re, sys, pathlib, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from common import century_bucket, read_json, write_json
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
@@ -39,26 +42,6 @@ def clean(s, n=600):
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "…"
 
 
-def ordinal(n):
-    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
-
-
-def century_bucket(date_text):
-    """Very rough bucketing for the filter UI. Returns e.g. '12th c.' or 'Undated'."""
-    if not date_text:
-        return "Undated"
-    t = str(date_text).lower()
-    m = re.search(r"(\d{1,2})(st|nd|rd|th)\s*(century|c\b|cent)", t)
-    if m:
-        return ordinal(int(m.group(1))) + " c."
-    m = re.search(r"\b(\d{3,4})s?\b", t)
-    if m:
-        y = int(m.group(1))
-        if 100 <= y <= 2100:
-            return ordinal(y // 100 + 1) + " c."
-    return "Undated"
-
-
 objects = []
 
 # ---------------------------------------------------------------- Art Institute of Chicago (CC0 data)
@@ -69,7 +52,7 @@ body = json.dumps({"query": {"bool": {"should": [{"match_phrase": {"place_of_ori
                               "artwork_type_title", "credit_line", "main_reference_number",
                               "provenance_text", "image_id", "is_public_domain", "thumbnail"]}).encode()
 aic = get("https://api.artic.edu/api/v1/artworks/search", data=body)
-json.dump(aic, open(RAW / "aic.json", "w"), indent=1)
+write_json(RAW / "aic.json", aic)
 for a in (aic or {}).get("data", []):
     objects.append({
         "source": "Art Institute of Chicago", "country": "USA", "id": f"aic-{a['id']}",
@@ -106,12 +89,12 @@ with ThreadPoolExecutor(4) as ex:
             "openImage": bool(d.get("isPublicDomain")), "url": d.get("objectURL") or "",
             "dataLicence": "CC0 (Open Access)" if d.get("isPublicDomain") else "Metadata via API; image rights reserved",
             "matchBasis": "geoLocation=Nepal" + ("" if "nepal" in geo.lower() else " (Nepal not in culture/country field — check)")})
-json.dump(met_raw, open(RAW / "met.json", "w"), indent=1)
+write_json(RAW / "met.json", met_raw)
 
 # ---------------------------------------------------------------- Cleveland Museum of Art (CC0 open access)
 print("Cleveland …")
 cma = get("https://openaccess-api.clevelandart.org/api/artworks/?culture=Nepal&limit=1000")
-json.dump(cma, open(RAW / "cleveland.json", "w"), indent=1)
+write_json(RAW / "cleveland.json", cma)
 for a in (cma or {}).get("data", []):
     cultures = " ".join(a.get("culture") or [])
     if "nepal" not in cultures.lower():
@@ -159,7 +142,7 @@ with ThreadPoolExecutor(6) as ex:
             "url": f"https://collections.vam.ac.uk/item/{rec['systemNumber']}/",
             "dataLicence": "V&A API — check V&A terms before reuse",
             "matchBasis": "place name Nepal (" + ("primary place" if "nepal" in (rec.get("_primaryPlace") or "").lower() else "secondary/associated place — check") + ")"})
-json.dump(va_full, open(RAW / "vam.json", "w"), indent=1)
+write_json(RAW / "vam.json", va_full)
 
 # ---------------------------------------------------------------- Wellcome Collection
 print("Wellcome …")
@@ -170,7 +153,7 @@ while url:
         break
     wc_recs += r.get("results", [])
     url = r.get("nextPage")
-json.dump(wc_recs, open(RAW / "wellcome.json", "w"), indent=1)
+write_json(RAW / "wellcome.json", wc_recs)
 for w in wc_recs:
     places = [p.get("label", "") for pe in (w.get("production") or []) for p in (pe.get("places") or [])]
     dates = [d.get("label", "") for pe in (w.get("production") or []) for d in (pe.get("dates") or [])]
@@ -191,8 +174,13 @@ for w in wc_recs:
 # Set the key in your shell, never in this file:  export HARVARD_API_KEY=...
 import os
 HKEY = os.environ.get("HARVARD_API_KEY")
+hv_records = []
 if not HKEY:
-    print("Harvard … skipped (set HARVARD_API_KEY to include)")
+    if (RAW / "harvard.json").exists():
+        print("Harvard … using cached data/raw/harvard.json (set HARVARD_API_KEY to re-query live)")
+        hv_records = read_json(RAW / "harvard.json")
+    else:
+        print("Harvard … skipped (set HARVARD_API_KEY to include)")
 else:
     print("Harvard …")
     hv = {}
@@ -212,21 +200,24 @@ else:
             if page >= r["info"]["pages"]:
                 break
             page += 1
-    json.dump(list(hv.values()), open(RAW / "harvard.json", "w"), indent=1)
-    for rec in hv.values():
-        img = rec.get("primaryimageurl") or ""
-        objects.append({
-            "source": "Harvard Art Museums", "country": "USA", "id": f"ham-{rec['id']}",
-            "title": rec.get("title") or "Untitled", "date": rec.get("dated") or rec.get("century") or "",
-            "type": rec.get("classification") or "", "medium": rec.get("medium") or "",
-            "place": rec.get("culture") or "", "accession": rec.get("objectnumber") or "",
-            "credit": rec.get("creditline") or "", "provenance": clean(rec.get("provenance"), 900),
-            # imagepermissionlevel 0 is taken to mean the image may be shown; verify against Harvard's API docs
-            "image": (img + "?width=400") if img and rec.get("imagepermissionlevel") == 0 else "",
-            "openImage": rec.get("imagepermissionlevel") == 0 and bool(img),
-            "url": rec.get("url") or "",
-            "dataLicence": "Harvard Art Museums API — check Harvard API terms before reuse",
-            "matchBasis": " + ".join(sorted(set("place Nepal" if "place" in m else "culture Nepalese" for m in rec["_matched"])))})
+    hv_records = list(hv.values())
+    write_json(RAW / "harvard.json", hv_records)
+
+for rec in hv_records:
+    img = rec.get("primaryimageurl") or ""
+    matched = rec.get("_matched") or ["place=2035424"]
+    objects.append({
+        "source": "Harvard Art Museums", "country": "USA", "id": f"ham-{rec['id']}",
+        "title": rec.get("title") or "Untitled", "date": rec.get("dated") or rec.get("century") or "",
+        "type": rec.get("classification") or "", "medium": rec.get("medium") or "",
+        "place": rec.get("culture") or "", "accession": rec.get("objectnumber") or "",
+        "credit": rec.get("creditline") or "", "provenance": clean(rec.get("provenance"), 900),
+        # imagepermissionlevel 0 is taken to mean the image may be shown; verify against Harvard's API docs
+        "image": (img + "?width=400") if img and rec.get("imagepermissionlevel") == 0 else "",
+        "openImage": rec.get("imagepermissionlevel") == 0 and bool(img),
+        "url": rec.get("url") or "",
+        "dataLicence": "Harvard Art Museums API — check Harvard API terms before reuse",
+        "matchBasis": " + ".join(sorted(set("place Nepal" if "place" in m else "culture Nepalese" for m in matched)))})
 
 NEPAL_TERMS = re.compile(r"nepal|nipal|kathmandu|katmandu|patan|bhaktapur|lalitpur|gurkha|gorkha|newar|sherpa|licchavi|malla", re.I)
 for o in objects:
@@ -237,10 +228,9 @@ for o in objects:
 # log Met IDs that the search index returned but whose object records 404
 met_ok = {str(d["objectID"]) for d in met_raw}
 missing = [i for i in ids if str(i) not in met_ok]
-json.dump({"harvested": time.strftime("%Y-%m-%d"), "met_ids_returned_404": missing},
-          open(ROOT / "data" / "harvest_log.json", "w"), indent=1)
+write_json(ROOT / "data" / "harvest_log.json", {"harvested": time.strftime("%Y-%m-%d"), "met_ids_returned_404": missing})
 
-json.dump(objects, open(ROOT / "data" / "objects.json", "w"), indent=1, ensure_ascii=False)
+write_json(ROOT / "data" / "objects.json", objects)
 from collections import Counter
 print(Counter(o["source"] for o in objects))
 print("total", len(objects))

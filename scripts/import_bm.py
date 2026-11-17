@@ -38,7 +38,8 @@ def join(*parts, sep="; "):
     return sep.join(p for p in (x.strip() for x in parts if x) if p)
 
 
-rows = list(csv.DictReader(open(src, encoding="utf-8-sig", newline="")))
+with open(src, encoding="utf-8-sig", newline="") as _srcf:
+    rows = list(csv.DictReader(_srcf))
 official = "Dept" in rows[0]
 out, seen = [], {}
 for r in rows:
@@ -81,7 +82,8 @@ for r in rows:
                 "strength": "strong" if strong else "weak"})
     out.append(rec)
 
-json.dump(out, open(ROOT / "data" / "bm_objects.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "bm_objects.json", "w", encoding="utf-8") as _f:
+    json.dump(out, _f, indent=1, ensure_ascii=False)
 from collections import Counter
 print(f"{len(out)} records from {'official export' if official else 'console export'}; "
       f"{Counter(o['strength'] for o in out)}; with image {sum(bool(o['image']) for o in out)}; "

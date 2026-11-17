@@ -1,0 +1,52 @@
+name: Refresh Open Museum APIs
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run once a month on the 1st at 04:00 UTC to check open APIs for new/deaccessioned records
+    - cron: "0 4 1 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Query open collection APIs
+        env:
+          HARVARD_API_KEY: ${{ secrets.HARVARD_API_KEY }}
+        run: |
+          python3 scripts/harvest.py
+          python3 scripts/harvest_mia.py
+          python3 scripts/harvest_rijksmuseum.py
+          python3 scripts/harvest_wikidata.py
+          python3 scripts/harvest_lacma.py
+          python3 scripts/harvest_rubin.py
+
+      - name: Rebuild bundles & validate
+        run: |
+          python3 scripts/build_data.py
+          python3 scripts/validate_data.py
+          python3 -m unittest discover -s tests -v
+
+      - name: Open Pull Request if catalogue records changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore(data): automated open-API catalogue refresh"
+          title: "Automated open-API catalogue refresh"
+          body: |
+            Automated monthly refresh of open museum APIs (`harvest.py`, `harvest_mia.py`, `harvest_rijksmuseum.py`, `harvest_wikidata.py`, `harvest_lacma.py`, `harvest_rubin.py`), followed by `build_data.py` and `validate_data.py`.
+
+            Review `data/catalogue_summary.json`, `data/harvest_log.json` (for newly 404/deaccessioned IDs), and `data/provenance_report.json` before merging.
+          branch: automated/catalogue-refresh
+          delete-branch: true

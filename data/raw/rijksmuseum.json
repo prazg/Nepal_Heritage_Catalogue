@@ -1,0 +1,5387 @@
+[
+ {
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://id.rijksmuseum.nl/20024343",
+  "type": "HumanMadeObject",
+  "assigned_by": [
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "content": "Archives of the Chinese Art Society of America, XIX, 1965, p. 84, nr. 30."
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300404620",
+            "type": "Type"
+           }
+          ],
+          "content": "102"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301128923",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300404620",
+            "type": "Type"
+           }
+          ],
+          "content": "15"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301244084",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300404620",
+            "type": "Type"
+           }
+          ],
+          "content": "15"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301244297",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300404620",
+            "type": "Type"
+           }
+          ],
+          "content": "158"
+         },
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300445022",
+            "type": "Type"
+           }
+          ],
+          "content": "p. 145"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/30112489",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300404620",
+            "type": "Type"
+           }
+          ],
+          "content": "99"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301101813",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300445022",
+            "type": "Type"
+           }
+          ],
+          "content": "p. 262, afb. 8"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301303452",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "id": "https://id.rijksmuseum.nl/30111224",
+      "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "id": "https://id.rijksmuseum.nl/30112361",
+      "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   }
+  ],
+  "classified_as": [
+   {
+    "id": "https://id.rijksmuseum.nl/2201048",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300047090",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "sculpture"
+     },
+     {
+      "@language": "nl",
+      "@value": "beeldhouwwerk"
+     }
+    ]
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/220297",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300047090",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "figure"
+     },
+     {
+      "@language": "nl",
+      "@value": "beeld"
+     }
+    ]
+   }
+  ],
+  "dimension": [
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22011",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055644",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "height"
+       },
+       {
+        "@language": "nl",
+        "@value": "hoogte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "27.1"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22012",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055647",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "width"
+       },
+       {
+        "@language": "nl",
+        "@value": "breedte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "28.7"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/2203",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300072633",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "depth"
+       },
+       {
+        "@language": "nl",
+        "@value": "diepte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "16.2"
+   }
+  ],
+  "equivalent": [
+   {
+    "id": "http://hdl.handle.net/10934/RM0001.COLLECT.2256",
+    "type": "HumanMadeObject"
+   }
+  ],
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300312355",
+      "type": "Type"
+     },
+     {
+      "id": "https://id.rijksmuseum.nl/22015218",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "object number"
+       },
+       {
+        "@language": "nl",
+        "@value": "objectnummer"
+       }
+      ]
+     }
+    ],
+    "content": "AK-MAK-1393"
+   },
+   {
+    "id": "_:bnode0",
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417207",
+      "type": "Type"
+     }
+    ],
+    "content": "Indra | Indrani",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "id": "_:bnode1",
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417207",
+      "type": "Type"
+     }
+    ],
+    "content": "Indra | Indrani",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "id": "_:bnode2",
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300417200",
+      "type": "Type"
+     }
+    ],
+    "content": "Indra",
+    "identified_by": [
+     {
+      "id": "_:bnode3",
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300417200",
+      "type": "Type"
+     }
+    ],
+    "content": "Indra",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ],
+    "translation_of": [
+     {
+      "id": "_:bnode2",
+      "type": "Name",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300417200",
+        "type": "Type"
+       }
+      ],
+      "content": "Indra",
+      "identified_by": [
+       {
+        "id": "_:bnode3",
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300456575",
+          "type": "Type"
+         }
+        ],
+        "content": "1"
+       }
+      ],
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "made_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/22013",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300010957",
+      "type": "Material"
+     },
+     {
+      "id": "http://www.wikidata.org/entity/Q34095",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20024343"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "bronze (metal)"
+     },
+     {
+      "@language": "nl",
+      "@value": "brons"
+     }
+    ]
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/220169",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379350",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20024343"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "2"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "gilding (material)"
+     },
+     {
+      "@language": "nl",
+      "@value": "verguldsel"
+     }
+    ]
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/220544",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300133732",
+      "type": "Material"
+     },
+     {
+      "id": "http://www.wikidata.org/entity/Q83437",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20024343"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "3"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "precious stone (material)"
+     },
+     {
+      "@language": "nl",
+      "@value": "edelsteen"
+     }
+    ]
+   }
+  ],
+  "member_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/260212",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260238",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260239",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260247",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260251",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/26126",
+    "type": "Set"
+   }
+  ],
+  "produced_by": {
+   "type": "Production",
+   "part": [
+    {
+     "type": "Production",
+     "carried_out_by": [
+      {
+       "id": "https://id.rijksmuseum.nl/210640",
+       "type": "Person",
+       "equivalent": [
+        {
+         "id": "http://viaf.org/viaf/100627125",
+         "type": "Person"
+        },
+        {
+         "id": "http://vocab.getty.edu/ulan/500397994",
+         "type": "Person"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q4233718",
+         "type": "Person"
+        },
+        {
+         "id": "https://rkd.nl/artists/1984",
+         "type": "Person"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "anonymous"
+        },
+        {
+         "@language": "nl",
+         "@value": "anoniem"
+        }
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300404450",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem, Nepal",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous, Nepal",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "took_place_at": [
+      {
+       "id": "https://id.rijksmuseum.nl/23097",
+       "type": "Place",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/tgn/1000132",
+         "type": "Place"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q837",
+         "type": "Place"
+        }
+       ],
+       "notation": {
+        "@language": "nl",
+        "@value": "Nepal"
+       }
+      }
+     ]
+    }
+   ],
+   "referred_to_by": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anoniem",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anonymous",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    {
+     "id": "https://id.rijksmuseum.nl/2206822",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300053789",
+       "type": "Type"
+      },
+      {
+       "id": "http://www.wikidata.org/entity/Q1334300",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "assigned_by": [
+        {
+         "type": "AttributeAssignment",
+         "assigned": [
+          "https://id.rijksmuseum.nl/20024343"
+         ],
+         "assigned_property": "influenced_by"
+        }
+       ],
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "gild"
+      },
+      {
+       "@language": "nl",
+       "@value": "vergulden"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "1600-01-01T00:00:00Z",
+    "end_of_the_end": "1700-12-31T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "c. 1600 - c. 1700",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "ca. 1600 - ca. 1700",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Bruikleen van de Koninklijke Vereniging van Vrienden der Aziatische Kunst (aankoop met steun van het legaat Clevering, 1984)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "On loan from the Royal Asian Art Society in The Netherlands (purchase with the support of the Clevering Bequest, 1984)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435452",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "De god Indra zittend in een maharajalilasana.",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435429",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "brons, vergulding, edel- en halfedelstenen",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435429",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "bronze, gilding, precious and semi-precious stones",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "height 27.1 cm x width 28.7 cm x depth 16.2 cm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "hoogte 27,1 cm x breedte 28,7 cm x diepte 16,2 cm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300444174",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "…; from the dealer Annapurna, with support from the bequest of Mr R.P. Cleveringa, to the Vereniging van Vrienden der Aziatische Kunst, June 1984;{Note RMA.} from whom on loan to the museum, 1984",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "shows": [
+   {
+    "id": "https://id.rijksmuseum.nl/20224343",
+    "type": "VisualItem"
+   }
+  ],
+  "subject_of": [
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://iiif.micr.io/zKcrP/full/max/0/default.jpg",
+        "type": "DigitalObject"
+       }
+      ],
+      "referred_to_by": [
+       {
+        "type": "LinguisticObject",
+        "_label": "Public Domain",
+        "classified_as": [
+         {
+          "id": "https://vocab.getty.edu/aat/300460240",
+          "type": "Type"
+         }
+        ],
+        "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://www.rijksmuseum.nl/nl/collectie/object/AK-MAK-1393--6a84d39e61053f3db69002c524b6e3d8",
+        "type": "DigitalObject"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300264578",
+        "type": "Type"
+       }
+      ],
+      "format": "text/html"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417268",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300048722",
+        "type": "Type"
+       }
+      ],
+      "content": "Indra wordt in religieuze hymnen al vanaf ca. 1500 v. Chr. genoemd als een machtige god. Maar gaandeweg nam zijn betekenis af. In latere teksten, en voor huidige hindoegelovigen in India, is hij slechts een van de windstreekhoeders, die van het Oosten. In Nepal spelen Indra en zijn echtgenote Indrani nog steeds een belangrijke rol. Tijdens een jaarlijks festival worden daar afbeeldingen van Indra door de straten gedragen."
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300312075",
+        "type": "Type"
+       }
+      ],
+      "part": [
+       {
+        "type": "LinguisticObject",
+        "content": "Nepal, ca. 1600-1700 | ca. 1500-1600, verguld brons, edel- en halfedelstenen | verguld brons"
+       },
+       {
+        "id": "_:bnode0",
+        "type": "Name",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300418049",
+            "type": "Type",
+            "_label": "brief text"
+           }
+          ]
+         },
+         {
+          "id": "http://vocab.getty.edu/aat/300417207",
+          "type": "Type"
+         }
+        ],
+        "content": "Indra | Indrani",
+        "language": [
+         {
+          "id": "http://vocab.getty.edu/aat/300388256",
+          "type": "Language"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417268",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300048722",
+        "type": "Type"
+       }
+      ],
+      "content": "Indra was mentioned in religious hymns as a powerful god since about 1500 BCE. But as time went by, his significance diminished. In later texts, and for today’s Hindu believers in India, he is only one of the guardians of the cardinal directions, that of the East. Indra and his wife Indrani still play an important role in Nepal. Effigies of Indra are carried through the streets during an annual festival."
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300312075",
+        "type": "Type"
+       }
+      ],
+      "part": [
+       {
+        "type": "LinguisticObject",
+        "content": "Nepal, c. 1600-1700 | c. 1500-1600, gilded bronze, precious and semi-precious stones | gilded bronze"
+       },
+       {
+        "id": "_:bnode1",
+        "type": "Name",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300418049",
+            "type": "Type",
+            "_label": "brief text"
+           }
+          ]
+         },
+         {
+          "id": "http://vocab.getty.edu/aat/300417207",
+          "type": "Type"
+         }
+        ],
+        "content": "Indra | Indrani",
+        "language": [
+         {
+          "id": "http://vocab.getty.edu/aat/300388277",
+          "type": "Language"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "https://data.rijksmuseum.nl/20024343",
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379475",
+      "type": "Type"
+     }
+    ],
+    "subject_to": [
+     {
+      "type": "Right",
+      "classified_as": [
+       {
+        "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "type": "Type"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://id.rijksmuseum.nl/20024345",
+  "type": "HumanMadeObject",
+  "assigned_by": [
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "content": "Cat. Art ésothérique de l'Himalaya. Catalogue de la donation Lionel Fournier, Paris 1990, p. 24-25."
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "3"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300445022",
+            "type": "Type"
+           }
+          ],
+          "content": "p. 321, afb. 34"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301208536",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300445022",
+            "type": "Type"
+           }
+          ],
+          "content": "p. 55"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/30157732",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "content": "Klaas Ruitenbeek, 'Schenkingen van Maartje Draak', Aziatische Kunst 23/1 (1993), pp. 11-16 (afb. 4)."
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "content": "P. Lunsingh Scheurleer, 'De Potala-Lokeshvara van Maartje Draak', Aziatische Kunst (1990) 3, p. 6-7"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "2"
+     }
+    ]
+   }
+  ],
+  "classified_as": [
+   {
+    "id": "https://id.rijksmuseum.nl/2201048",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300047090",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "sculpture"
+     },
+     {
+      "@language": "nl",
+      "@value": "beeldhouwwerk"
+     }
+    ]
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/220297",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300047090",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "figure"
+     },
+     {
+      "@language": "nl",
+      "@value": "beeld"
+     }
+    ]
+   }
+  ],
+  "dimension": [
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22011",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055644",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "height"
+       },
+       {
+        "@language": "nl",
+        "@value": "hoogte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "41.5"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22012",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055647",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "width"
+       },
+       {
+        "@language": "nl",
+        "@value": "breedte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "10.5"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/2203",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300072633",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "depth"
+       },
+       {
+        "@language": "nl",
+        "@value": "diepte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "7"
+   }
+  ],
+  "equivalent": [
+   {
+    "id": "http://hdl.handle.net/10934/RM0001.COLLECT.2259",
+    "type": "HumanMadeObject"
+   }
+  ],
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300312355",
+      "type": "Type"
+     },
+     {
+      "id": "https://id.rijksmuseum.nl/22015218",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "object number"
+       },
+       {
+        "@language": "nl",
+        "@value": "objectnummer"
+       }
+      ]
+     }
+    ],
+    "content": "AK-MAK-1425"
+   },
+   {
+    "id": "_:bnode0",
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417207",
+      "type": "Type"
+     }
+    ],
+    "content": "Bodhisattva",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "id": "_:bnode1",
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417207",
+      "type": "Type"
+     }
+    ],
+    "content": "Bodhisattva",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300417200",
+      "type": "Type"
+     }
+    ],
+    "content": "Bodhisattva",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "made_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/22021",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300011914",
+      "type": "Material"
+     },
+     {
+      "id": "http://www.wikidata.org/entity/Q287",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20024345"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "wood (plant material)"
+     },
+     {
+      "@language": "nl",
+      "@value": "hout"
+     }
+    ]
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/220447",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300013029",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20024345"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "2"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "dye"
+     },
+     {
+      "@language": "nl",
+      "@value": "verfstof"
+     }
+    ]
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/220718",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300343596",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20024345"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "3"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "gilt paint"
+     },
+     {
+      "@language": "nl",
+      "@value": "goudverf"
+     }
+    ]
+   }
+  ],
+  "member_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/260238",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260239",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260247",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260251",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/261158",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/26126",
+    "type": "Set"
+   }
+  ],
+  "produced_by": {
+   "type": "Production",
+   "part": [
+    {
+     "type": "Production",
+     "carried_out_by": [
+      {
+       "id": "https://id.rijksmuseum.nl/210640",
+       "type": "Person",
+       "equivalent": [
+        {
+         "id": "http://viaf.org/viaf/100627125",
+         "type": "Person"
+        },
+        {
+         "id": "http://vocab.getty.edu/ulan/500397994",
+         "type": "Person"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q4233718",
+         "type": "Person"
+        },
+        {
+         "id": "https://rkd.nl/artists/1984",
+         "type": "Person"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "anonymous"
+        },
+        {
+         "@language": "nl",
+         "@value": "anoniem"
+        }
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300404450",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem, Tibet",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous, Tibet",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "took_place_at": [
+      {
+       "id": "https://id.rijksmuseum.nl/23029",
+       "type": "Place",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/tgn/7001319",
+         "type": "Place"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q17269",
+         "type": "Place"
+        }
+       ],
+       "notation": {
+        "@language": "nl",
+        "@value": "Tibet"
+       }
+      }
+     ]
+    }
+   ],
+   "referred_to_by": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anoniem",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anonymous",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "1200-01-01T00:00:00Z",
+    "end_of_the_end": "1400-12-31T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "1200 - 1400",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "1200 - 1400",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Bruikleen van de Koninklijke Vereniging van Vrienden der Aziatische Kunst (schenking Maartje Draak, 1990)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "On loan from the Royal Asian Art Society in The Netherlands (gift of Maartje Draak, 1990)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435452",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Beeld van een bodhisattva, staand in tribhanga-houding.",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "height 41.5 cm x width 10.5 cm x depth 7 cm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "hoogte 41,5 cm x breedte 10,5 cm x diepte 7 cm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300444174",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "…; the dealer Kouw, Amsterdam ?;{Note RMA.}…; donated by Prof Dr Amalia Maartje Elisabeth Draak (1907-1995), Amsterdam, to the Vereniging van Vrienden der Aziatische Kunst, 1990;{Note RMA.} from whom on loan to the museum, 1990",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "shows": [
+   {
+    "id": "https://id.rijksmuseum.nl/20224345",
+    "type": "VisualItem"
+   }
+  ],
+  "subject_of": [
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://iiif.micr.io/VVUDC/full/max/0/default.jpg",
+        "type": "DigitalObject"
+       }
+      ],
+      "referred_to_by": [
+       {
+        "type": "LinguisticObject",
+        "_label": "Public Domain",
+        "classified_as": [
+         {
+          "id": "https://vocab.getty.edu/aat/300460240",
+          "type": "Type"
+         }
+        ],
+        "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://www.rijksmuseum.nl/nl/collectie/object/AK-MAK-1425--8d81a01df6f9a22a87de2c08e098d215",
+        "type": "DigitalObject"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300264578",
+        "type": "Type"
+       }
+      ],
+      "format": "text/html"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417268",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300048722",
+        "type": "Type"
+       }
+      ],
+      "content": "In het boeddhisme is een bodhisattva een verlicht wezen. De boeddha-figuur op de kroon maakt duidelijk dat het hier gaat om Avalokitesvara. Het beeldje toont invloed uit Nepal en India, wat te zien is aan de zogeheten tribhanga-houding met drie buigingen in het lichaam, bij de hals, het middel en de knie."
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300312075",
+        "type": "Type"
+       }
+      ],
+      "part": [
+       {
+        "type": "LinguisticObject",
+        "content": "Tibet, 13de-14de eeuw, verguld hout"
+       },
+       {
+        "id": "_:bnode0",
+        "type": "Name",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300418049",
+            "type": "Type",
+            "_label": "brief text"
+           }
+          ]
+         },
+         {
+          "id": "http://vocab.getty.edu/aat/300417207",
+          "type": "Type"
+         }
+        ],
+        "content": "Bodhisattva",
+        "language": [
+         {
+          "id": "http://vocab.getty.edu/aat/300388256",
+          "type": "Language"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417268",
+      "type": "Type"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ],
+    "part": [
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300048722",
+        "type": "Type"
+       }
+      ],
+      "content": "In Buddhism a bodhisattva is an enlightened being. The buddha figure in the crown makes it clear that we are dealing with Avalokiteshvara. The figure exhibits the influence of Nepal and India, visible in the so-called tribhanga posture with three bends in the body: at the neck, waist, and knee."
+     },
+     {
+      "type": "LinguisticObject",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300312075",
+        "type": "Type"
+       }
+      ],
+      "part": [
+       {
+        "type": "LinguisticObject",
+        "content": "Tibet, 13th-14th century, gilt wood"
+       },
+       {
+        "id": "_:bnode1",
+        "type": "Name",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300404670",
+          "type": "Type",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300418049",
+            "type": "Type",
+            "_label": "brief text"
+           }
+          ]
+         },
+         {
+          "id": "http://vocab.getty.edu/aat/300417207",
+          "type": "Type"
+         }
+        ],
+        "content": "Bodhisattva",
+        "language": [
+         {
+          "id": "http://vocab.getty.edu/aat/300388277",
+          "type": "Language"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "https://data.rijksmuseum.nl/20024345",
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379475",
+      "type": "Type"
+     }
+    ],
+    "subject_to": [
+     {
+      "type": "Right",
+      "classified_as": [
+       {
+        "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "type": "Type"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://id.rijksmuseum.nl/200384665",
+  "type": "HumanMadeObject",
+  "classified_as": [
+   {
+    "id": "https://id.rijksmuseum.nl/2203344",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300028569",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "manuscript"
+     },
+     {
+      "@language": "nl",
+      "@value": "handschrift"
+     }
+    ]
+   }
+  ],
+  "dimension": [
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22011",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055644",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "height"
+       },
+       {
+        "@language": "nl",
+        "@value": "hoogte"
+       }
+      ]
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "omslag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379097",
+     "type": "MeasurementUnit"
+    },
+    "value": "315"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22012",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055647",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "width"
+       },
+       {
+        "@language": "nl",
+        "@value": "breedte"
+       }
+      ]
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "omslag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379097",
+     "type": "MeasurementUnit"
+    },
+    "value": "260"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/2203",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300072633",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "depth"
+       },
+       {
+        "@language": "nl",
+        "@value": "diepte"
+       }
+      ]
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "omslag",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379097",
+     "type": "MeasurementUnit"
+    },
+    "value": "35"
+   }
+  ],
+  "equivalent": [
+   {
+    "id": "http://hdl.handle.net/10934/RM0001.COLLECT.322816",
+    "type": "HumanMadeObject"
+   }
+  ],
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300312355",
+      "type": "Type"
+     },
+     {
+      "id": "https://id.rijksmuseum.nl/22015218",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "object number"
+       },
+       {
+        "@language": "nl",
+        "@value": "objectnummer"
+       }
+      ]
+     }
+    ],
+    "content": "RP-D-1993-24"
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417200",
+      "type": "Type"
+     }
+    ],
+    "content": "Album met beschrijvingen Indiase miniaturen",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22015527",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "series title"
+       },
+       {
+        "@language": "nl",
+        "@value": "serietitel"
+       }
+      ]
+     }
+    ],
+    "content": "Album met beschrijvingen Indiase miniaturen, nr. 1 (3), compleet",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "2"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "made_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/22020",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300014109",
+      "type": "Material"
+     },
+     {
+      "id": "http://www.wikidata.org/entity/Q11472",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/200384665"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "paper"
+     },
+     {
+      "@language": "nl",
+      "@value": "papier (materiaal)"
+     }
+    ]
+   }
+  ],
+  "member_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/260210",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260239",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260251",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/261101",
+    "type": "Set"
+   }
+  ],
+  "produced_by": {
+   "type": "Production",
+   "part": [
+    {
+     "type": "Production",
+     "carried_out_by": [
+      {
+       "id": "https://id.rijksmuseum.nl/210825",
+       "type": "Person",
+       "equivalent": [
+        {
+         "id": "http://viaf.org/viaf/74249752",
+         "type": "Person"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q67198136",
+         "type": "Person"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "Peter Formijne"
+        },
+        {
+         "@language": "nl",
+         "@value": "Peter Formijne"
+        }
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300404450",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "compiler (person in literature): Peter Formijne",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "samensteller: Peter Formijne",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "Peter Formijne",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "Peter Formijne",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "technique": [
+      {
+       "id": "https://id.rijksmuseum.nl/2206893",
+       "type": "Type",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/aat/300121766",
+         "type": "Type"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "compiler (person in literature)"
+        },
+        {
+         "@language": "nl",
+         "@value": "samensteller"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "referred_to_by": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "Peter Formijne",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "Peter Formijne",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    {
+     "id": "https://id.rijksmuseum.nl/220740",
+     "type": "Type",
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "assigned_by": [
+        {
+         "type": "AttributeAssignment",
+         "assigned": [
+          "https://id.rijksmuseum.nl/200384665"
+         ],
+         "assigned_property": "influenced_by"
+        }
+       ],
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "notation": {
+      "@language": "nl",
+      "@value": "pen in blauw"
+     }
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "1950-01-01T00:00:00Z",
+    "end_of_the_end": "1993-12-31T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "c. 1950 - c. 1993",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "ca. 1950 - ca. 1993",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Gift of P. Formijne, Amsterdam",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Schenking van de heer P. Formijne, Amsterdam",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435452",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "23-Gaats ringband met losse bladen blanco geperforeerd papier; elk blad beschrijft een Indiase miniatuur uit de verzameling en bevat een of meerdere kleurenfoto(s) en verwijzingen naar geraadpleegde literatuur; dit album bevat beschrijvingen van de volgende scholen: Pahari 1 t/m 38, Tibet, Nepal, Kashmir 1 t/m 9, boekplankjes, Thailand (mica), Indonesië (batik)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435429",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "pen in blauw op geperforeerde losse bladen blanco papier",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "height 315 mm x width 260 mm x depth 35 mm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "omslag: hoogte 315 mm x breedte 260 mm x diepte 35 mm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "shows": [
+   {
+    "id": "https://id.rijksmuseum.nl/202384665",
+    "type": "VisualItem"
+   }
+  ],
+  "subject_of": [
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://www.rijksmuseum.nl/nl/collectie/object/RP-D-1993-24--6e400113d85c9115d09b3d43590f3c0d",
+        "type": "DigitalObject"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300264578",
+        "type": "Type"
+       }
+      ],
+      "format": "text/html"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "id": "https://data.rijksmuseum.nl/200384665",
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379475",
+      "type": "Type"
+     }
+    ],
+    "subject_to": [
+     {
+      "type": "Right",
+      "classified_as": [
+       {
+        "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "type": "Type"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://id.rijksmuseum.nl/20062169",
+  "type": "HumanMadeObject",
+  "assigned_by": [
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "part": [
+         {
+          "type": "Identifier",
+          "classified_as": [
+           {
+            "id": "http://vocab.getty.edu/aat/300445022",
+            "type": "Type"
+           }
+          ],
+          "content": "p. 233-234"
+         }
+        ]
+       }
+      ],
+      "part_of": [
+       {
+        "id": "https://id.rijksmuseum.nl/301204853",
+        "type": "http://id.loc.gov/ontologies/bibframe/Instance"
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ]
+   },
+   {
+    "type": "AttributeAssignment",
+    "assigned": [
+     {
+      "type": "LinguisticObject",
+      "identified_by": [
+       {
+        "type": "Identifier",
+        "classified_as": [
+         {
+          "id": "http://vocab.getty.edu/aat/300311705",
+          "type": "Type"
+         }
+        ],
+        "content": "Pauline Lunsingh Scheurleer e.a., 'Maartje Draak en de Aziatische Kunst', Aziatische Kunst 27/4 (1997), pp. 6-72 (afb. 34)."
+       }
+      ]
+     }
+    ],
+    "assigned_property": "referred_to_by",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300311954",
+      "type": "Type"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ]
+   }
+  ],
+  "classified_as": [
+   {
+    "id": "https://id.rijksmuseum.nl/220344",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300033618",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "painting"
+     },
+     {
+      "@language": "nl",
+      "@value": "schildering"
+     }
+    ]
+   }
+  ],
+  "dimension": [
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22011",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055644",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "height"
+       },
+       {
+        "@language": "nl",
+        "@value": "hoogte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "79"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22012",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055647",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "width"
+       },
+       {
+        "@language": "nl",
+        "@value": "breedte"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379098",
+     "type": "MeasurementUnit"
+    },
+    "value": "58"
+   }
+  ],
+  "equivalent": [
+   {
+    "id": "http://hdl.handle.net/10934/RM0001.COLLECT.336964",
+    "type": "HumanMadeObject"
+   }
+  ],
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300312355",
+      "type": "Type"
+     },
+     {
+      "id": "https://id.rijksmuseum.nl/22015218",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "object number"
+       },
+       {
+        "@language": "nl",
+        "@value": "objectnummer"
+       }
+      ]
+     }
+    ],
+    "content": "AK-MAK-1531"
+   },
+   {
+    "type": "Name",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417200",
+      "type": "Type"
+     }
+    ],
+    "content": "Schildering met een voorstelling van een vorst uit de Malla-dynastie",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "made_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/22010",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300014078",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/20062169"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "canvas"
+     },
+     {
+      "@language": "nl",
+      "@value": "doek"
+     }
+    ]
+   }
+  ],
+  "member_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/260238",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260239",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260247",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260251",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/261135",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/261160",
+    "type": "Set"
+   }
+  ],
+  "produced_by": {
+   "type": "Production",
+   "part": [
+    {
+     "type": "Production",
+     "carried_out_by": [
+      {
+       "id": "https://id.rijksmuseum.nl/210640",
+       "type": "Person",
+       "equivalent": [
+        {
+         "id": "http://viaf.org/viaf/100627125",
+         "type": "Person"
+        },
+        {
+         "id": "http://vocab.getty.edu/ulan/500397994",
+         "type": "Person"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q4233718",
+         "type": "Person"
+        },
+        {
+         "id": "https://rkd.nl/artists/1984",
+         "type": "Person"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "anonymous"
+        },
+        {
+         "@language": "nl",
+         "@value": "anoniem"
+        }
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300404450",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem, Bhaktapur",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous, Bhaktapur",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "took_place_at": [
+      {
+       "id": "https://id.rijksmuseum.nl/2301827",
+       "type": "Place",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/tgn/1083263",
+         "type": "Place"
+        }
+       ],
+       "notation": {
+        "@language": "nl",
+        "@value": "Bhaktapur"
+       }
+      }
+     ]
+    }
+   ],
+   "referred_to_by": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anoniem",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anonymous",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "1700-01-01T00:00:00Z",
+    "end_of_the_end": "1725-12-31T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "1700 - 1725",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "1700 - 1725",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Bruikleen van de Koninklijke Vereniging van Vrienden der Aziatische Kunst (legaat Maartje Draak, 1996)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300026687",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "On loan from the Royal Asian Art Society in The Netherlands (Maartje Draak bequest, 1996)",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435452",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Schildering met een voorstelling van een vorst uit de Malla-dynastie. Vorsten uit de Malla-dynastie beschouwen zichzelf als incarnaties van de hindoe-god Vishnu. Daarom laten ze zich portretteren met een troonhemel bestaande uit omelkaar kronklelende slangen, zoals ook voor Vishnu gebruikelijk is. Het portret avn de Malla vorst Bhupatendra (1695-1721) onderaan een rolschildering in het Nationaal Museum te New Delhi (Zie P. Pal, The Arts of Nepal Pt. II: Painting, Leiden, 1978, pp. 126-129, nr. 151) lijkt een verkleinde versie van deze schildering. Ook het portret van deze vorst, geschilderd op een muur in het paleis van Bhadgaon (Idem, pl. 193) lijkt erg op de onderhavige schildering. (zeer beschadigde toestand).",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "height 79 cm x width 58 cm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "hoogte 79 cm x breedte 58 cm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300444174",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "…; sale, Amsterdam (Christie's), 23 October 1991, no. 69;{Note RMA.}…; bequeathed by Prof Dr Amalia Maartje Elisabeth Draak (1907-1995), Amsterdam, to the Vereniging van Vrienden der Aziatische Kunst, 1995;{Note RMA.} from whom on loan to the museum, 1996",
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "shows": [
+   {
+    "id": "https://id.rijksmuseum.nl/20262169",
+    "type": "VisualItem"
+   }
+  ],
+  "subject_of": [
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://iiif.micr.io/TZQqu/full/max/0/default.jpg",
+        "type": "DigitalObject"
+       }
+      ],
+      "referred_to_by": [
+       {
+        "type": "LinguisticObject",
+        "_label": "Public Domain",
+        "classified_as": [
+         {
+          "id": "https://vocab.getty.edu/aat/300460240",
+          "type": "Type"
+         }
+        ],
+        "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://www.rijksmuseum.nl/nl/collectie/object/AK-MAK-1531--ca203aa7d76cd2b7ddcd7bd9b91408db",
+        "type": "DigitalObject"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300264578",
+        "type": "Type"
+       }
+      ],
+      "format": "text/html"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "id": "https://data.rijksmuseum.nl/20062169",
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379475",
+      "type": "Type"
+     }
+    ],
+    "subject_to": [
+     {
+      "type": "Right",
+      "classified_as": [
+       {
+        "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "type": "Type"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://linked.art/ns/v1/linked-art.json",
+  "id": "https://id.rijksmuseum.nl/200776029",
+  "type": "HumanMadeObject",
+  "classified_as": [
+   {
+    "id": "https://id.rijksmuseum.nl/2203113",
+    "type": "Type",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435443",
+      "type": "Type",
+      "_label": "Type of Work"
+     }
+    ],
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300027221",
+      "type": "Type"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "poster"
+     },
+     {
+      "@language": "nl",
+      "@value": "affiche"
+     }
+    ]
+   }
+  ],
+  "dimension": [
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22011",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055644",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "height"
+       },
+       {
+        "@language": "nl",
+        "@value": "hoogte"
+       }
+      ]
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "blad",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379097",
+     "type": "MeasurementUnit"
+    },
+    "value": "420"
+   },
+   {
+    "type": "Dimension",
+    "classified_as": [
+     {
+      "id": "https://id.rijksmuseum.nl/22012",
+      "type": "Type",
+      "equivalent": [
+       {
+        "id": "http://vocab.getty.edu/aat/300055647",
+        "type": "Type"
+       }
+      ],
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "width"
+       },
+       {
+        "@language": "nl",
+        "@value": "breedte"
+       }
+      ]
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "blad",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ],
+    "unit": {
+     "id": "http://vocab.getty.edu/aat/300379097",
+     "type": "MeasurementUnit"
+    },
+    "value": "593"
+   }
+  ],
+  "equivalent": [
+   {
+    "id": "http://hdl.handle.net/10934/RM0001.COLLECT.764330",
+    "type": "HumanMadeObject"
+   }
+  ],
+  "identified_by": [
+   {
+    "type": "Identifier",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300312355",
+      "type": "Type"
+     },
+     {
+      "id": "https://id.rijksmuseum.nl/22015218",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "object number"
+       },
+       {
+        "@language": "nl",
+        "@value": "objectnummer"
+       }
+      ]
+     }
+    ],
+    "content": "RP-P-RMA5763"
+   },
+   {
+    "type": "Name",
+    "carried_by": [
+     "https://id.rijksmuseum.nl/200776029"
+    ],
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300417200",
+      "type": "Type"
+     },
+     {
+      "id": "https://id.rijksmuseum.nl/22015525",
+      "type": "Type",
+      "notation": [
+       {
+        "@language": "en",
+        "@value": "title on object"
+       },
+       {
+        "@language": "nl",
+        "@value": "titel op object"
+       }
+      ]
+     }
+    ],
+    "content": "Van Lhasa tot Dharamsala. Tibetaanse vluchtelingen in India en Nepal",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "made_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/22020",
+    "type": "Material",
+    "equivalent": [
+     {
+      "id": "http://vocab.getty.edu/aat/300014109",
+      "type": "Material"
+     },
+     {
+      "id": "http://www.wikidata.org/entity/Q11472",
+      "type": "Material"
+     }
+    ],
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "assigned_by": [
+       {
+        "type": "AttributeAssignment",
+        "assigned": [
+         "https://id.rijksmuseum.nl/200776029"
+        ],
+        "assigned_property": "influenced_by"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "notation": [
+     {
+      "@language": "en",
+      "@value": "paper"
+     },
+     {
+      "@language": "nl",
+      "@value": "papier (materiaal)"
+     }
+    ]
+   }
+  ],
+  "member_of": [
+   {
+    "id": "https://id.rijksmuseum.nl/260238",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260239",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/260251",
+    "type": "Set"
+   },
+   {
+    "id": "https://id.rijksmuseum.nl/261131",
+    "type": "Set"
+   }
+  ],
+  "produced_by": {
+   "type": "Production",
+   "part": [
+    {
+     "type": "Production",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        {
+         "id": "https://id.rijksmuseum.nl/210143853",
+         "type": "Person"
+        }
+       ],
+       "assigned_property": "carried_out_by",
+       "motivated_by": [
+        {
+         "type": "LinguisticObject",
+         "carried_by": [
+          "https://id.rijksmuseum.nl/200776029"
+         ],
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300028702",
+           "type": "Type"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        {
+         "id": "https://id.rijksmuseum.nl/210143853",
+         "type": "Person"
+        }
+       ],
+       "assigned_property": "influenced_by",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300404286",
+         "type": "Type"
+        }
+       ],
+       "motivated_by": [
+        "http://vocab.getty.edu/aat/300404264"
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300379012",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "2"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "after photo by Ton Hendriks (mentioned on object)",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "naar foto van Ton Hendriks (vermeld op object)",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "technique": [
+      {
+       "id": "https://id.rijksmuseum.nl/2208390",
+       "type": "Type",
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "after photo by"
+        },
+        {
+         "@language": "nl",
+         "@value": "naar foto van"
+        }
+       ]
+      }
+     ],
+     "used_object_of_type": [
+      {
+       "id": "http://vocab.getty.edu/aat/300046300",
+       "type": "Type"
+      }
+     ]
+    },
+    {
+     "type": "Production",
+     "assigned_by": [
+      {
+       "type": "AttributeAssignment",
+       "assigned": [
+        {
+         "id": "https://id.rijksmuseum.nl/21040701",
+         "type": "Group"
+        }
+       ],
+       "assigned_property": "carried_out_by",
+       "motivated_by": [
+        {
+         "type": "LinguisticObject",
+         "carried_by": [
+          "https://id.rijksmuseum.nl/200776029"
+         ],
+         "classified_as": [
+          {
+           "id": "http://vocab.getty.edu/aat/300028702",
+           "type": "Type"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300379012",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "3"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "commissioner (person who orders works): Rijksmuseum voor Volkenkunde (mentioned on object), Breda",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "opdrachtgever: Rijksmuseum voor Volkenkunde (vermeld op object), Breda",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "technique": [
+      {
+       "id": "https://id.rijksmuseum.nl/2206894",
+       "type": "Type",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/aat/300400903",
+         "type": "Type"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "commissioner (person who orders works)"
+        },
+        {
+         "@language": "nl",
+         "@value": "opdrachtgever"
+        }
+       ]
+      }
+     ],
+     "took_place_at": [
+      {
+       "id": "https://id.rijksmuseum.nl/230147",
+       "type": "Place",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/tgn/7006827",
+         "type": "Place"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q40844",
+         "type": "Place"
+        }
+       ],
+       "notation": {
+        "@language": "nl",
+        "@value": "Breda"
+       }
+      }
+     ]
+    },
+    {
+     "type": "Production",
+     "carried_out_by": [
+      {
+       "id": "https://id.rijksmuseum.nl/210640",
+       "type": "Person",
+       "equivalent": [
+        {
+         "id": "http://viaf.org/viaf/100627125",
+         "type": "Person"
+        },
+        {
+         "id": "http://vocab.getty.edu/ulan/500397994",
+         "type": "Person"
+        },
+        {
+         "id": "http://www.wikidata.org/entity/Q4233718",
+         "type": "Person"
+        },
+        {
+         "id": "https://rkd.nl/artists/1984",
+         "type": "Person"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "anonymous"
+        },
+        {
+         "@language": "nl",
+         "@value": "anoniem"
+        }
+       ]
+      }
+     ],
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300404450",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "referred_to_by": [
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "designer: anonymous",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435416",
+         "type": "Type"
+        }
+       ],
+       "content": "ontwerper: anoniem",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anoniem",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388256",
+         "type": "Language"
+        }
+       ]
+      },
+      {
+       "type": "LinguisticObject",
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300435417",
+         "type": "Type"
+        }
+       ],
+       "content": "anonymous",
+       "language": [
+        {
+         "id": "http://vocab.getty.edu/aat/300388277",
+         "type": "Language"
+        }
+       ]
+      }
+     ],
+     "technique": [
+      {
+       "id": "https://id.rijksmuseum.nl/2205151",
+       "type": "Type",
+       "equivalent": [
+        {
+         "id": "http://vocab.getty.edu/aat/300025190",
+         "type": "Type"
+        }
+       ],
+       "notation": [
+        {
+         "@language": "en",
+         "@value": "designer"
+        },
+        {
+         "@language": "nl",
+         "@value": "ontwerper"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "referred_to_by": [
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anoniem",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388256",
+       "type": "Language"
+      }
+     ]
+    },
+    {
+     "type": "LinguisticObject",
+     "classified_as": [
+      {
+       "id": "http://vocab.getty.edu/aat/300435416",
+       "type": "Type"
+      }
+     ],
+     "content": "anonymous",
+     "language": [
+      {
+       "id": "http://vocab.getty.edu/aat/300388277",
+       "type": "Language"
+      }
+     ]
+    }
+   ],
+   "technique": [
+    {
+     "id": "https://id.rijksmuseum.nl/2205383",
+     "type": "Type",
+     "equivalent": [
+      {
+       "id": "http://vocab.getty.edu/aat/300053279",
+       "type": "Type"
+      }
+     ],
+     "identified_by": [
+      {
+       "type": "Identifier",
+       "assigned_by": [
+        {
+         "type": "AttributeAssignment",
+         "assigned": [
+          "https://id.rijksmuseum.nl/200776029"
+         ],
+         "assigned_property": "influenced_by"
+        }
+       ],
+       "classified_as": [
+        {
+         "id": "http://vocab.getty.edu/aat/300456575",
+         "type": "Type"
+        }
+       ],
+       "content": "1"
+      }
+     ],
+     "notation": [
+      {
+       "@language": "en",
+       "@value": "offset-printed"
+      },
+      {
+       "@language": "nl",
+       "@value": "offsetdrukken"
+      }
+     ]
+    }
+   ],
+   "timespan": {
+    "type": "TimeSpan",
+    "begin_of_the_begin": "1992-06-19T00:00:00Z",
+    "end_of_the_end": "1992-06-19T23:59:59Z",
+    "identified_by": [
+     {
+      "type": "Name",
+      "content": "before 1992-06-19",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388277",
+        "type": "Language"
+       }
+      ]
+     },
+     {
+      "type": "Name",
+      "content": "voor 1992-06-19",
+      "language": [
+       {
+        "id": "http://vocab.getty.edu/aat/300388256",
+        "type": "Language"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "referred_to_by": [
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300404670",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     },
+     {
+      "id": "http://vocab.getty.edu/aat/300435452",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "Een affiche met de aankondiging van een tentoonstelling over de Tibetaanse vluchtelingen in India en Nepal. Affiche met een zwart-wit foto van mannen die een persoon dragen in een draagkoets. Belettering in grijs en zwart op wit fond. Tentoonstelling bij het Rijksmuseum voor Volkenkunde, afdeling Breda, van 19 juni tot en met 27 september 1992.",
+    "created_by": {
+     "type": "Creation",
+     "timespan": {
+      "type": "TimeSpan",
+      "begin_of_the_begin": "2021-01-27T00:00:00Z",
+      "end_of_the_end": "2021-01-27T23:59:59Z",
+      "identified_by": [
+       {
+        "type": "Name",
+        "content": "2021-01-27",
+        "language": [
+         {
+          "id": "http://vocab.getty.edu/aat/300388256",
+          "type": "Language"
+         }
+        ]
+       },
+       {
+        "type": "Name",
+        "content": "2021-01-27",
+        "language": [
+         {
+          "id": "http://vocab.getty.edu/aat/300388277",
+          "type": "Language"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "blad: hoogte 420 mm x breedte 593 mm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300435430",
+      "type": "Type",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300418049",
+        "type": "Type",
+        "_label": "brief text"
+       }
+      ]
+     }
+    ],
+    "content": "height 420 mm x width 593 mm",
+    "identified_by": [
+     {
+      "type": "Identifier",
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300456575",
+        "type": "Type"
+       }
+      ],
+      "content": "1"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388277",
+      "type": "Language"
+     }
+    ]
+   }
+  ],
+  "shows": [
+   {
+    "id": "https://id.rijksmuseum.nl/202776029",
+    "type": "VisualItem"
+   }
+  ],
+  "subject_of": [
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://iiif.micr.io/KVmhP/full/max/0/default.jpg",
+        "type": "DigitalObject"
+       }
+      ],
+      "referred_to_by": [
+       {
+        "type": "LinguisticObject",
+        "_label": "Public Domain",
+        "classified_as": [
+         {
+          "id": "https://vocab.getty.edu/aat/300460240",
+          "type": "Type"
+         }
+        ],
+        "content": "https://creativecommons.org/publicdomain/mark/1.0/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "LinguisticObject",
+    "digitally_carried_by": [
+     {
+      "type": "DigitalObject",
+      "access_point": [
+       {
+        "id": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-RMA5763--fee4e5c24fac049eb6e45a281ae62fc7",
+        "type": "DigitalObject"
+       }
+      ],
+      "classified_as": [
+       {
+        "id": "http://vocab.getty.edu/aat/300264578",
+        "type": "Type"
+       }
+      ],
+      "format": "text/html"
+     }
+    ],
+    "language": [
+     {
+      "id": "http://vocab.getty.edu/aat/300388256",
+      "type": "Language"
+     }
+    ]
+   },
+   {
+    "id": "https://data.rijksmuseum.nl/200776029",
+    "type": "LinguisticObject",
+    "classified_as": [
+     {
+      "id": "http://vocab.getty.edu/aat/300379475",
+      "type": "Type"
+     }
+    ],
+    "subject_to": [
+     {
+      "type": "Right",
+      "classified_as": [
+       {
+        "id": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "type": "Type"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

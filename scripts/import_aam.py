@@ -23,7 +23,8 @@ def text(s):
 
 out = {}
 for path in sys.argv[1:]:
-    h = open(path, encoding="utf-8", errors="replace").read()
+    with open(path, encoding="utf-8", errors="replace") as _hf:
+        h = _hf.read()
     for blk in BLOCK.findall(h):
         m = TITLE.search(blk)
         if not m:
@@ -49,5 +50,6 @@ for path in sys.argv[1:]:
         }
 
 recs = list(out.values())
-json.dump(recs, open(ROOT / "data" / "aam_objects.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "aam_objects.json", "w", encoding="utf-8") as _f:
+    json.dump(recs, _f, indent=1, ensure_ascii=False)
 print(len(recs), "records;", sum(bool(r["accession"]) for r in recs), "with object number;", sum(bool(r["date"]) for r in recs), "with date")

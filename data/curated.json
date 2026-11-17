@@ -277,12 +277,12 @@
   {
    "name": "Musée Guimet",
    "country": "France",
-   "harvested": false,
-   "access": "No open API on the museum site; about 3,203 Guimet records are in France's Joconde database (open data, data.gouv.fr / POP)",
-   "licence": "Photographs © RMN-Grand Palais (MNAAG, Paris), shown live from the museum's server with permission (21 Sep 2026)",
+   "harvested": true,
+   "access": "No museum API; partial coverage via France's Joconde database (data.gouv.fr / POP), Wikidata (CC0), and 3 museum highlight pages entered by hand",
+   "licence": "Photographs © RMN-Grand Palais (MNAAG, Paris), shown live from the museum's server with permission (21 Sep 2026); Wikidata/Commons items CC0 / open licence",
    "web": "https://www.guimet.fr/en/collections/himalayan-world",
    "har": "https://www.himalayanart.org/search/set.cfm?setID=860",
-   "notes": "Himalayan section of about 2,000 works, mostly Tibetan; the museum's Nepalese collection is about 100–130 pieces (sources differ). Joconde is incomplete for Guimet: of 3,277 Guimet records, only one is attributed to Nepal (MA 6148, gilt copper Lakshmi-Narayana, dation 1994, ex-Krishna Riboud collection), and the three Nepalese highlights on the museum's website are not in Joconde. Those three are entered by hand: priest crown dated 1145 (MA 4929), Birth of the Buddha (MA 1779), Bhairava mask (MA 5941). Holds the Hodgson fonds (deposited 1955) and two stone stelae documented as stolen (see Repatriation)."
+   "notes": "Himalayan section of about 2,000 works, mostly Tibetan; the museum's Nepalese collection is about 100–130 pieces (sources differ). Joconde includes MA 6148 (gilt copper Lakshmi-Narayana, dation 1994, ex-Krishna Riboud collection); Wikidata adds 3 works including two 1989 Lionel Fournier gifts (rock-crystal kartrika MA 211 and vajra MA 5212) and Vishnu MA 12493; three website highlights are entered by hand: priest crown dated 1145 (MA 4929), Birth of the Buddha (MA 1779), Bhairava mask (MA 5941). Holds the Hodgson fonds (deposited 1955) and two stone stelae documented as stolen (see Repatriation)."
   },
   {
    "name": "Los Angeles County Museum of Art",
@@ -331,7 +331,7 @@
    "access": "Image database indexed by holder, auction house and photo archive",
    "licence": "See HAR copyright page",
    "web": "https://www.himalayanart.org/collections/museums",
-   "har": "https://www.himalayanart.org/collections/museums",
+   "har": "",
    "notes": "The auction-house and photographic-archive indexes are the most useful for provenance matching."
   },
   {
@@ -341,7 +341,7 @@
    "access": "Website object pages (read by hand; no API reachable)",
    "licence": "Reference only — link to NHRC pages",
    "web": "https://nepalheritagerecoverycampaign.org/",
-   "har": "https://www.himalayanart.org/collections/museums",
+   "har": "",
    "notes": "Kathmandu-based campaign working with the Department of Archaeology. Lists objects as Repatriation, Recovery in Progress and Found Heritage, with holder, accession number and original site. Statuses as shown on 16 Sep 2026; category pages may have further pages not read."
   },
   {
@@ -351,7 +351,7 @@
    "access": "Collections Online CSV export, enriched from the collection site's item records (credit line, acquisition, image id)",
    "licence": "Images shown from the Ashmolean's IIIF server at 400 px with permission (confirmed 21 Sep 2026), credited '© Ashmolean Museum, University of Oxford'; not copied",
    "web": "https://www.ashmolean.org/collections-online",
-   "har": "https://www.himalayanart.org/collections/museums",
+   "har": "https://www.himalayanart.org/search/set.cfm?setID=2588",
    "notes": "81 Eastern Art records (51 presented, 21 purchased, 6 bequeathed, 2 transferred from the Indian Institute; 43 with images); 75 name Nepal as place of creation (the rest say only 'Himalayas' or Tibet). 41 figurines and 16 paintings, from a 7th–8th-c. Licchavi stone stele to 20th-c. objects. Holds the Avalokiteshvara stele that matches NHRC's listing of an object stolen from Ta Baha (see Repatriation)."
   },
   {
@@ -361,8 +361,38 @@
    "access": "Joconde, the national catalogue of the Musées de France, via exports from pop.culture.gouv.fr (21 Sep 2026)",
    "licence": "Data: Licence Ouverte 2.0 (Ministère de la Culture). Photographs shown live from POP's image store with the rights holders' permission (21 Sep 2026); 2 records marked not for distribution are excluded",
    "web": "https://pop.culture.gouv.fr/notice/joconde/50050016608",
-   "har": "https://www.himalayanart.org/collections/museums",
+   "har": "",
    "notes": "47 records from 8 museums: Musée de la musique, Paris (24, mainly singing bowls); Musée des explorations du monde, Cannes (15); Musée Antoine Vivenel, Compiègne (3); Guimet (1); and one each in Toulouse, La Roche-sur-Yon, Nuits-Saint-Georges and Besançon. Found by searching Nepal in the place fields and by scanning all 3,277 Guimet records in Joconde."
+  },
+  {
+   "name": "Minneapolis Institute of Art",
+   "country": "USA",
+   "harvested": true,
+   "access": "Open search API (search.artsmia.org, no key)",
+   "licence": "Metadata CC0; public-domain images marked unrestricted via Mia's image server",
+   "web": "https://collections.artsmia.org/search/country:Nepal",
+   "har": "https://www.himalayanart.org/search/set.cfm?setID=1035",
+   "notes": "63 records (60 with Nepal in country, culture or title): gilded bronze sculptures, Malla-period paubhas and narrative paintings, an 11th–12th-c. Gandavyuha palm-leaf folio, ritual implements and textiles."
+  },
+  {
+   "name": "Rijksmuseum",
+   "country": "Netherlands",
+   "harvested": true,
+   "access": "Linked Art Search API (data.rijksmuseum.nl, no key)",
+   "licence": "CC0 1.0 Public Domain Dedication",
+   "web": "https://www.rijksmuseum.nl/en/search?q=Nepal",
+   "har": "",
+   "notes": "Includes an early 18th-c. Malla-dynasty royal portrait on loan from the Royal Asian Art Society in the Netherlands (AK-MAK-1531, Maartje Draak bequest) and archival/print material."
+  },
+  {
+   "name": "Wikidata (other collections)",
+   "country": "International",
+   "harvested": true,
+   "access": "Public SPARQL endpoint (query.wikidata.org/sparql, CC0)",
+   "licence": "Metadata CC0 (Wikidata); images via Wikimedia Commons under open licences",
+   "web": "https://query.wikidata.org/",
+   "har": "",
+   "notes": "Surfaces Nepalese works catalogued in Wikidata at institutions without dedicated harvesters here, including San Diego Museum of Art, Museum aan de Stroom (Antwerp), Museum of Oriental Art (Turin), Khalili Collections, Royal College of Music (London), and additional Musée Guimet holdings (deduplicated against directly harvested museums)."
   }
  ],
  "repatriation": [

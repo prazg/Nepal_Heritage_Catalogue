@@ -85,7 +85,14 @@ for n, it in enumerate(items, 1):
         print(f"  {n}/{len(items)}")
 
 # featured images (350 px WordPress "thumbnail" size, full proportions) via the media endpoint
-fm, _ = get(f"https://rubinmuseum.org/wp-json/wp/v2/collection?region={REGION_ID}&per_page=100&_fields=link,featured_media", as_json=True)
+fm, fpage = [], 1
+while True:
+    fdata, fheaders = get(f"https://rubinmuseum.org/wp-json/wp/v2/collection?region={REGION_ID}&per_page=100&page={fpage}&_fields=link,featured_media", as_json=True)
+    fm += fdata
+    if fpage >= int(fheaders.get("X-WP-TotalPages") or fheaders.get("x-wp-totalpages") or 1):
+        break
+    fpage += 1
+    time.sleep(2)
 ids = [str(x["featured_media"]) for x in fm if x.get("featured_media")]
 media = {}
 for i in range(0, len(ids), 100):
@@ -105,7 +112,9 @@ for o in objects:
 for o in objects:
     if o["har"]:
         o["harUrl"] = f"https://www.himalayanart.org/items/{o['har']}"
-json.dump(raw, open(ROOT / "data" / "raw" / "rubin.json", "w"), indent=1, ensure_ascii=False)
-json.dump(objects, open(ROOT / "data" / "rubin_objects.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "raw" / "rubin.json", "w", encoding="utf-8") as _f:
+    json.dump(raw, _f, indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "rubin_objects.json", "w", encoding="utf-8") as _f:
+    json.dump(objects, _f, indent=1, ensure_ascii=False)
 from collections import Counter
 print(len(objects), "objects;", Counter(o["strength"] for o in objects), "; with HAR number", sum(bool(o["har"]) for o in objects))

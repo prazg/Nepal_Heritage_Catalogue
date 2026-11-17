@@ -14,7 +14,8 @@ import csv, io, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NEPAL = re.compile(r"nepal|kathmandu|bhaktapur|lalitpur|patan|newar|licchavi|malla", re.I)
 
-raw = open(sys.argv[1], encoding="utf-8-sig").read()
+with open(sys.argv[1], encoding="utf-8-sig") as _rf:
+    raw = _rf.read()
 rows = list(csv.DictReader(io.StringIO(raw.replace('"undefined"', '"\n"'))))
 
 
@@ -43,6 +44,7 @@ for r in rows:
         "strength": "strong" if strong else "weak",
     })
 
-json.dump(out, open(ROOT / "data" / "ashmolean_objects.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "ashmolean_objects.json", "w", encoding="utf-8") as _f:
+    json.dump(out, _f, indent=1, ensure_ascii=False)
 from collections import Counter
 print(len(out), "records;", Counter(o["strength"] for o in out))

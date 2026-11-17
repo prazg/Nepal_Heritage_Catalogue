@@ -1,0 +1,7968 @@
+[
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562099"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1981.59"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP102266.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Bodhisattva, probably Padmapani Lokeshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure at the Metropolitan Museum of Art (MET, 1981.59)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117261537"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q259767"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "S2012.2"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vasudhara%2C%20Goddess%20of%20Abundance.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vasudhara, Goddess of Abundance"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue in the Arthur M. Sackler Gallery collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Arthur M. Sackler Gallery"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1082-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "copper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144779"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467w"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467w)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q138756220"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2012.456"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP284693%20edt.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Achala with His Consort Vishvavajri"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Achala with His Consort Vishvavajri at the Metropolitan Museum of Art (MET, 2012.456)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1525-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "distemper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144710"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467cc"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467cc)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144800"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467u"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467u)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144920"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467k"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467k)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144873"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467o"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467o)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144895"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467m"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467m)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117261537"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q259767"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "S2012.2"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vasudhara%2C%20Goddess%20of%20Abundance.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vasudhara, Goddess of Abundance"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue in the Arthur M. Sackler Gallery collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Arthur M. Sackler Gallery"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1082-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "paint"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144909"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467l"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467l)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q20881749"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1641836"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "M.84.221.1"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mandala%20of%20Vasudhara%20LACMA%20M.84.221.1.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Mandala of Vasudhara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous (LACMA, M.84.221.1)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Los Angeles County Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1450-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144768"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467x"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467x)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q29383269"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1986.498"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Durga%20as%20Slayer%20of%20the%20Buffalo%20Demon%20Mahishasura%20MET%20DT5236.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Durga as Slayer of the Buffalo Demon Mahishasura"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "sculpture by"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "sculpture"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1399-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126145380"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.8"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.8)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562123"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1992.384"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP105141.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Four-Armed Ganesha Dancing"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "plaque at the Metropolitan Museum of Art (MET, 1992.384)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "plaque"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144983"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467f"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467f)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144745"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467z)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144697"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467dd"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467dd)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144758"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467y"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467y)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144943"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467i"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467i)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126145021"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467c"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467c)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144732"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467aa"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467aa)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144836"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467r"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467r)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117261537"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q259767"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "S2012.2"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vasudhara%2C%20Goddess%20of%20Abundance.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vasudhara, Goddess of Abundance"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue in the Arthur M. Sackler Gallery collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Arthur M. Sackler Gallery"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1082-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117261537"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q259767"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "S2012.2"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vasudhara%2C%20Goddess%20of%20Abundance.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vasudhara, Goddess of Abundance"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue in the Arthur M. Sackler Gallery collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Arthur M. Sackler Gallery"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1082-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "semiprecious stone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144861"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467p"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467p)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144826"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467s"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467s)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144674"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467ff"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467ff)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117107162"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q6373"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1880.84"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20Asia%2041-2.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Gilded bronze figure of Avalokiteshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "a standing figure from Nepal in the British Museum collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "British Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze sculpture"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "stone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117107162"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q6373"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1880.84"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20Asia%2041-2.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Gilded bronze figure of Avalokiteshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "a standing figure from Nepal in the British Museum collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "British Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze sculpture"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820103"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA2000.32"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Relief depicting Indra and Indrani"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA2000.32 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "relief sculpture"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1601-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "wood"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA2000.32"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q42765487"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q860994"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "MA 211"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kartrika-MA%205211-IMG%208444-gradient.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Kartrikā-MA 211"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "ritual blade, given with reserve by Lionel Fournier in 1989"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Guimet Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "France"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Kartika"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1900-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "quartz"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q138756220"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2012.456"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP284693%20edt.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Achala with His Consort Vishvavajri"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Achala with His Consort Vishvavajri at the Metropolitan Museum of Art (MET, 2012.456)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1525-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "cloth"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562185"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1987.218.1"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DT5159.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Shiva Seated with Parvati"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statuette at the Metropolitan Museum of Art (MET, 1987.218.1)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1100-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562090"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1986.259"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP101030.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Yakshas Relief"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "panel at the Metropolitan Museum of Art (MET, 1986.259)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "panel"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117107162"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q6373"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1880.84"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20Asia%2041-2.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Gilded bronze figure of Avalokiteshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "a standing figure from Nepal in the British Museum collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "British Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze sculpture"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "brass"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117107162"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q6373"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1880.84"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20Asia%2041-2.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Gilded bronze figure of Avalokiteshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "a standing figure from Nepal in the British Museum collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "British Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "stone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117107162"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q6373"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1880.84"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20Asia%2041-2.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Gilded bronze figure of Avalokiteshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "a standing figure from Nepal in the British Museum collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "British Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144687"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467ee"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467ee)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562095"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.247"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Bodhisattva%2C%20Probably%20Amoghapasa%20Lokeshvara%20-%20MET%201982.247.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Bodhisattva, Probably Amoghapasa Lokeshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure (Nepal (Kathmandu Valley)) at the Metropolitan Museum of Art (MET, 1982.247)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1400-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q107663526"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q66455355"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "JLY 1071"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Khalili%20Collection%20Islamic%20Art%20jly%201071.1.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Turban Crown"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "object JLY 1071 in the Khalili Collection of Islamic Art"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Nasser D. Khalili Collection of Islamic Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "crown"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1850-01-01T00:00:00Z"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://www.khalilicollections.org/collections/islamic-art/khalili-collection-islamic-art-turban-crown-jly1071/"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117107162"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q6373"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1880.84"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/British%20Museum%20Asia%2041-2.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Gilded bronze figure of Avalokiteshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "a standing figure from Nepal in the British Museum collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "British Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "brass"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117265072"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1075126"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "F1924.10"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Cakrasamvara%20and%20Vajravarahi.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sri Cakrasamvara and Vajravarahi"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Buddhist sculpture in the Freer Gallery of Art collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Freer Gallery of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1700-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "copper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144849"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467q"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467q)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126145035"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467b"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144931"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467j"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467j)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126145009"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467d"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467d)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144720"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467bb"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467bb)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78607704"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2019.64"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Folio%20from%20a%20Bhagavata%20Purana%20series%20-%202019.64%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio from a Bhagavata Purana series"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 2019.64)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1787-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562104"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.220.2"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DT5228.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The Bodhisattva Padmapani Lokeshvara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure at the Metropolitan Museum of Art (MET, 1982.220.2)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144882"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467n"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467n)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144955"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467h"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467h)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144812"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467t"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467t)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144969"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467g"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467g)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562103"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.220.13"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP102612.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manjushri, the Bodhisattva of Transcendent Wisdom, in an Awesome Aspect"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure at the Metropolitan Museum of Art (MET, 1982.220.13)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1000-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126871085"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q3867873"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "Hb/34.D"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vajravarahi"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "sculpture"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Museum of Oriental Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Italy"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "sculpture"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1400-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://www.maotorino.it/it/archivio-catalogo/vajravarahi/"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q83562098"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1986.501.8"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP102607.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vishnu"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure at the Metropolitan Museum of Art (MET, 1986.501.8)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figure"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144993"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467e"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467e)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144789"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467v"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467v)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117265072"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1075126"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "F1924.10"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Cakrasamvara%20and%20Vajravarahi.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sri Cakrasamvara and Vajravarahi"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Buddhist sculpture in the Freer Gallery of Art collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Freer Gallery of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1700-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gemstone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q117265072"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1075126"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "F1924.10"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Cakrasamvara%20and%20Vajravarahi.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sri Cakrasamvara and Vajravarahi"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Buddhist sculpture in the Freer Gallery of Art collection"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Freer Gallery of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "statue"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1700-01-01T00:00:00Z"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q42898375"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q860994"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "MA 5212"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vajra%20MA-5212-IMG%208446-gradient.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "vajra-MA 5212"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "jewel thunderbolt-diamond, donated by Lionel Fournier in 1989"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Guimet Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "France"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gemstone"
+  },
+  "inception": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/.well-known/genid/7f6e8b058c9ddc87910be18c1ff8be8f"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "quartz"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78878074"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1975.409.2"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1775-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Page%20from%20a%20Dispersed%20Bhagavata%20Purana%20Manuscript%20%28Life%20of%20Krishna%29%20-%201975.409.2%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Page from a Dispersed Bhagavata Purana Manuscript (Life of Krishna)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q18713957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1368166"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1990.174"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1800-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Surendra%20Vikram%20Shah%20at%20the%20age%20of%2015%20with%20his%20prime%20minister.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Raja Surendra Vikram Shah at the age of 15 with his prime minister"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown Nepalese artist"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "San Diego Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.sdmart.org/collections/Asia/item/1990.174"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78657960"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2012.456"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1537-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP284693%20edt.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Acala with Consort Vishvavajri"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517096"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.5.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20text%2C%20from%20Chapter%203%20Kalyanamitra%20Manjushri%20%28verso%29%20-%201955.49.5.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Text, folio 37 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.5.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.5.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q18713957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1368166"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1990.174"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1800-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Surendra%20Vikram%20Shah%20at%20the%20age%20of%2015%20with%20his%20prime%20minister.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Raja Surendra Vikram Shah at the age of 15 with his prime minister"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown Nepalese artist"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "San Diego Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "watercolor painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.sdmart.org/collections/Asia/item/1990.174"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820051"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1993.381.a"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seated figure of Padmapani"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1993.381.a in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1993.381.a"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gemstone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78713913"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2004.555.3"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1749-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%202004%20555%203%20F.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Book Cover with Four Durgas"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517100"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.6"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20The%20Bodhisattva%20Samantabhadra%2C%20from%20Chapter%202%20%28recto%29%20-%201955.49.6%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 22 from a Gandavyuha-sutra (Scripture of the Supreme Array): Samantabhadra spinning clouds of things (recto); Text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.6)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.6"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Seven%20Leaves%20from%20a%20Manuscript%20of%20the%20Gandavyuha-sutra%20-%201955.49%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q18713957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1368166"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1990.174"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1800-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Surendra%20Vikram%20Shah%20at%20the%20age%20of%2015%20with%20his%20prime%20minister.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Raja Surendra Vikram Shah at the age of 15 with his prime minister"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown Nepalese artist"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "San Diego Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.sdmart.org/collections/Asia/item/1990.174"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "watercolor paint"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q52105841"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q860994"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "MA 5941"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Bhairava%20%28mus%C3%A9e%20Guimet%29%20%288602869201%29.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Shiva Mask. Bhairava"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "mask from Nepal"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Guimet Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "France"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "mask"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78607334"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2019.185"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1716-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Worship%20of%20Lord%20Jagannatha%20in%20His%20Temple%20at%20Puri%20-%202019.185%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Worship of Lord Jagannatha in His Temple at Puri"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78657690"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2012.457"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1587-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Chakrasamvara%20and%20Vajravarahi%20-%202012.457%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Chakrasamvara and Vajravarahi"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Seven%20Leaves%20from%20a%20Manuscript%20of%20the%20Gandavyuha-sutra%20-%201955.49%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "palm-leaf manuscript"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q18713957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1368166"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1990.174"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1800-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Surendra%20Vikram%20Shah%20at%20the%20age%20of%2015%20with%20his%20prime%20minister.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Raja Surendra Vikram Shah at the age of 15 with his prime minister"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown Nepalese artist"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "San Diego Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "watercolor painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.sdmart.org/collections/Asia/item/1990.174"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "watercolor paint"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820113"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA2006.66"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1701-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seated figure of a female deity, probably Tara"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA2006.66 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA2006.66"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517127"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.7"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Samantabhadra%2C%20Avalokiteshvara%20and%20Manjushri%2C%20from%20Ch%20-%201955.49.7%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 348 from a Gandavyuha-sutra (Scripture of the Supreme Array): Bodhisattva Manjushri with two forms of Avalokiteshvara (recto); Bodhisattva Samantabhadra purifies the path to enlightenment, with Manjushri (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.7)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.7"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78917978"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1986.494.2"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP371945.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript Cover with Vishnu Flanked by Lakshmi and Sarasvati"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78878231"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1987.246"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1200-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20The%20Goddess%20Mahasitavati%2C%20Folio%20from%20a%20Buddhist%20Manuscript%20-%201987.246%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The Goddess Mahasitavati, Folio from a Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gouache paint"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517073"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.4.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20text%2C%20from%20Chapter%2022%20Achala%20%28verso%29%20-%201955.49.4.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Text, folio 115 (verso) from a Gandavyuha-sutra (Manuscript of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.4.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.4.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516966"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.1"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20Addresses%20a%20Bird%2C%20from%20Chapter%201%2C%20Verse%2047%20%28r%20-%201955.49.1%20-%20Cleveland%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 20 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and a parrot (recto); Text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.1)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.1"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516966"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.1"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20Addresses%20a%20Bird%2C%20from%20Chapter%201%2C%20Verse%2047%20%28r%20-%201955.49.1%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 20 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and a parrot (recto); Text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.1)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.1"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78704039"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.7"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%207.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.7)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517112"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.6.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20The%20Bodhisattva%20Samantabhadra%2C%20from%20Chapter%202%20%28recto%29%20-%201955.49.6.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Samantabhadra spinning clouds of things, folio 22 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.6.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.6.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517040"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.3.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20Addresses%20a%20Buck%2C%20from%20Chapter%2010%20Asha%20%28recto%20-%201955.49.3.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sudhana and an antelope, folio 73 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.3.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.3.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517081"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.5"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20and%20Two%20Deer%2C%20from%20Chapter%203%20Kalyanamitra%20Man%20-%201955.49.5%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 37 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and a pair of antelopes (recto); text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.5)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.5"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78918044"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1986.494.1"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1149-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP370821.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript Cover with Avalokiteshvara (The Bodhisattva of Infinite Compassion)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50819908"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA2000.40"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0601-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Stone fragment depicting narrative scenes in relief"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA2000.40 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "relief sculpture"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA2000.40"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "stone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q56867572"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1646305"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "AE.1977.0004.0001"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1799-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kroon%20van%20een%20Lama%2C%20anoniem%2C%20ca%201799%2C%20MAS-.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The crown of a teacher-monk (lama) depicting the transcendental Five Dhyani Buddhas"
+  },
+  "itemDescription": {
+   "xml:lang": "nl",
+   "type": "literal",
+   "value": "hoofdtooi in de collectie van het MAS (Antwerpen)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Museum aan de Stroom"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Belgium"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "headdress"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://search.mas.be/details/collect/115545"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78875767"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1995.233"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1100-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Chakrasamvara%20Mandala%20MET%20DP-15583-014.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Chakrasamvara Mandala"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78704213"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.5"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%205.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.5)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q90802612"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q304985"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "RCM0474"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "double flute"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Double flute, Nepalese"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Royal College of Music"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "double flute"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://museumcollections.rcm.ac.uk/collection/Details/collect/1824"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144616"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467kk"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467kk)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516990"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.1.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20text%2C%20from%20Chapter%201%2C%20Verse%2047%20%28verso%29%20-%201955.49.1.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Text, folio 20 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.1.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.1.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126119776"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2018.750"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1900-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Goddess Tripurasundari"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78918100"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1984.480a, b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1149-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%201984%20480ab%20O1.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Manuscript Covers: Prajnaparamita Flanked by Bodhisattvas (above); Vajrasattva(?) Flanked by Bodhisattvas (below)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144605"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467ll"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467ll)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517053"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.4"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20in%20a%20Landscape%2C%20from%20Chapter%2022%20Achala%20%28recto%20-%201955.49.4%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 115 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and a buffalo (recto); text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.4)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.4"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60475416"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1985.186"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nepal%2C%2014th%20century%20-%20Sakyamuni%20with%20a%20Disciple%20Thangka%20-%201985.186%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Nagarjuna (c. 150–250 CE) with a Buddhist Master"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1985.186)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1985.186"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q18713957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1368166"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1990.174"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1800-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Surendra%20Vikram%20Shah%20at%20the%20age%20of%2015%20with%20his%20prime%20minister.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Raja Surendra Vikram Shah at the age of 15 with his prime minister"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown Nepalese artist"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "San Diego Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.sdmart.org/collections/Asia/item/1990.174"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "paper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78878524"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1979.511"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DT5056.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Book Cover from a Manuscript of the Ashtasahasrika Prajnaparamita Sutra"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78714073"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2004.555.1a, b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1649-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%202004%20555%201ab%20Strm1.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Book Covers with Scenes from the Devimahatmya"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q18713957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1368166"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1990.174"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1800-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Surendra%20Vikram%20Shah%20at%20the%20age%20of%2015%20with%20his%20prime%20minister.jpeg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Raja Surendra Vikram Shah at the age of 15 with his prime minister"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown Nepalese artist"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "San Diego Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "watercolor painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.sdmart.org/collections/Asia/item/1990.174"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "paper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517152"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.7.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20Battles%20a%20Demon%20with%20a%20Kneeling%20Monk%2C%20Manjush%20-%201955.49.7.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Bodhisattva Samantabhadra purifies the path to enlightenment, with Manjushri, folio 348 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.7.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.7.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144664"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467gg"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467gg)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78713996"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2004.555.2a, b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1399-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%202004%20555%202a%20O1.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript Cover with Four Vidyadevis Accompanied by a Protective Deity"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516981"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.1.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20Addresses%20a%20Bird%2C%20from%20Chapter%201%2C%20Verse%2047%20%28r%20-%201955.49.1.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sudhana and a parrot, folio 20 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.1.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.1.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60516996"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.2"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20is%20Blessed%20by%20a%20Rishi%2C%20from%20Chapter%2016%20Prabhu%20-%201955.49.2%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 94 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and the rishi Bhishmottaranirgosha (recto); text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.2)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.2"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78704391"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.3"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%203.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.3)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820055"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1996.3"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1201-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Figure of the Crowned Buddha"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1996.3 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1996.3"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517004"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.2.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20is%20Blessed%20by%20a%20Rishi%2C%20from%20Chapter%2016%20Prabhu%20-%201955.49.2.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sudhana and the rishi Bhishmottaranirgosha, folio 94 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.2.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.2.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q112195606"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1700481"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "90.27"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1775-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20artist%2C%20Nepal%20-%20The%20Story%20of%20Pradyumna%E2%80%99s%20Birth%20-%2090.27%20-%20Minneapolis%20Institute%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The Story of Pradyumna’s Birth"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist, Nepal"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Minneapolis Institute of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78878147"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1985.398.10"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1775-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Page%20from%20a%20Dispersed%20Bhagavata%20Purana%20Manuscript%20%28Life%20of%20Krishna%29%20-%201985.398.10%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Page from a Dispersed Bhagavata Purana Manuscript (Life of Krishna)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1985.398.10)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60472531"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1973.69"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1648-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nepal%2C%2017th%20century%20-%20Thangka%20with%20Bejeweled%20Buddha%20Preaching%20-%201973.69%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Bejeweled Buddha Preaching"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1973.69)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1973.69"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144593"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467mm"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78918320"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1983.555.2,.3"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%201983%20555%202%203%20F%20sf.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Manuscript Covers with Buddhist Deities"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820091"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1991.176"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1601-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Figure of Surya, the Sun god, in his chariot"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1991.176 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1991.176"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517090"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.5.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20and%20Two%20Deer%2C%20from%20Chapter%203%20Kalyanamitra%20Man%20-%201955.49.5.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sudhana and a pair of antelopes, folio 37 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.5.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.5.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820062"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA2013.87"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1301-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Figure of Vajrapani"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA2013.87 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA2013.87"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50819957"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EAOS.63"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0801-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seated figure of the Buddha"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EAOS.63 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EAOS.63"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820053"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1994.135"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1201-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Figure of Samvara and his consort Vajravarahi"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1994.135 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1994.135"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144648"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467hh"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467hh)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78703963"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.9"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%209.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50819892"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1996.1"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0401-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seated figure of the Buddha"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1996.1 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1996.1"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "stone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78872962"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1981.465"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1400-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mandala%20of%20Chandra%2C%20God%20of%20the%20Moon%20MET%20DT5084.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Mandala of Chandra, God of the Moon"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78878231"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1987.246"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1200-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20The%20Goddess%20Mahasitavati%2C%20Folio%20from%20a%20Buddhist%20Manuscript%20-%201987.246%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The Goddess Mahasitavati, Folio from a Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "palm-leaf manuscript"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gouache paint"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78714150"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2005.80a, b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1649-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP158774.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Manuscript Covers with Goddesses Set in a Foliate Landscape"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78918234"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1984.496.34a, b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1149-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Pair%20of%20Hindu%20Manuscript%20Covers%20-%201984.496.34a%2C%20b%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Hindu Manuscript Covers"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78876373"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1994.452"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1450-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Acala%2C%20The%20Buddhist%20Protector%20MET%20DT3774.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Acala, The Buddhist Protector"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78876373"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1994.452"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1450-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DT3774.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Acala, The Buddhist Protector"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q91804712"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q860994"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "MA12493"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "fr",
+   "type": "literal",
+   "value": "Vishnu"
+  },
+  "itemDescription": {
+   "xml:lang": "fr",
+   "type": "literal",
+   "value": "sculpture népalaise"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Guimet Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "France"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "sculpture"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "copper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517030"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.3"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20Addresses%20a%20Buck%2C%20from%20Chapter%2010%20Asha%20%28recto%20-%201955.49.3%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio 73 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and an antelope (recto); text (verso)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.3)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.3"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517060"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.4.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20Sudhana%20in%20a%20Landscape%2C%20from%20Chapter%2022%20Achala%20%28recto%20-%201955.49.4.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Sudhana and a buffalo, folio 115 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.4.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.4.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820104"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA2005.77"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1601-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Seated figure of Tara wearing a foliate crown"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA2005.77 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA2005.77"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "wood"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78918391"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1976.192.1, .2"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1085-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP102603.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Manuscript Covers with Buddhist Deities"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1976.192.1, .2)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q112195583"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q1700481"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "70.42"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The Arhat Rob-abyor"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist, Nepal"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Minneapolis Institute of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126119221"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2021.100"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1830-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Portrait of Colonel Ranabir Singh Thapa"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by Bhajuman Chitrkar"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78607635"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2019.65"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1787-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20Folio%20from%20a%20Bhagavata%20Purana%20series%20-%202019.65%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Folio from a Bhagavata Purana series"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50819926"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1995.95"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0701-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Stone slab with yaksha, or nature spirit, in relief"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1995.95 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "relief sculpture"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1995.95"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "limestone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q52105841"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q860994"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "MA 5941"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Bhairava%20%28mus%C3%A9e%20Guimet%29%20%288602869201%29.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Shiva Mask. Bhairava"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "mask from Nepal"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Guimet Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "France"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "mask"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "copper"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q91804712"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q860994"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "MA12493"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1600-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "fr",
+   "type": "literal",
+   "value": "Vishnu"
+  },
+  "itemDescription": {
+   "xml:lang": "fr",
+   "type": "literal",
+   "value": "sculpture népalaise"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Guimet Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "France"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "sculpture"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "gold"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78658202"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2012.455"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1514-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP284700%20edt.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ushnishavijaya Enthroned in the Womb of a Stupa"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60476577"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1991.1081"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1649-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Thangka with Amitayus"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1991.1081)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1991.1081"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78714372"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2004.444"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1651-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%20-%20The%20Goddess%20Vasudhara%20Flanked%20by%20Kubera%20and%20a%20Fragmentary%20Durga%20-%202004.444%20-%20Metropolitan%20Museum%20of%20Art.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "The Goddess Vasudhara Flanked by Kubera and a Fragmentary Durga"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78918164"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1984.479.1a, b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1149-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DT7947.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Pair of Manuscript Covers with Buddhist Scenes"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78614771"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2015.299"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1777-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Vasudhara%20Mandala%20MET%20DP-17356-001.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Vasudhara Mandala"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517046"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.3.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20text%2C%20from%20Chapter%2010%20Asha%20%28verso%29%20-%201955.49.3.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Text, folio 73 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.3.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.3.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78704121"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.6"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%206.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.6)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50819962"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1999.58"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0901-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Figure of Yama, god of death on his buffalo"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1999.58 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1999.58"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "bronze"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144638"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467ii"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467ii)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517120"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.6.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20text%2C%20from%20Chapter%202%20%28verso%29%20-%201955.49.6.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Text, folio 22 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.6.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.6.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q50820073"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1999.93"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1401-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Stone linga"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "item EA1999.93 in the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "linga"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://jameelcentre.ashmolean.org/object/EA1999.93"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "stone"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517140"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.7.a"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Unknown%20-%20Leaf%20from%20Gandavyuha-%20Samantabhadra%2C%20Avalokiteshvara%20and%20Manjushri%2C%20from%20Ch%20-%201955.49.7.a%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Bodhisattva Manjushri with two forms of Avalokiteshvara, folio 348 (recto) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.7.a)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.7.a"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q126144627"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1982.467jj"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1449-01-01T00:00:00Z"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Manuscript of the Interpretation of Dreams"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 1982.467jj)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78704302"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.4"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%204.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.4)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q60517016"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q657415"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "1955.49.2.b"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1099-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20India%2C%20Pala%20period%20-%20Leaf%20from%20Gandavyuha-%20text%2C%20from%20Chapter%2016%20Prabhutopasika%20%28verso%29%20-%201955.49.2.b%20-%20Cleveland%20Museum%20of%20Art.tif"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Text, folio 94 (verso) from a Gandavyuha-sutra (Scripture of the Supreme Array)"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by unknown artist (1955.49.2.b)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Cleveland Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  },
+  "url": {
+   "type": "uri",
+   "value": "https://clevelandart.org/art/1955.49.2.b"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78704476"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "55.121.37.2"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "1349-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%2055%20121%2037%202.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Leaf from an Illuminated Buddhist Manuscript"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by anonymous painter (MET 55.121.37.2)"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q78656760"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q160236"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "2012.462"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP284710%20edt.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Mandala of the Sun God Surya Surrounded by Eight Planetary Deities"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting by Kitaharasa"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Metropolitan Museum of Art"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United States"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "painting"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q51753816"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1997.185"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0601-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nepalese%20Avalokiteshvara%20Statue%20in%20the%20Ashmolean%20Museum.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Stele with Avalokiteshvara holding a lotus"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Nepalese figurine in the collections of the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "stele"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.jameelcentre.ashmolean.org/object/EA1997.185"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "chlorite group"
+  }
+ },
+ {
+  "item": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q51753816"
+  },
+  "coll": {
+   "type": "uri",
+   "value": "http://www.wikidata.org/entity/Q636400"
+  },
+  "inv": {
+   "type": "literal",
+   "value": "EA1997.185"
+  },
+  "inception": {
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "type": "literal",
+   "value": "0601-01-01T00:00:00Z"
+  },
+  "image": {
+   "type": "uri",
+   "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nepalese%20Avalokiteshvara%20Statue%20in%20the%20Ashmolean%20Museum.jpg"
+  },
+  "itemLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Stele with Avalokiteshvara holding a lotus"
+  },
+  "itemDescription": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Nepalese figurine in the collections of the Ashmolean Museum, Oxford, UK"
+  },
+  "collLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "Ashmolean Museum"
+  },
+  "countryLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "United Kingdom"
+  },
+  "typeLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "figurine"
+  },
+  "url": {
+   "type": "uri",
+   "value": "http://www.jameelcentre.ashmolean.org/object/EA1997.185"
+  },
+  "materialLabel": {
+   "xml:lang": "en",
+   "type": "literal",
+   "value": "chlorite group"
+  }
+ }
+]

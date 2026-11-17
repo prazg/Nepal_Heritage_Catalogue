@@ -1,0 +1,410 @@
+{
+  "note": "Automated cross-reference report generated from open museum metadata and published repatriation entries. Presence of a collector/donor name or unlinked accession match is a research pointer, not a statement on legal status.",
+  "totalObjects": 8133,
+  "totalWithProvenance": 3771,
+  "totalWithCredit": 6640,
+  "linkedClaimMatches": [
+    {
+      "id": "aic-130700",
+      "source": "Art Institute of Chicago",
+      "title": "Necklace Inscribed with the Name of King Pratapamalladeva",
+      "accession": "2010.575",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/130700",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "lacma-40129",
+      "source": "Los Angeles County Museum of Art",
+      "title": "Buddha Shakyamuni and Scenes from the Life of the Buddha",
+      "accession": "M.82.165.6",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://collections.lacma.org/object/40129",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "aic-148368",
+      "source": "Art Institute of Chicago",
+      "title": "God Vishnu with Goddess Lakshmi and His Mount, Garuda, in Attendance",
+      "accession": "2014.1026",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/148368",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "aic-153537",
+      "source": "Art Institute of Chicago",
+      "title": "Bodhisattva Amoghapasha Lokeshvara",
+      "accession": "2014.1032",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/153537",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "aic-151120",
+      "source": "Art Institute of Chicago",
+      "title": "God Vishnu's Mount, Garuda, Standing with Hands in Gesture of Adoration (Anjalimudra)",
+      "accession": "2006.183",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/151120",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "aic-148361",
+      "source": "Art Institute of Chicago",
+      "title": "Goddess Tara with Hand in Gesture of Reassurance (Abhayamudra)",
+      "accession": "2014.1035",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/148361",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "aic-148371",
+      "source": "Art Institute of Chicago",
+      "title": "Jvaradeva, God of Fever",
+      "accession": "2014.1021",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/148371",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "ash-358255",
+      "source": "Ashmolean Museum, Oxford",
+      "title": "Stele with Avalokiteshvara holding a lotus",
+      "accession": "EA1997.185",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.ashmolean.org/collections-online#/item/ash-object-358255",
+      "hasClaimFlag": true
+    }
+  ],
+  "unlinkedClaimCandidates": [],
+  "returnedStillListedCheck": [],
+  "namedActorsInMetadata": [
+    {
+      "name": "Mary Shepherd Slusser",
+      "records": 568
+    },
+    {
+      "name": "Nasli & Alice Heeramaneck",
+      "records": 453
+    },
+    {
+      "name": "Robert S. Coles",
+      "records": 209
+    },
+    {
+      "name": "Philip Hofer",
+      "records": 105
+    },
+    {
+      "name": "John T. Hitchcock",
+      "records": 95
+    },
+    {
+      "name": "Spink & Son",
+      "records": 41
+    },
+    {
+      "name": "Marilynn & James Alsdorf",
+      "records": 35
+    },
+    {
+      "name": "Zimmerman Family",
+      "records": 31
+    },
+    {
+      "name": "Samuel Eilenberg",
+      "records": 29
+    },
+    {
+      "name": "Florence & Herbert Irving",
+      "records": 9
+    },
+    {
+      "name": "Sotheby's",
+      "records": 6
+    },
+    {
+      "name": "Evelyn Kossak",
+      "records": 3
+    },
+    {
+      "name": "John D. Rockefeller 3rd",
+      "records": 2
+    },
+    {
+      "name": "Christie's",
+      "records": 2
+    },
+    {
+      "name": "Avery Brundage",
+      "records": 1
+    },
+    {
+      "name": "Bonhams",
+      "records": 1
+    },
+    {
+      "name": "Krishna Riboud",
+      "records": 1
+    }
+  ],
+  "byInstitution": {
+    "British Museum": {
+      "total": 3678,
+      "strong": 3625,
+      "withProvenance": 2791,
+      "withCredit": 2981,
+      "withOpenImage": 0,
+      "withAnyImage": 1158
+    },
+    "Los Angeles County Museum of Art": {
+      "total": 861,
+      "strong": 830,
+      "withProvenance": 0,
+      "withCredit": 861,
+      "withOpenImage": 224,
+      "withAnyImage": 245
+    },
+    "Victoria and Albert Museum": {
+      "total": 666,
+      "strong": 655,
+      "withProvenance": 321,
+      "withCredit": 394,
+      "withOpenImage": 0,
+      "withAnyImage": 592
+    },
+    "Smithsonian — National Anthropological Archives": {
+      "total": 599,
+      "strong": 289,
+      "withProvenance": 0,
+      "withCredit": 598,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Cleveland Museum of Art": {
+      "total": 457,
+      "strong": 457,
+      "withProvenance": 436,
+      "withCredit": 457,
+      "withOpenImage": 456,
+      "withAnyImage": 456
+    },
+    "Smithsonian — Natural History, Anthropology": {
+      "total": 456,
+      "strong": 447,
+      "withProvenance": 0,
+      "withCredit": 456,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Wellcome Collection": {
+      "total": 394,
+      "strong": 290,
+      "withProvenance": 0,
+      "withCredit": 0,
+      "withOpenImage": 203,
+      "withAnyImage": 206
+    },
+    "Metropolitan Museum of Art": {
+      "total": 227,
+      "strong": 227,
+      "withProvenance": 0,
+      "withCredit": 227,
+      "withOpenImage": 166,
+      "withAnyImage": 166
+    },
+    "Harvard Art Museums": {
+      "total": 116,
+      "strong": 116,
+      "withProvenance": 2,
+      "withCredit": 116,
+      "withOpenImage": 112,
+      "withAnyImage": 112
+    },
+    "Smithsonian — Human Studies Film Archives": {
+      "total": 95,
+      "strong": 66,
+      "withProvenance": 0,
+      "withCredit": 95,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Asian Art Museum, San Francisco": {
+      "total": 92,
+      "strong": 92,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Art Institute of Chicago": {
+      "total": 84,
+      "strong": 84,
+      "withProvenance": 84,
+      "withCredit": 84,
+      "withOpenImage": 81,
+      "withAnyImage": 81
+    },
+    "Rubin Museum of Himalayan Art": {
+      "total": 84,
+      "strong": 83,
+      "withProvenance": 0,
+      "withCredit": 84,
+      "withOpenImage": 0,
+      "withAnyImage": 84
+    },
+    "Ashmolean Museum, Oxford": {
+      "total": 81,
+      "strong": 75,
+      "withProvenance": 81,
+      "withCredit": 81,
+      "withOpenImage": 0,
+      "withAnyImage": 43
+    },
+    "Minneapolis Institute of Art": {
+      "total": 63,
+      "strong": 60,
+      "withProvenance": 0,
+      "withCredit": 63,
+      "withOpenImage": 12,
+      "withAnyImage": 12
+    },
+    "Smithsonian — National Museum of Asian Art Archives": {
+      "total": 62,
+      "strong": 52,
+      "withProvenance": 0,
+      "withCredit": 61,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Smithsonian — Ralph Rinzler Folklife Archives": {
+      "total": 48,
+      "strong": 37,
+      "withProvenance": 0,
+      "withCredit": 47,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Musée de la musique, Paris": {
+      "total": 24,
+      "strong": 24,
+      "withProvenance": 24,
+      "withCredit": 0,
+      "withOpenImage": 0,
+      "withAnyImage": 23
+    },
+    "Musée des explorations du monde (MEM), Cannes": {
+      "total": 15,
+      "strong": 15,
+      "withProvenance": 15,
+      "withCredit": 9,
+      "withOpenImage": 0,
+      "withAnyImage": 15
+    },
+    "Smithsonian — National Museum of Asian Art": {
+      "total": 9,
+      "strong": 2,
+      "withProvenance": 9,
+      "withCredit": 9,
+      "withOpenImage": 9,
+      "withAnyImage": 9
+    },
+    "Musée Guimet": {
+      "total": 7,
+      "strong": 7,
+      "withProvenance": 1,
+      "withCredit": 7,
+      "withOpenImage": 2,
+      "withAnyImage": 5
+    },
+    "Musée Antoine Vivenel, Compiègne": {
+      "total": 3,
+      "strong": 3,
+      "withProvenance": 3,
+      "withCredit": 2,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Rijksmuseum": {
+      "total": 3,
+      "strong": 2,
+      "withProvenance": 0,
+      "withCredit": 0,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Les Abattoirs, musée d'art moderne et contemporain, Toulouse": {
+      "total": 1,
+      "strong": 0,
+      "withProvenance": 1,
+      "withCredit": 0,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Musée municipal, La Roche-sur-Yon": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 1,
+      "withCredit": 1,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Musée municipal, Nuits-Saint-Georges": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 1,
+      "withCredit": 0,
+      "withOpenImage": 0,
+      "withAnyImage": 1
+    },
+    "Musée des beaux-arts et d'archéologie, Besançon": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 1,
+      "withCredit": 1,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "Nasser D. Khalili Collection of Islamic Art": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 1,
+      "withAnyImage": 1
+    },
+    "Museum of Oriental Art": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    },
+    "San Diego Museum of Art": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 1,
+      "withAnyImage": 1
+    },
+    "Museum aan de Stroom": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 1,
+      "withAnyImage": 1
+    },
+    "Royal College of Music": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 0,
+      "withAnyImage": 0
+    }
+  }
+}

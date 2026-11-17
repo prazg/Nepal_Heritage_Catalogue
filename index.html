@@ -3,12 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nepalese heritage in collections abroad — open catalogue</title>
-<meta name="description" content="A single searchable catalogue of Nepalese objects, manuscripts and archives held in museums and libraries outside Nepal, built from open data, with a repatriation tracker.">
+<title>Nepalese heritage in collections abroad — Nepal Heritage Catalogue</title>
+<meta name="description" content="A static, searchable catalogue of over 8,100 Nepalese objects, manuscripts and archives held in museums and libraries outside Nepal, built from open data, with provenance insights and a repatriation tracker.">
+<meta property="og:title" content="Nepalese heritage in collections abroad — Nepal Heritage Catalogue">
+<meta property="og:description" content="Searchable open-data catalogue of Nepalese sculpture, paintings, manuscripts, coins, photographs and archives held outside Nepal, with a sourced repatriation tracker.">
+<meta property="og:type" content="website">
+<link rel="alternate" type="text/plain" href="llms.txt" title="LLM & AI Research Summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Nepal Heritage Catalogue — Nepalese heritage in collections abroad",
+  "alternateName": "विदेशमा रहेका नेपाली सम्पदा",
+  "description": "A searchable catalogue of Nepalese objects, manuscripts, photographs and archival collections held in institutions outside Nepal, compiled from museum open data, permitted collection exports, finding aids and published repatriation reporting.",
+  "url": "https://github.com/prazg/Nepal_Heritage_Catalogue",
+  "inLanguage": ["en", "ne"],
+  "isAccessibleForFree": true,
+  "keywords": ["Nepal", "cultural heritage", "Newar art", "Kathmandu Valley", "museum open data", "manuscripts", "provenance", "repatriation"],
+  "distribution": [
+    { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "data/all_objects.json" },
+    { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "data/objects.csv" },
+    { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "data/curated.json" }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to catalogue</a>
@@ -17,10 +39,14 @@
   <div class="wrap">
     <p class="deva" lang="ne">विदेशमा रहेका नेपाली सम्पदा</p>
     <h1>Nepalese heritage in collections abroad</h1>
-    <p class="lede">Sculpture, paintings, manuscripts, photographs and papers from Nepal held by museums and archives outside the country, gathered from their open data into one place. Every record links back to the holding institution.</p>
+    <p class="lede">Sculpture, paintings, manuscripts, coins, photographs and papers from Nepal held by museums and archives outside the country, gathered from their open data into one place. Every record links back to the holding institution.</p>
     <form class="search" role="search" onsubmit="return false">
-      <label for="q" class="visually-hidden">Search the catalogue</label>
-      <input id="q" type="search" placeholder="Search by deity, place, material, donor, accession number…" autocomplete="off">
+      <label for="q" class="visually-hidden">Search the catalogue (English, Nepali Devanagari, or Sanskrit transliteration)</label>
+      <div class="search-box">
+        <input id="q" type="search" placeholder="Search in English or नेपाली — deity, place (Patan / पाटन), material, donor, accession… (press /)" autocomplete="off" spellcheck="false">
+        <button type="button" id="q-clear" class="q-clear" hidden aria-label="Clear search">×</button>
+      </div>
+      <div class="search-meta" id="search-meta" aria-live="polite"></div>
     </form>
     <p class="stamp" id="stamp"></p>
   </div>
@@ -28,55 +54,77 @@
 
 <nav class="tabs" aria-label="Catalogue sections">
   <div class="wrap" role="tablist">
-    <button role="tab" data-tab="objects" aria-selected="true">Objects <span data-count="objects"></span></button>
-    <button role="tab" data-tab="archives" aria-selected="false">Archives and manuscripts <span data-count="archives"></span></button>
-    <button role="tab" data-tab="institutions" aria-selected="false">Institutions <span data-count="institutions"></span></button>
-    <button role="tab" data-tab="repatriation" aria-selected="false">Repatriation <span data-count="repatriation"></span></button>
-    <button role="tab" data-tab="about" aria-selected="false">About the data</button>
+    <button role="tab" id="tab-objects" aria-controls="panel-objects" data-tab="objects" aria-selected="true" tabindex="0">Objects <span data-count="objects"></span></button>
+    <button role="tab" id="tab-insights" aria-controls="panel-insights" data-tab="insights" aria-selected="false" tabindex="-1">Insights</button>
+    <button role="tab" id="tab-archives" aria-controls="panel-archives" data-tab="archives" aria-selected="false" tabindex="-1">Archives and manuscripts <span data-count="archives"></span></button>
+    <button role="tab" id="tab-institutions" aria-controls="panel-institutions" data-tab="institutions" aria-selected="false" tabindex="-1">Institutions <span data-count="institutions"></span></button>
+    <button role="tab" id="tab-repatriation" aria-controls="panel-repatriation" data-tab="repatriation" aria-selected="false" tabindex="-1">Repatriation <span data-count="repatriation"></span></button>
+    <button role="tab" id="tab-about" aria-controls="panel-about" data-tab="about" aria-selected="false" tabindex="-1">About the data</button>
   </div>
 </nav>
 
 <main id="main" class="wrap">
 
-  <section id="panel-objects" data-panel="objects">
+  <section id="panel-objects" role="tabpanel" aria-labelledby="tab-objects" data-panel="objects">
     <div class="layout">
       <aside class="filters" aria-label="Filter objects">
-        <fieldset>
-          <legend>Held by</legend>
-          <div id="f-source"></div>
-        </fieldset>
-        <label class="field">Object type
-          <select id="f-type"><option value="">All types</option></select>
-        </label>
-        <label class="field">Period
-          <select id="f-century"><option value="">All periods</option></select>
-        </label>
-        <label class="check"><input type="checkbox" id="f-open"> Only records with an openly licensed image</label>
-        <label class="check"><input type="checkbox" id="f-prov"> Only records with provenance text</label>
-        <label class="check"><input type="checkbox" id="f-weak"> Include weak keyword matches</label>
-        <label class="field">Sort
-          <select id="f-sort">
-            <option value="rel">Institution order</option>
-            <option value="old">Earliest period first</option>
-            <option value="title">Title A–Z</option>
-          </select>
-        </label>
-        <button type="button" class="linkish" id="reset">Clear filters</button>
+        <details id="filter-drawer" open>
+          <summary class="drawer-toggle">Filter &amp; sort <span id="active-filter-badge" hidden></span></summary>
+          <div class="drawer-body">
+            <fieldset>
+              <legend>Held by</legend>
+              <div id="f-source"></div>
+              <button type="button" class="linkish small-btn" id="toggle-sources" hidden></button>
+            </fieldset>
+            <label class="field">Category
+              <select id="f-type"><option value="">All categories</option></select>
+            </label>
+            <label class="field">Period
+              <select id="f-century"><option value="">All periods</option></select>
+            </label>
+            <label class="check"><input type="checkbox" id="f-open"> Only records with an openly licensed image</label>
+            <label class="check"><input type="checkbox" id="f-prov"> Only records with provenance text</label>
+            <label class="check"><input type="checkbox" id="f-claim"> Only records with a repatriation note</label>
+            <label class="check"><input type="checkbox" id="f-weak"> Include weak keyword matches</label>
+            <label class="check"><input type="checkbox" id="f-smart" checked> Smart multilingual &amp; synonym search</label>
+            <label class="field">Sort
+              <select id="f-sort">
+                <option value="rel">Institution order</option>
+                <option value="old">Earliest period first</option>
+                <option value="new">Latest period first</option>
+                <option value="title">Title A–Z</option>
+              </select>
+            </label>
+            <button type="button" class="linkish" id="reset">Clear all filters</button>
+          </div>
+        </details>
       </aside>
       <div>
-        <p class="resultline" id="resultline" aria-live="polite"></p>
+        <div class="toolbar">
+          <p class="resultline" id="resultline" aria-live="polite"></p>
+          <div class="export-bar" aria-label="Export current view">
+            <button type="button" class="chip-btn" id="export-csv" title="Download matching records as CSV">Export CSV</button>
+            <button type="button" class="chip-btn" id="export-json" title="Download matching records as JSON">Export JSON</button>
+          </div>
+        </div>
+        <div id="did-you-mean" class="did-you-mean" hidden></div>
         <ul class="grid" id="grid"></ul>
         <div class="more"><button type="button" id="more">Show more</button></div>
       </div>
     </div>
   </section>
 
-  <section id="panel-archives" data-panel="archives" hidden>
+  <section id="panel-insights" role="tabpanel" aria-labelledby="tab-insights" data-panel="insights" hidden>
+    <p class="intro">Visual summary across collections, historical periods, object categories, provenance completeness and published repatriation cases. Select any bar to filter the catalogue.</p>
+    <div id="insights-body" class="insights-grid"></div>
+  </section>
+
+  <section id="panel-archives" role="tabpanel" aria-labelledby="tab-archives" data-panel="archives" hidden>
     <p class="intro">Archival collections, manuscript holdings and surrogate copies. These are collection-level descriptions rather than item lists; follow each link for the finding aid or catalogue.</p>
     <ul class="rows" id="archive-list"></ul>
   </section>
 
-  <section id="panel-institutions" data-panel="institutions" hidden>
+  <section id="panel-institutions" role="tabpanel" aria-labelledby="tab-institutions" data-panel="institutions" hidden>
     <p class="intro">Institutions covered so far. Those marked as harvested contribute records to the Objects tab; the rest need a manual search or a data export.</p>
     <div class="tablewrap"><table class="inst" id="inst-table">
       <thead><tr><th scope="col">Institution</th><th scope="col">Records here</th><th scope="col">Access</th><th scope="col">Reuse terms</th><th scope="col">Notes</th><th scope="col">Links</th></tr></thead>
@@ -84,29 +132,36 @@
     </table></div>
   </section>
 
-  <section id="panel-repatriation" data-panel="repatriation" hidden>
+  <section id="panel-repatriation" role="tabpanel" aria-labelledby="tab-repatriation" data-panel="repatriation" hidden>
     <p class="intro">Returns, agreements and open claims reported in published sources. This is not a complete register: many claims are handled privately, and entries reflect what sources reported at the time. Check the linked sources before relying on any entry.</p>
     <div class="statusfilter" id="statusfilter" role="group" aria-label="Filter by status"></div>
     <ol class="claims" id="claim-list"></ol>
   </section>
 
-  <section id="panel-about" data-panel="about" hidden>
+  <section id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about" hidden>
     <div class="prose" id="about"></div>
   </section>
 </main>
 
 <dialog id="detail" aria-labelledby="d-title">
-  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <div class="dialog-bar">
+    <div class="dialog-nav">
+      <button type="button" class="nav-btn" id="d-prev" aria-label="Previous object">← Previous</button>
+      <button type="button" class="nav-btn" id="d-next" aria-label="Next object">Next →</button>
+    </div>
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  </div>
   <div id="d-body"></div>
 </dialog>
 
 <footer class="foot">
-  <div class="wrap">
-    <p>Records are copied from institutional open data and remain subject to each institution's terms. Corrections and additions are welcome through the project repository.</p>
+  <div class="wrap foot-inner">
+    <p>Records are copied from institutional open data and remain subject to each institution's terms. Corrections and additions are welcome through the <a href="https://github.com/prazg/Nepal_Heritage_Catalogue" target="_blank" rel="noopener">project repository</a>.</p>
+    <p class="small-links"><a href="data/objects.csv">CSV</a> · <a href="data/all_objects.json">JSON</a> · <a href="data/provenance_report.json">Provenance audit</a> · <a href="llms.txt">llms.txt</a></p>
   </div>
 </footer>
 
-<script src="data/data.js"></script>
-<script src="assets/app.js"></script>
+<script src="data/data.js" defer></script>
+<script src="assets/app.js" defer></script>
 </body>
 </html>

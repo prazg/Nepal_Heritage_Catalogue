@@ -15,7 +15,8 @@ import json, pathlib, re, time, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "nepal-heritage-abroad/1.0 (non-commercial research catalogue)"}
-recs = json.load(open(ROOT / "data" / "joconde_objects.json"))
+with open(ROOT / "data" / "joconde_objects.json", encoding="utf-8") as _f:
+    recs = json.load(_f)
 out = {}
 for o in recs:
     ref = o["id"][3:]
@@ -31,5 +32,6 @@ for o in recs:
 
     out[ref] = {"IMG": grab("IMG"), "DIFFU": grab("DIFFU"), "COPY": grab("COPY"), "PHOT": grab("PHOT")}
     time.sleep(1.5)
-json.dump(out, open(ROOT / "data" / "raw" / "joconde_pop_images.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "raw" / "joconde_pop_images.json", "w", encoding="utf-8") as _f:
+    json.dump(out, _f, indent=1, ensure_ascii=False)
 print(len(out), "records;", sum(bool(v["IMG"]) for v in out.values()), "with images")

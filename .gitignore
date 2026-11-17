@@ -1,0 +1,21 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Secrets & local environment variables (e.g. HARVARD_API_KEY, GEMINI_API_KEY)
+.env
+.env.*
+!.env.example
+
+# Static site staging directory (used by GitHub Actions Pages build)
+_site/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -65,7 +65,8 @@ for q in QUERIES:
     pd_ids |= set(res)
 print(f"public-domain subset: {len(pd_ids)}")
 
-json.dump({"results": list(found.values()), "public_domain_ids": sorted(pd_ids)}, open(ROOT / "data" / "raw" / "lacma.json", "w"))
+with open(ROOT / "data" / "raw" / "lacma.json", "w", encoding="utf-8") as _f:
+    json.dump({"results": list(found.values()), "public_domain_ids": sorted(pd_ids)}, _f, ensure_ascii=False)
 
 objects = []
 for oid, r in found.items():
@@ -95,6 +96,7 @@ for oid, r in found.items():
         "strength": "strong" if strong else "weak",
     })
 
-json.dump(objects, open(ROOT / "data" / "lacma_objects.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "lacma_objects.json", "w", encoding="utf-8") as _f:
+    json.dump(objects, _f, indent=1, ensure_ascii=False)
 from collections import Counter
 print(len(objects), "objects;", Counter(o["strength"] for o in objects), "; open images", sum(o["openImage"] for o in objects))

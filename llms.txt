@@ -1,0 +1,49 @@
+# Nepal Heritage Catalogue (विदेशमा रहेका नेपाली सम्पदा)
+
+> A static, open-source, searchable catalogue of 8,133 Nepalese objects, manuscripts, photographs, and archival records held across 32 collections outside Nepal, built from institutional open data, museum exports used with permission, hand-curated archival finding aids, and a sourced repatriation tracker.
+
+Last built: 2026-11-17
+
+## Key Datasets & Machine-Readable Endpoints
+
+- [data/all_objects.json](data/all_objects.json): Complete normalised object catalogue (8,133 records, UTF-8 JSON).
+- [data/objects.csv](data/objects.csv): Flat CSV export of all object records.
+- [data/curated.json](data/curated.json): Hand-curated archival collections (16), institutional access profiles (20), and sourced repatriation register (33 cases).
+- [data/catalogue_summary.json](data/catalogue_summary.json): Aggregate statistics by institution, country, period, category, and repatriation status.
+- [data/provenance_report.json](data/provenance_report.json): Automated cross-reference audit between harvested museum records, named collectors/donors, and repatriation entries.
+
+## Object Record Schema
+
+Each object in `data/all_objects.json` and `window.NEPAL_DATA.objects` contains:
+- `id`: Stable prefixed identifier (`met-`, `aic-`, `cma-`, `vam-`, `wc-`, `ham-`, `si-`, `bm-`, `ash-`, `rubin-`, `aam-`, `lacma-`, `jc-`, `mia-`, `rijks-`, `wd-`, `guimet-`).
+- `source`, `country`: Holding institution and country.
+- `title`, `date`, `century`, `sortYear`: Title, museum date text, normalised period bucket (including `Pre-1st c. (BCE)` and Nepal Sambat / Vikram Samvat / Saka conversions), and approximate sort year.
+- `category`, `type`, `medium`, `place`, `accession`: Harmonised category (16 classes), museum object type, materials/technique, origin/culture, and inventory number.
+- `credit`, `provenance`, `actors`: Credit line, published provenance/acquisition text, and indexed collector/donor names.
+- `url`, `image`, `thumb`, `openImage`, `dataLicence`: Direct link to holding institution, image URLs, and per-record reuse terms.
+- `matchBasis`, `strength`: Why the record matched (`strong` = Nepal/Kathmandu Valley/Newar in place, culture, or title; `weak` = keyword match in notes/citations).
+- `claim`: Present only when a published source links that exact object to a repatriation request or stolen-heritage listing.
+
+## Top Holding Collections Covered
+
+- British Museum: 3,678 records
+- Los Angeles County Museum of Art: 861 records
+- Victoria and Albert Museum: 666 records
+- Smithsonian — National Anthropological Archives: 599 records
+- Cleveland Museum of Art: 457 records
+- Smithsonian — Natural History, Anthropology: 456 records
+- Wellcome Collection: 394 records
+- Metropolitan Museum of Art: 227 records
+- Harvard Art Museums: 116 records
+- Smithsonian — Human Studies Film Archives: 95 records
+- Asian Art Museum, San Francisco: 92 records
+- Art Institute of Chicago: 84 records
+- Rubin Museum of Himalayan Art: 84 records
+- Ashmolean Museum, Oxford: 81 records
+- Minneapolis Institute of Art: 63 records
+
+## Ethical & Legal Caveats
+
+1. Inclusion in this catalogue implies nothing about an object's legal or ethical status. Published provenance is reproduced as given by each institution; absence of provenance is not evidence either way.
+2. Reuse terms belong to each holding institution (`CC0` for Met Open Access, AIC, Cleveland, Smithsonian, Mia, Rijksmuseum, Wikidata; `CC BY-NC-SA 4.0` for British Museum records used with permission; `Licence Ouverte 2.0` for French Joconde metadata; per-item licences for Wellcome, V&A, Harvard, LACMA, Rubin, Ashmolean, and Guimet).
+3. Repatriation entries summarise published reporting and NHRC documentation as of the cited dates; always verify against the linked primary sources.

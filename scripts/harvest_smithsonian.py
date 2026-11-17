@@ -48,7 +48,8 @@ with ThreadPoolExecutor(16) as ex:
         if i % 256 == 0:
             print(f"  {UNITS[i // 256 - 1]} done, {len(found)} candidate records so far")
 
-json.dump(found, open(RAW / "smithsonian.json", "w"), ensure_ascii=False)
+with open(RAW / "smithsonian.json", "w", encoding="utf-8") as _f:
+    json.dump(found, _f, ensure_ascii=False)
 print("candidates:", len(found))
 
 # ---------------------------------------------------------------- normalise
@@ -95,7 +96,13 @@ for r in found:
     cc0 = (media.get("usage") or {}).get("access") == "CC0"
     places = [str(i.get("content", "")) for i in ft.get("place", []) or []]
     prov = " ".join(str(i.get("content", "")) for i in ft.get("notes", []) or [] if i.get("label") == "Provenance")
-    link = dn.get("record_link") or ct.get("record_link") or dn.get("guid") or ct.get("guid") or ""
+    link = (
+        dn.get("record_link")
+        or ct.get("record_link")
+        or dn.get("guid")
+        or ct.get("guid")
+        or (f"https://collections.si.edu/search/detail/{key}" if key else "")
+    )
     obj_date = first(ft, "date", "Date") or first(ft, "date", "Collection Date") or first(ft, "unitdate") or ""
     sets = [str(i.get("content", "")) for i in ft.get("setName", []) or []]
     collection = max(sets, key=len) if sets else ""
@@ -115,6 +122,7 @@ for r in found:
         "matchBasis": "Nepal in place/culture/title" if strength == "strong" else "Nepal mentioned only in notes or citations — check",
         "strength": strength})
 
-json.dump(out, open(ROOT / "data" / "smithsonian_objects.json", "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "smithsonian_objects.json", "w", encoding="utf-8") as _f:
+    json.dump(out, _f, indent=1, ensure_ascii=False)
 from collections import Counter
 print(Counter((o["source"], o["strength"]) for o in out))

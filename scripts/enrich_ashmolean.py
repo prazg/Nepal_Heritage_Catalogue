@@ -36,7 +36,8 @@ def working_image(rs_id):
     return ""
 
 path = ROOT / "data" / "ashmolean_objects.json"
-objs = json.load(open(path))
+with open(path, encoding="utf-8") as _f:
+    objs = json.load(_f)
 raw = {}
 for n, o in enumerate(objs, 1):
     rid = o["id"].split("-", 1)[1]
@@ -61,7 +62,9 @@ for n, o in enumerate(objs, 1):
         print(f"  {n}/{len(objs)}")
     time.sleep(1.5)
 
-json.dump(raw, open(ROOT / "data" / "raw" / "ashmolean_items.json", "w"), indent=1, ensure_ascii=False)
-json.dump(objs, open(path, "w"), indent=1, ensure_ascii=False)
+with open(ROOT / "data" / "raw" / "ashmolean_items.json", "w", encoding="utf-8") as _f:
+    json.dump(raw, _f, indent=1, ensure_ascii=False)
+with open(path, "w", encoding="utf-8") as _f:
+    json.dump(objs, _f, indent=1, ensure_ascii=False)
 print(len(raw), "items read;", sum(bool(o.get("imageCandidate")) for o in objs), "with images;",
       sum(bool(o.get("provenance")) for o in objs), "with credit/acquisition")

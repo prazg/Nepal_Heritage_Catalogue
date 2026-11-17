@@ -1,0 +1,32 @@
+name: Validate Catalogue & Code
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python syntax across scripts
+        run: python3 -m py_compile scripts/*.py tests/*.py
+
+      - name: Run unit tests & full data validation
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 scripts/validate_data.py
+
+      - name: Check frontend JavaScript syntax
+        run: node --check assets/app.js
