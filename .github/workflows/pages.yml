@@ -23,12 +23,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.13"
 
       - name: Validate catalogue data & run tests
         run: |
@@ -40,19 +40,19 @@ jobs:
           mkdir -p _site/data
           cp index.html llms.txt _site/
           cp -r assets images _site/
-          for f in data.js all_objects.json objects.csv curated.json catalogue_summary.json provenance_report.json; do
+          for f in data.js all_objects.json objects.csv curated.json catalogue_summary.json provenance_report.json harvest_log.json; do
             cp "data/$f" "_site/data/$f"
           done
           du -sh _site _site/data _site/images
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload static site artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

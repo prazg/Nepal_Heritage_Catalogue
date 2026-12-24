@@ -2,10 +2,11 @@
 """
 Harvest Nepal-related museum holdings outside Nepal via Wikidata's public SPARQL service.
 
-Why: Major collections without open REST APIs (e.g. Museum of Fine Arts Boston, Walters Art Museum,
-Brooklyn Museum, Philadelphia Museum of Art, Museum Rietberg, Ethnologisches Museum Berlin,
-Kunsthistorisches Museum, Art Gallery of New South Wales, Royal Ontario Museum, Norton Simon Museum)
-have Nepalese objects catalogued in Wikidata (CC0) with inventory numbers and Wikimedia Commons images.
+Why: some collections without an open API have Nepalese objects described in Wikidata (CC0), with inventory
+numbers and Wikimedia Commons images. Coverage is thin: about 30 items in all give Nepal as country of origin
+and about 130 were made in a place in Nepal, and most of those are held by museums harvested directly here
+(counted 24 Dec 2026). Large Nepalese holdings such as those of the Museum of Fine Arts, Boston, the Brooklyn
+Museum or the Philadelphia Museum of Art are not in Wikidata, so finding nothing for them here means nothing.
 
 Deduplication: Skips institutions already harvested directly in this repository so no object is
 counted twice.
@@ -17,35 +18,43 @@ import json
 import pathlib
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import century_bucket, write_json
+from common import century_bucket
+from harvest_store import settle_file
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 ENDPOINT = "https://query.wikidata.org/sparql"
-UA = "nepal-heritage-abroad-catalogue/1.0 (https://github.com/prazg/Nepal_Heritage_Catalogue; non-commercial research)"
+UA = "NepalHeritageCatalogue/1.2 (https://github.com/prazg/Nepal_Heritage_Catalogue)"
 
-# Institutions already directly harvested via dedicated scripts — skip to prevent duplicates
+# Institutions already directly harvested via dedicated scripts — skip to prevent duplicates.
+# Every code below was checked against its Wikidata label on 24 Dec 2026. Look a code up before adding it:
+# six of the earlier ones belonged to unrelated things (a pufferfish, a list of locomotives, a temple)
+# and two to nothing at all.
 ALREADY_HARVESTED_QIDS = {
     "Q160236",    # Metropolitan Museum of Art
     "Q239303",    # Art Institute of Chicago
     "Q657415",    # Cleveland Museum of Art
     "Q213322",    # Victoria and Albert Museum
-    "Q1519045",   # Wellcome Collection
+    "Q7981191",   # Wellcome Collection
     "Q3783572",   # Harvard Art Museums
     "Q6373",      # British Museum
     "Q1641836",   # Los Angeles County Museum of Art
-    "Q1275567",   # Rubin Museum of Art
+    "Q63751",     # Rubin Museum of Art
     "Q636400",    # Ashmolean Museum
-    "Q727496",    # Asian Art Museum (San Francisco)
+    "Q727277",    # Asian Art Museum of San Francisco
     "Q1700481",   # Minneapolis Institute of Art
     "Q131626",    # Smithsonian Institution
-    "Q748576",    # Freer Gallery of Art
-    "Q1970945",   # Arthur M. Sackler Gallery
+    "Q1075126",   # Freer Gallery of Art
+    "Q259767",    # Arthur M. Sackler Gallery (Washington)
+    "Q105749808", # National Museum of Asian Art
+    "Q2493390",   # Arthur M. Sackler Museum (Harvard)
     "Q190804",    # Rijksmuseum
     "Q1568434",   # Yale University Art Gallery
 }
@@ -59,22 +68,13 @@ ALREADY_HARVESTED_NAMES = re.compile(
     re.I,
 )
 
-SPARQL = """
+DETAILS = """
 SELECT DISTINCT ?item ?itemLabel ?itemDescription ?coll ?collLabel ?countryLabel
                 ?inv ?inception ?materialLabel ?typeLabel ?image ?url
 WHERE {
-  { ?item wdt:P495 wd:Q837 . }                              # country of origin: Nepal
-  UNION
-  { ?item wdt:P1071 ?loc . ?loc wdt:P131* wd:Q837 . }       # location of creation within Nepal
-  UNION
-  { ?item wdt:P189 ?disc . ?disc wdt:P131* wd:Q837 . }      # location of discovery within Nepal
-  UNION
-  { ?item wdt:P2596 wd:Q842400 . }                          # culture: Newar
-  UNION
-  { ?item wdt:P2596 wd:Q1292296 . }                         # culture: Licchavi
-
+  %s
   ?item wdt:P195 ?coll .                                    # held in collection
-  FILTER(?coll != wd:Q13204098)                             # exclude generic private collection
+  FILTER(?coll != wd:Q768717)                               # exclude generic private collection
   OPTIONAL { ?coll wdt:P17 ?country . }
   FILTER(!BOUND(?country) || ?country != wd:Q837)           # outside Nepal
 
@@ -90,6 +90,21 @@ WHERE {
 LIMIT 2000
 """
 
+SELECTIONS = ["""  { ?item wdt:P495 wd:Q837 . }                              # country of origin: Nepal
+  UNION
+  { ?item wdt:P1071 ?loc . ?loc wdt:P131* wd:Q837 . }       # location of creation within Nepal
+  UNION
+  { ?item wdt:P189 ?disc . ?disc wdt:P131* wd:Q837 . }      # location of discovery within Nepal
+  UNION
+  { ?item wdt:P2596 wd:Q524007 . }                          # culture: Newar people
+  UNION
+  { ?item wdt:P2596 wd:Q3242360 . }                         # culture: Licchavi kingdom""", """
+  # origin given as a region of Nepal, such as Dolpo. "South Asia" also has Nepal among its countries,
+  # which would bring in Qur'ans from Pakistan, so the region must lie in Nepal alone. Asked separately
+  # because the two together are too heavy for the public service.
+  ?reg wdt:P17 wd:Q837 . ?item wdt:P495 ?reg .
+  FILTER NOT EXISTS { ?reg wdt:P17 ?other . FILTER(?other != wd:Q837) }"""]
+
 COLLECTION_ALIASES = {
     "Guimet Museum": "Musée Guimet",
     "Musée national des arts asiatiques - Guimet": "Musée Guimet",
@@ -97,13 +112,20 @@ COLLECTION_ALIASES = {
 
 
 def query_sparql(q: str):
-    params = urllib.parse.urlencode({"query": q, "format": "json"})
     req = urllib.request.Request(
-        f"{ENDPOINT}?{params}",
+        ENDPOINT,
+        data=urllib.parse.urlencode({"query": q}).encode(),
         headers={"User-Agent": UA, "Accept": "application/sparql-results+json"},
     )
-    with urllib.request.urlopen(req, timeout=90) as r:
-        return json.loads(r.read().decode("utf-8"))
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 3:
+                raise
+            print("  Wikidata asks for a pause; waiting 70 seconds")
+            time.sleep(70)
 
 
 def format_inception(val: str) -> str:
@@ -118,9 +140,13 @@ def format_inception(val: str) -> str:
     return str(yr)
 
 
-data = query_sparql(SPARQL)
-bindings = (data.get("results") or {}).get("bindings") or []
-write_json(RAW / "wikidata.json", bindings)
+problem = ""
+try:
+    bindings = []
+    for selection in SELECTIONS:
+        bindings += (query_sparql(DETAILS % selection).get("results") or {}).get("bindings") or []
+except Exception as e:
+    bindings, problem = [], f"the query failed ({type(e).__name__}: {e})"
 
 grouped = {}
 for b in bindings:
@@ -196,11 +222,11 @@ for qid, r in sorted(grouped.items()):
         "url": r["url"].replace("http://www.wikidata.org/", "https://www.wikidata.org/"),
         "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)" if commons_img else "CC0 (Wikidata)",
         "matchBasis": ("Wikidata P495=Nepal, though title/description suggests possible non-Nepalese origin — check"
-                       if suspect else "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture"),
+                       if suspect else "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture"),
         "strength": "weak" if suspect else "strong",
     })
 
-write_json(ROOT / "data" / "wikidata_objects.json", objects)
+objects = settle_file("Wikidata (other collections)", objects, "wikidata_objects.json", problem, bindings, "wikidata.json")
 from collections import Counter
 print(f"Wikidata: {len(objects)} objects across {len(set(o['source'] for o in objects))} institutions; with Commons image: {sum(o['openImage'] for o in objects)}")
 print("Top institutions:", Counter(o["source"] for o in objects).most_common(12))

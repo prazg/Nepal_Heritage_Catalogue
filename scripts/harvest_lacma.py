@@ -12,13 +12,16 @@ Output: data/raw/lacma.json and data/lacma_objects.json
 
 Run:  python3 scripts/harvest_lacma.py
 """
-import json, pathlib, re, time, urllib.request
+import json, pathlib, re, sys, time, urllib.request
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from harvest_store import settle_file
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://collections.lacma.org/api/search"
 UA = "nepal-heritage-abroad/1.0 (non-commercial research catalogue)"
 QUERIES = ["nepal", "kathmandu", "newar", "bhaktapur", "patan", "lalitpur"]
-NEPAL = re.compile(r"\bnepal|kathmandu|bhaktapur|lalitpur|patan\b|\bnewar", re.I)
+NEPAL = re.compile(r"\bnepal|kathmandu|bhaktapur|lalitpur|patan\b|\bnewar(?!k)", re.I)
 PER_PAGE = 48
 
 
@@ -52,21 +55,19 @@ def run(query, public_domain=False):
     return out, total
 
 
-found = {}
-for q in QUERIES:
-    res, total = run(q)
-    new = len(set(res) - set(found))
-    found.update(res)
-    print(f"'{q}': {total} results, {new} new (running total {len(found)})")
-
-pd_ids = set()
-for q in QUERIES:
-    res, total = run(q, public_domain=True)
-    pd_ids |= set(res)
-print(f"public-domain subset: {len(pd_ids)}")
-
-with open(ROOT / "data" / "raw" / "lacma.json", "w", encoding="utf-8") as _f:
-    json.dump({"results": list(found.values()), "public_domain_ids": sorted(pd_ids)}, _f, ensure_ascii=False)
+found, pd_ids, problem = {}, set(), ""
+try:
+    for q in QUERIES:
+        res, total = run(q)
+        new = len(set(res) - set(found))
+        found.update(res)
+        print(f"'{q}': {total} results, {new} new (running total {len(found)})")
+    for q in QUERIES:
+        res, total = run(q, public_domain=True)
+        pd_ids |= set(res)
+    print(f"public-domain subset: {len(pd_ids)}")
+except RuntimeError as e:
+    problem = str(e)
 
 objects = []
 for oid, r in found.items():
@@ -81,22 +82,28 @@ for oid, r in found.items():
     imgs = sorted(o.get("images") or [], key=lambda i: i.get("displayOrder", 99))
     rend = (imgs[0].get("renditions") or {}) if imgs else {}
     is_pd = oid in pd_ids
-    objects.append({
+    img = rend.get("desktop") or rend.get("primary") or ""
+    rec = {
         "source": "Los Angeles County Museum of Art", "country": "USA", "id": f"lacma-{oid}",
         "title": title, "date": o.get("dated") or "", "type": o.get("classification") or "",
         "medium": o.get("medium") or "", "place": "; ".join(places),
         "accession": o.get("accessionNumber") or "", "credit": "; ".join(x for x in [o.get("creditLine") or "", artists] if x),
         "provenance": "", "description": o.get("department") or "",
-        # Public-domain images: LACMA releases these without restriction. Others: shown from LACMA's server for identification.
-        "image": rend.get("desktop") or rend.get("primary") or "",
-        "openImage": bool(is_pd and (rend.get("desktop") or rend.get("primary"))),
+        # LACMA releases its public-domain images without restriction. Its other images are shown only
+        # if "lacma_rights_reserved" is switched on in data/settings.json.
+        "image": img if is_pd else "",
+        "openImage": bool(is_pd and img),
         "url": f"https://collections.lacma.org/object/{oid}",
         "dataLicence": "LACMA collections website; public-domain image" if is_pd else "LACMA collections website; image rights reserved by LACMA",
         "matchBasis": "Place made: " + "; ".join(places) if strong else "Keyword match only (place made: " + ("; ".join(places) or "not given") + ") — check",
         "strength": "strong" if strong else "weak",
-    })
+    }
+    if img and not is_pd:
+        rec.update({"imageKey": "lacma_rights_reserved", "imageCandidate": img,
+                    "imageCreditText": "Image: Los Angeles County Museum of Art, rights reserved, shown from the Museum's server."})
+    objects.append(rec)
 
-with open(ROOT / "data" / "lacma_objects.json", "w", encoding="utf-8") as _f:
-    json.dump(objects, _f, indent=1, ensure_ascii=False)
+objects = settle_file("Los Angeles County Museum of Art", objects, "lacma_objects.json", problem,
+                      {"results": list(found.values()), "public_domain_ids": sorted(pd_ids)}, "lacma.json")
 from collections import Counter
 print(len(objects), "objects;", Counter(o["strength"] for o in objects), "; open images", sum(o["openImage"] for o in objects))

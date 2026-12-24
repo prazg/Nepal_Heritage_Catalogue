@@ -1,15 +1,871 @@
 {
- "harvested": "2026-09-16",
+ "harvested": "2026-12-24",
+ "sources": {
+  "Art Institute of Chicago": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 84
+  },
+  "Metropolitan Museum of Art": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "records": 227,
+   "updated": "2026-12-24"
+  },
+  "Cleveland Museum of Art": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 459
+  },
+  "Victoria and Albert Museum": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 666
+  },
+  "Minneapolis Institute of Art": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 68
+  },
+  "Rijksmuseum": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "records": 63,
+   "updated": "2026-12-24"
+  },
+  "Wikidata (other collections)": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "records": 9,
+   "updated": "2026-12-24"
+  },
+  "Rubin Museum of Himalayan Art": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 83
+  },
+  "Wellcome Collection": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 395
+  },
+  "British Museum": {
+   "checked": "2026-09-21",
+   "status": "export",
+   "updated": "2026-09-21",
+   "records": 3678
+  },
+  "Ashmolean Museum, Oxford": {
+   "checked": "2026-09-21",
+   "status": "export",
+   "updated": "2026-09-21",
+   "records": 81
+  },
+  "Asian Art Museum, San Francisco": {
+   "checked": "2026-09-21",
+   "status": "export",
+   "updated": "2026-09-21",
+   "records": 92
+  },
+  "French museums (Joconde)": {
+   "checked": "2026-09-21",
+   "status": "export",
+   "updated": "2026-09-21",
+   "records": 47
+  },
+  "Musée Guimet": {
+   "checked": "2026-09-21",
+   "status": "export",
+   "updated": "2026-09-21",
+   "records": 3
+  },
+  "Harvard Art Museums": {
+   "checked": "2026-09-16",
+   "status": "updated",
+   "updated": "2026-09-16",
+   "records": 116
+  },
+  "Smithsonian Open Access": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 1272
+  },
+  "Los Angeles County Museum of Art": {
+   "checked": "2026-12-24",
+   "status": "updated",
+   "updated": "2026-12-24",
+   "records": 861
+  }
+ },
  "met_ids_returned_404": [
-  38572,
+  38513,
   38531,
   38562,
+  38572,
   38641,
   44283,
   44284,
-  666667,
   72343,
-  38513,
+  666667,
   697340
+ ],
+ "changes": [
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Cleveland Museum of Art",
+   "id": "cma-133081",
+   "title": "Folio 37 from a Gandavyuha-sutra (Scripture of the Supreme Array): Sudhana and a pair of antelopes (recto); text (verso)",
+   "accession": "1955.49.5",
+   "url": "https://clevelandart.org/art/1955.49.5",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Cleveland Museum of Art",
+   "id": "cma-94775",
+   "title": "Pair of Earrings with Vishnu Riding Garuda",
+   "accession": "1915.342",
+   "url": "https://clevelandart.org/art/1915.342",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Minneapolis Institute of Art",
+   "id": "mia-146326",
+   "title": "Mandorla with Garuda and Makara",
+   "accession": "2026.75.11",
+   "url": "https://collections.artsmia.org/art/146326",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Minneapolis Institute of Art",
+   "id": "mia-146327",
+   "title": "Mandorla with Garuda and Makara",
+   "accession": "2026.75.12",
+   "url": "https://collections.artsmia.org/art/146327",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Minneapolis Institute of Art",
+   "id": "mia-146328",
+   "title": "Mandorla with many Amitayus",
+   "accession": "2026.75.13",
+   "url": "https://collections.artsmia.org/art/146328",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Minneapolis Institute of Art",
+   "id": "mia-146329",
+   "title": "Mandorla with soaring Garuda",
+   "accession": "2026.75.14",
+   "url": "https://collections.artsmia.org/art/146329",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Minneapolis Institute of Art",
+   "id": "mia-146389",
+   "title": "Torana fragments",
+   "accession": "2026.75.41a-e",
+   "url": "https://collections.artsmia.org/art/146389",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100111",
+   "title": "Suka of 1/4 mohar uit Nepal van Bhupalendra Malla van Katmandu, 810-816 [= 1689-1695]",
+   "accession": "KOG-MP-1-4148",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4148",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100112",
+   "title": "Nepal, Bhaskara Malla van Katmandu, mohar, 823 [= 1702]",
+   "accession": "KOG-MP-1-4149",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4149",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100113",
+   "title": "Nepal, Bhaskara Malla van Katmandu, ½ mohar of adha, 823 [= 1702]",
+   "accession": "KOG-MP-1-4150",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4150",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100114",
+   "title": "Nepal, Ranajit Malla van Bhatgaon, ½ mohar, 842 [= 1722]",
+   "accession": "KOG-MP-1-4151",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4151",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100115",
+   "title": "Nepal, Prithvi Narayana uit de Gurkha dynastie, mohar, 891 [= 1770]",
+   "accession": "KOG-MP-1-4158",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4158",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100129",
+   "title": "Nepal, anna of  1/8 mohar, Jaya Prakasa Malla van Katmandu, 1732 - 1768",
+   "accession": "KOG-MP-1-4154",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4154",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100130",
+   "title": "Nepal, Girvan Yuddha Vikrama uit de Gurkha dynastie, mohar, 1720 [= 1799]",
+   "accession": "KOG-MP-1-4159",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4159",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100238",
+   "title": "1/8 asrafi uit Nepal van Jaya Prakasa Malla van Katmandu, 1732 - 1768",
+   "accession": "KOG-MP-1-4153",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4153",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100239",
+   "title": "Dubbele dam [?] uit Nepal, bestaande uit 7 vierkante stukjes bladzilver van gemiddeld 7/100 gram",
+   "accession": "KOG-MP-1-4161",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4161",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100240",
+   "title": "Dam [?] uit Nepal, bestaande uit 8 vierkante stukjes bladzilver van gemiddeld 1/100 gram",
+   "accession": "KOG-MP-1-4162",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4162",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100393",
+   "title": "Nepal, Ranajit Malla van Bhatgaon, 1/4 mohar, 842 [= 1722]",
+   "accession": "KOG-MP-1-4152",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4152",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100394",
+   "title": "½ anna uit Nepal van Jaya Prakasa Malla van Katmandu, 1732 - 1768",
+   "accession": "KOG-MP-1-4156",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4156",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100395",
+   "title": "1/16 anna uit Nepal van Jaya Prakasa Malla van Katmandu, 1732 - 1768",
+   "accession": "KOG-MP-1-4157",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4157",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100396",
+   "title": "1/288 asrafi uit Nepal van Rana Bahadur Saha Deva , 1698-1722",
+   "accession": "KOG-MP-1-4160",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4160",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100397",
+   "title": "Nepal, 1/4 mohar, 1787",
+   "accession": "KOG-MP-1-4160A",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4160A",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100398",
+   "title": "Nepal, 1/4 mohar, 1819",
+   "accession": "KOG-MP-1-4160B",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4160B",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100399",
+   "title": "Nepal, 1/16 mohar, 1780",
+   "accession": "KOG-MP-1-4160C",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4160C",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200100400",
+   "title": "Nepal, 1/8 mohar",
+   "accession": "KOG-MP-1-4160D",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4160D",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200106864",
+   "title": "Man met een vrouw op schoot",
+   "accession": "AK-MAK-1417-1",
+   "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-1417-1",
+   "strength": "weak"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200164737",
+   "title": "Jonge vrouw uit Nepal, staand in een landschap",
+   "accession": "RP-P-OB-4225",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-4225",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-20022409",
+   "title": "Achtste ashrafi uit Nepal van Jaya Prakasa Malla van Katmandu, 1732 - 1768",
+   "accession": "KOG-MP-1-4164",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4164",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200477153",
+   "title": "Portrait of Jung Bahadur Rana, ruler of Nepal",
+   "accession": "RP-F-2006-91",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2006-91",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200477154",
+   "title": "Portrait of Hiranya Garva Kumari, the wife of the ruler of Nepal, Jung Bahadur Rana",
+   "accession": "RP-F-2006-92",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2006-92",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200528134",
+   "title": "Bosbewoner met pauwenveren",
+   "accession": "AK-MAK-1417-2",
+   "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-1417-2",
+   "strength": "weak"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200553615",
+   "title": "Landschap in Nepal",
+   "accession": "RP-T-2012-10-28",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-T-2012-10-28",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630606",
+   "title": "Portrait of an unknown man from the Sunuwar tribe of Nepal",
+   "accession": "3",
+   "url": "https://www.rijksmuseum.nl/en/collection/3",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630609",
+   "title": "Portrait of an unknown woman from the Sunuwar tribe of Nepal",
+   "accession": "4",
+   "url": "https://www.rijksmuseum.nl/en/collection/4",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630610",
+   "title": "An unknown family on the street in front of houses from the Sunuwar tribe of Nepal",
+   "accession": "5",
+   "url": "https://www.rijksmuseum.nl/en/collection/5",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630611",
+   "title": "Portrait of an unknown man from the Limbu tribe of Nepal",
+   "accession": "6",
+   "url": "https://www.rijksmuseum.nl/en/collection/6",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630613",
+   "title": "Portrait of unknown woman from the Limbu tribe of Nepal",
+   "accession": "7",
+   "url": "https://www.rijksmuseum.nl/en/collection/7",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630614",
+   "title": "Drie zittende mensen uit de Limbu-stam uit Nepal",
+   "accession": "8",
+   "url": "https://www.rijksmuseum.nl/en/collection/8",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630617",
+   "title": "Portret van vijf onbekende mannen uit de Limbu gemeenschap in Nepal",
+   "accession": "9",
+   "url": "https://www.rijksmuseum.nl/en/collection/9",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630620",
+   "title": "Portrait of an unknown man from the Magar community of Nepal",
+   "accession": "10",
+   "url": "https://www.rijksmuseum.nl/en/collection/10",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630624",
+   "title": "Portret van acht onbekende mannen met wapenuitrusting uit de Magar gemeenschap in Nepal",
+   "accession": "11",
+   "url": "https://www.rijksmuseum.nl/en/collection/11",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630627",
+   "title": "Portrait of an unknown man from the Gurung community of Nepal",
+   "accession": "12",
+   "url": "https://www.rijksmuseum.nl/en/collection/12",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630629",
+   "title": "Drie onbekende mannen uit de Gurung-gemeenschap uit Nepal",
+   "accession": "13",
+   "url": "https://www.rijksmuseum.nl/en/collection/13",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630632",
+   "title": "Portret van tien onbekende mannen met wapenuitrusting uit de Gurung-gemeenschap in Nepal",
+   "accession": "14",
+   "url": "https://www.rijksmuseum.nl/en/collection/14",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630635",
+   "title": "Portrait of an unknown man from the Khas community of Nepal",
+   "accession": "15",
+   "url": "https://www.rijksmuseum.nl/en/collection/15",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630638",
+   "title": "Twee onbekende mannen op de grond met gereedschap voor de landbouw uit de Khas-gemeenschap uit Nepal",
+   "accession": "16",
+   "url": "https://www.rijksmuseum.nl/en/collection/16",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630643",
+   "title": "Portrait of an unknown man from the Newar community of Nepal",
+   "accession": "17",
+   "url": "https://www.rijksmuseum.nl/en/collection/17",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630647",
+   "title": "Drie onbekende mannen zittend op de grond uit de Newar-gemeenschap uit Nepal",
+   "accession": "18",
+   "url": "https://www.rijksmuseum.nl/en/collection/18",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630650",
+   "title": "Portrait of six men from the Newar community of Nepal",
+   "accession": "19",
+   "url": "https://www.rijksmuseum.nl/en/collection/19",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630654",
+   "title": "Portrait of an unknown man from the Moormi community of Nepal",
+   "accession": "20",
+   "url": "https://www.rijksmuseum.nl/en/collection/20",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630705",
+   "title": "Drie mensen uit de Moormi-gemeenschap uit Nepal, in het midden een vrouw die hout draagt op haar rug",
+   "accession": "21",
+   "url": "https://www.rijksmuseum.nl/en/collection/21",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200630708",
+   "title": "Twee onbekende mannen voor een rots uit de Moormi-gemeenschap uit Nepal",
+   "accession": "22",
+   "url": "https://www.rijksmuseum.nl/en/collection/22",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200735823",
+   "title": "Blad Nepalees papier",
+   "accession": "RP-D-00-1163",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-D-00-1163",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846434",
+   "title": "Portret van een onbekende sadhoe in Kathmandu, Nepal",
+   "accession": "RP-F-2019-299-49-8",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-8",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846435",
+   "title": "Portret van een onbekende sadhoe in Kathmandu, Nepal",
+   "accession": "RP-F-2019-299-49-9",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-9",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846436",
+   "title": "Portret van een onbekende sadhoe in Kathmandu, Nepal",
+   "accession": "RP-F-2019-299-49-10",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-10",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846437",
+   "title": "Portret van een onbekende sadhoe in Kathmandu, Nepal",
+   "accession": "RP-F-2019-299-49-11",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-11",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846441",
+   "title": "Portret van een onbekende man in Nepal",
+   "accession": "RP-F-2019-299-49-17",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-17",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846473",
+   "title": "Tempel in Nepal met muzikanten op fluit",
+   "accession": "RP-F-2019-299-49-27",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-27",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846479",
+   "title": "Portret van een onbekende vrouw met kind bij een tempel in Nepal",
+   "accession": "RP-F-2019-299-49-33",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-33",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846480",
+   "title": "Portret van een onbekende sadhoe in Nepal",
+   "accession": "RP-F-2019-299-49-34",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-34",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846481",
+   "title": "Portret van een onbekende sadhoe in Nepal",
+   "accession": "RP-F-2019-299-49-35",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-35",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846489",
+   "title": "Portret van een onbekende sadhoe in Nepal",
+   "accession": "RP-F-2019-299-49-41",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-41",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200846490",
+   "title": "Sahoes in Nepal",
+   "accession": "RP-F-2019-299-49-42",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-49-42",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-200848875",
+   "title": "Portret van een onbekende sadhoe in Nepal",
+   "accession": "RP-F-2019-299-53-4",
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-F-2019-299-53-4",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-20099895",
+   "title": "Anna of 1/8 mohar uit Nepal van Jaya Prakasa Malla van Katmandu, 1732 - 1768",
+   "accession": "KOG-MP-1-4155",
+   "url": "https://www.rijksmuseum.nl/en/collection/KOG-MP-1-4155",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "disappeared",
+   "source": "Rubin Museum of Himalayan Art",
+   "id": "rubin-c2003-21-3",
+   "title": "Upper Section of a Torana",
+   "accession": "C2003.21.3",
+   "url": "https://rubinmuseum.org/collection/c2003-21-3/",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Rijksmuseum",
+   "id": "rijks-20024343",
+   "title": "Indra | Indrani",
+   "accession": "AK-MAK-1393",
+   "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-1393",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Wellcome Collection",
+   "id": "wc-usgs3x87",
+   "title": "Nepalese shaman oral texts.",
+   "accession": "",
+   "url": "https://wellcomecollection.org/works/usgs3x87",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "disappeared",
+   "source": "Smithsonian — Ralph Rinzler Folklife Archives",
+   "id": "si-CFCH.UNES_ref1245",
+   "title": "D8279 \"Nepal-Rituals and Entertainment\" project proposals, photographs, slides",
+   "accession": "Box 12, Folder 464",
+   "url": "https://n2t.net/ark:/65665/bk51f68ff40-e3c7-4e8d-a668-c1f94e27ac58",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Smithsonian — National Anthropological Archives",
+   "id": "si-NAA.PhotoLot.97_ref8758",
+   "title": "Man Winding Bobbin of Cotton? with Spinning Wheel and Swift; Group of Girls and Boys Watching; All in Costume in Plaza",
+   "accession": "",
+   "url": "https://n2t.net/ark:/65665/nw31415c771-7690-4090-81ee-a99a0518e4b2",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Smithsonian — National Anthropological Archives",
+   "id": "si-NAA.PhotoLot.97_ref8764",
+   "title": "Animal Motif in Bas-Relief and Mirror Inset on Wall of Pole And Mud House",
+   "accession": "",
+   "url": "https://n2t.net/ark:/65665/nw33c5b59e3-6500-4e29-9025-467103b4dc2b",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Smithsonian — National Anthropological Archives",
+   "id": "si-NAA.PhotoLot.97_ref8843",
+   "title": "Two Girls in Costume and with Ornaments Outside Pole and Mud House with Thatch Roof; Man in Costume Nearby",
+   "accession": "",
+   "url": "https://n2t.net/ark:/65665/nw3731bcc8e-6bb6-4741-9468-ddde75545cc9",
+   "strength": "strong"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Smithsonian — Cooper Hewitt, Smithsonian Design Museum",
+   "id": "si-chndm_1953-179-33",
+   "title": "Landscape, Darmstadt, Germany",
+   "accession": "1953-179-33",
+   "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/108290",
+   "strength": "weak"
+  },
+  {
+   "date": "2026-12-24",
+   "change": "appeared",
+   "source": "Linden Museum",
+   "id": "wd-Q126910208",
+   "title": "Bodhisattva Avalokiteśvara",
+   "accession": "SA 36799 S",
+   "url": "https://www.wikidata.org/entity/Q126910208",
+   "strength": "strong"
+  }
  ]
 }

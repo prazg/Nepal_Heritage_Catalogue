@@ -1,3 +1,14 @@
+/* Fonts are served with the page, so opening it tells no third party. Licence: fonts/OFL.txt */
+@font-face { font-family: "Alegreya"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("fonts/alegreya-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Alegreya"; font-style: normal; font-weight: 400 900; font-display: swap; src: url("fonts/alegreya-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/alegreya-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/alegreya-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/alegreya-sans-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/alegreya-sans-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/alegreya-sans-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/alegreya-sans-latin-ext-700-normal.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Noto Serif Devanagari"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("fonts/noto-serif-devanagari-devanagari-wght-normal.woff2") format("woff2"); unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09; }
+
 :root {
   --lapis: #1E2B63;
   --lapis-soft: #3B4A8A;
@@ -10,8 +21,8 @@
   --ink: #1B1D24;
   --muted: #555A66;
   --rule: #D6D9D2;
-  --serif: "Alegreya", Georgia, "Times New Roman", serif;
-  --sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --serif: "Alegreya", "Noto Serif Devanagari", Georgia, "Times New Roman", serif;
+  --sans: "Alegreya Sans", "Noto Serif Devanagari", "Segoe UI", system-ui, sans-serif;
   --deva: "Noto Serif Devanagari", "Mangal", serif;
 }
 
@@ -65,7 +76,7 @@ a:hover { color: var(--lapis-soft); }
   background: var(--paper);
   color: var(--ink);
 }
-.search input::placeholder { color: #707582; }
+.search input::placeholder { color: #6A6F7C; }
 .q-clear {
   position: absolute;
   right: .55rem;
@@ -96,6 +107,9 @@ a:hover { color: var(--lapis-soft); }
   cursor: pointer;
   padding: 0 .25rem;
 }
+.search-hint { font: 400 .95rem/1.7 var(--sans); color: #C9CFE6; margin: .6rem 0 0; }
+.search-hint button { font: inherit; color: #fff; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .28); border-radius: 2px; padding: 0 .5rem; margin-right: .2rem; cursor: pointer; }
+.search-hint button:hover { background: rgba(255, 255, 255, .22); }
 .stamp { font: 400 .95rem/1.4 var(--sans); color: #B9C0DB; margin: .85rem 0 0; }
 
 /* ---------- tabs ---------- */
@@ -317,23 +331,28 @@ table.inst { border-collapse: collapse; width: 100%; font: 400 .98rem/1.45 var(-
 /* ---------- repatriation ---------- */
 .statusfilter { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; font-family: var(--sans); }
 .statusfilter button { font: 500 .95rem var(--sans); padding: .45rem .8rem; border: 1px solid var(--rule); background: var(--paper); cursor: pointer; border-radius: 2px; }
+.statusfilter .n { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.statusfilter button[aria-pressed="true"] .n { color: #D6D9D2; }
 .statusfilter button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #fff; }
 .claims { list-style: none; padding: 0; margin: 0; }
 .claims li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.5rem; background: var(--paper); padding: 1.1rem 1.25rem; margin-bottom: .75rem; border-left: 6px solid var(--rule); }
 .claims li[data-s="Returned"] { border-left-color: var(--malachite); }
-.claims li[data-s^="Agreed"] { border-left-color: var(--orpiment-bar); }
+.claims li[data-s="Listed as stolen"] { border-left-color: var(--orpiment-bar); }
 .claims li[data-s^="Claimed"] { border-left-color: var(--cinnabar); }
 .claims li[data-s="Auction halted"] { border-left-color: var(--lapis-soft); }
 .claims .st { font: 700 .95rem/1.3 var(--sans); }
 .claims li[data-s="Returned"] .st { color: var(--malachite); }
-.claims li[data-s^="Agreed"] .st { color: var(--orpiment); }
+.claims li[data-s="Listed as stolen"] .st { color: var(--orpiment); }
 .claims li[data-s^="Claimed"] .st { color: var(--cinnabar); }
 .claims .yr { font: 400 .92rem var(--sans); color: var(--muted); }
 .claims h3 { font-size: 1.12rem; font-weight: 500; margin: 0 0 .15rem; line-height: 1.3; }
 .claims .who { font: 500 .98rem var(--sans); margin: 0 0 .35rem; }
 .claims p { margin: 0 0 .35rem; }
+.claims .now { font: 400 1rem/1.45 var(--sans); }
+.claims .now.back { color: var(--malachite); }
 .claims .srcs { font: 400 .9rem var(--sans); }
-.claims .srcs a { margin-right: .9rem; }
+.claims .srcs a { display: inline-block; margin-right: .9rem; }
+.sub-h { font-weight: 500; font-size: 1.5rem; margin: 2.75rem 0 .5rem; }
 .cat-jump { font: 700 .88rem var(--sans); background: #F6E9E7; color: var(--cinnabar); border: 1px solid var(--cinnabar); padding: .22rem .55rem; border-radius: 2px; cursor: pointer; margin-top: .25rem; }
 .cat-jump:hover { background: var(--cinnabar); color: #fff; }
 
@@ -341,14 +360,20 @@ table.inst { border-collapse: collapse; width: 100%; font: 400 .98rem/1.45 var(-
 .prose { max-width: 72ch; }
 .prose h2 { font-weight: 500; font-size: 1.5rem; margin: 2rem 0 .5rem; }
 .prose h2:first-child { margin-top: 0; }
+.how { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: .3rem 1.25rem; font-size: 1rem; margin: 1rem 0; }
+.how dt { font: 700 .95rem/1.6 var(--sans); color: var(--muted); }
+.how dd { margin: 0; }
 .prose code { font-size: .92em; background: #E7E9E3; padding: .05rem .3rem; }
 
 .foot { border-top: 1px solid var(--rule); background: var(--paper); font: 400 .95rem var(--sans); color: var(--muted); padding: 1.5rem 0; }
-.foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; align-items: baseline; }
+.foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; align-items: baseline; }
 .foot p { margin: 0; }
-.small-links { font-size: .9rem; white-space: nowrap; }
+.small-links { font-size: .9rem; }
 
 @media (max-width: 860px) {
+  .masthead { padding: 1.25rem 0 1rem; }
+  .lede { font-size: 1.02rem; line-height: 1.45; margin-bottom: 1rem; }
+  .stamp { display: none; }
   .layout { grid-template-columns: 1fr; gap: 1.25rem; }
   .filters { position: static; max-height: none; overflow: visible; border-bottom: 1px solid var(--rule); padding-bottom: .75rem; }
   .drawer-toggle {
@@ -370,8 +395,10 @@ table.inst { border-collapse: collapse; width: 100%; font: 400 .98rem/1.45 var(-
   .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .insights-grid { grid-template-columns: 1fr; }
   .bar-btn { grid-template-columns: minmax(90px, 145px) 1fr 3.6rem; }
-  .rows li { grid-template-columns: 1fr; gap: .4rem; }
-  .claims li { grid-template-columns: 1fr; gap: .3rem; }
+  .rows li { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+  .claims li { grid-template-columns: minmax(0, 1fr); gap: .3rem; padding: 1rem; }
+  .how { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .how dd { margin-bottom: .6rem; }
   .inst thead { display: none; }
   .inst, .inst tbody, .inst tr, .inst td { display: block; width: 100%; }
   .inst tr { border-bottom: 2px solid var(--rule); padding: .5rem 0; }

@@ -19,13 +19,14 @@ import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from common import century_bucket, write_json
+from harvest_store import settle_file
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 BASE = "https://lux.collections.yale.edu"
 UA = {"User-Agent": "nepal-heritage-abroad-catalogue/1.0 (non-commercial research)", "Accept": "application/ld+json, application/json"}
-NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|bhadgaon|lalitpur|patan|newar\w*|licchavi|malla)\b", re.I)
+NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|bhadgaon|lalitpur|patan|newar(?!k)\w*|licchavi|malla)\b", re.I)
 
 
 def get_json(url: str):
@@ -200,6 +201,6 @@ for d in raw_docs:
         "strength": "strong" if strong else "weak",
     })
 
-write_json(ROOT / "data" / "yale_objects.json", objects)
+objects = settle_file("Yale University (LUX)", objects, "yale_objects.json")
 from collections import Counter
 print(f"Yale LUX: {len(objects)} objects; {Counter(o['strength'] for o in objects)}; open images: {sum(o['openImage'] for o in objects)}")

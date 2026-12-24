@@ -1,18 +1,9 @@
 {
   "note": "Automated cross-reference report generated from open museum metadata and published repatriation entries. Presence of a collector/donor name or unlinked accession match is a research pointer, not a statement on legal status.",
-  "totalObjects": 8133,
-  "totalWithProvenance": 3771,
-  "totalWithCredit": 6640,
+  "totalObjects": 8204,
+  "totalWithProvenance": 3776,
+  "totalWithCredit": 6639,
   "linkedClaimMatches": [
-    {
-      "id": "aic-130700",
-      "source": "Art Institute of Chicago",
-      "title": "Necklace Inscribed with the Name of King Pratapamalladeva",
-      "accession": "2010.575",
-      "repatriationStatus": "Claimed",
-      "matchedBy": "source URL https://www.artic.edu/artworks/130700",
-      "hasClaimFlag": true
-    },
     {
       "id": "lacma-40129",
       "source": "Los Angeles County Museum of Art",
@@ -23,20 +14,38 @@
       "hasClaimFlag": true
     },
     {
+      "id": "bm-1970-0720-1",
+      "source": "British Museum",
+      "title": "Figure",
+      "accession": "1970,0720.1",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.britishmuseum.org/collection/object/A_1970-0720-1",
+      "hasClaimFlag": true
+    },
+    {
+      "id": "aic-130700",
+      "source": "Art Institute of Chicago",
+      "title": "Necklace Inscribed with the Name of King Pratapamalladeva",
+      "accession": "2010.575",
+      "repatriationStatus": "Claimed",
+      "matchedBy": "source URL https://www.artic.edu/artworks/130700",
+      "hasClaimFlag": true
+    },
+    {
       "id": "aic-148368",
       "source": "Art Institute of Chicago",
       "title": "God Vishnu with Goddess Lakshmi and His Mount, Garuda, in Attendance",
       "accession": "2014.1026",
-      "repatriationStatus": "Claimed",
+      "repatriationStatus": "Listed as stolen",
       "matchedBy": "source URL https://www.artic.edu/artworks/148368",
       "hasClaimFlag": true
     },
     {
       "id": "aic-153537",
       "source": "Art Institute of Chicago",
-      "title": "Bodhisattva Amoghapasha Lokeshvara",
+      "title": "Bodhisattva Amoghapāśa Lokeśvara",
       "accession": "2014.1032",
-      "repatriationStatus": "Claimed",
+      "repatriationStatus": "Listed as stolen",
       "matchedBy": "source URL https://www.artic.edu/artworks/153537",
       "hasClaimFlag": true
     },
@@ -45,7 +54,7 @@
       "source": "Art Institute of Chicago",
       "title": "God Vishnu's Mount, Garuda, Standing with Hands in Gesture of Adoration (Anjalimudra)",
       "accession": "2006.183",
-      "repatriationStatus": "Claimed",
+      "repatriationStatus": "Listed as stolen",
       "matchedBy": "source URL https://www.artic.edu/artworks/151120",
       "hasClaimFlag": true
     },
@@ -54,7 +63,7 @@
       "source": "Art Institute of Chicago",
       "title": "Goddess Tara with Hand in Gesture of Reassurance (Abhayamudra)",
       "accession": "2014.1035",
-      "repatriationStatus": "Claimed",
+      "repatriationStatus": "Listed as stolen",
       "matchedBy": "source URL https://www.artic.edu/artworks/148361",
       "hasClaimFlag": true
     },
@@ -63,7 +72,7 @@
       "source": "Art Institute of Chicago",
       "title": "Jvaradeva, God of Fever",
       "accession": "2014.1021",
-      "repatriationStatus": "Claimed",
+      "repatriationStatus": "Listed as stolen",
       "matchedBy": "source URL https://www.artic.edu/artworks/148371",
       "hasClaimFlag": true
     },
@@ -72,7 +81,7 @@
       "source": "Ashmolean Museum, Oxford",
       "title": "Stele with Avalokiteshvara holding a lotus",
       "accession": "EA1997.185",
-      "repatriationStatus": "Claimed",
+      "repatriationStatus": "Listed as stolen",
       "matchedBy": "source URL https://www.ashmolean.org/collections-online#/item/ash-object-358255",
       "hasClaimFlag": true
     }
@@ -86,7 +95,7 @@
     },
     {
       "name": "Nasli & Alice Heeramaneck",
-      "records": 453
+      "records": 454
     },
     {
       "name": "Robert S. Coles",
@@ -129,11 +138,11 @@
       "records": 3
     },
     {
-      "name": "John D. Rockefeller 3rd",
-      "records": 2
+      "name": "Christie's",
+      "records": 3
     },
     {
-      "name": "Christie's",
+      "name": "John D. Rockefeller 3rd",
       "records": 2
     },
     {
@@ -164,31 +173,31 @@
       "withProvenance": 0,
       "withCredit": 861,
       "withOpenImage": 224,
-      "withAnyImage": 245
+      "withAnyImage": 224
     },
     "Victoria and Albert Museum": {
       "total": 666,
       "strong": 655,
       "withProvenance": 321,
-      "withCredit": 394,
+      "withCredit": 322,
       "withOpenImage": 0,
-      "withAnyImage": 592
+      "withAnyImage": 593
     },
     "Smithsonian — National Anthropological Archives": {
-      "total": 599,
-      "strong": 289,
+      "total": 602,
+      "strong": 292,
       "withProvenance": 0,
-      "withCredit": 598,
+      "withCredit": 601,
       "withOpenImage": 0,
       "withAnyImage": 0
     },
     "Cleveland Museum of Art": {
-      "total": 457,
-      "strong": 457,
-      "withProvenance": 436,
-      "withCredit": 457,
-      "withOpenImage": 456,
-      "withAnyImage": 456
+      "total": 459,
+      "strong": 459,
+      "withProvenance": 437,
+      "withCredit": 459,
+      "withOpenImage": 459,
+      "withAnyImage": 459
     },
     "Smithsonian — Natural History, Anthropology": {
       "total": 456,
@@ -199,12 +208,12 @@
       "withAnyImage": 0
     },
     "Wellcome Collection": {
-      "total": 394,
-      "strong": 290,
+      "total": 395,
+      "strong": 291,
       "withProvenance": 0,
       "withCredit": 0,
       "withOpenImage": 203,
-      "withAnyImage": 206
+      "withAnyImage": 203
     },
     "Metropolitan Museum of Art": {
       "total": 227,
@@ -219,7 +228,7 @@
       "strong": 116,
       "withProvenance": 2,
       "withCredit": 116,
-      "withOpenImage": 112,
+      "withOpenImage": 0,
       "withAnyImage": 112
     },
     "Smithsonian — Human Studies Film Archives": {
@@ -247,12 +256,12 @@
       "withAnyImage": 81
     },
     "Rubin Museum of Himalayan Art": {
-      "total": 84,
-      "strong": 83,
+      "total": 83,
+      "strong": 82,
       "withProvenance": 0,
-      "withCredit": 84,
+      "withCredit": 83,
       "withOpenImage": 0,
-      "withAnyImage": 84
+      "withAnyImage": 83
     },
     "Ashmolean Museum, Oxford": {
       "total": 81,
@@ -263,12 +272,20 @@
       "withAnyImage": 43
     },
     "Minneapolis Institute of Art": {
-      "total": 63,
-      "strong": 60,
+      "total": 68,
+      "strong": 65,
       "withProvenance": 0,
-      "withCredit": 63,
-      "withOpenImage": 12,
-      "withAnyImage": 12
+      "withCredit": 68,
+      "withOpenImage": 9,
+      "withAnyImage": 9
+    },
+    "Rijksmuseum": {
+      "total": 63,
+      "strong": 62,
+      "withProvenance": 4,
+      "withCredit": 61,
+      "withOpenImage": 48,
+      "withAnyImage": 48
     },
     "Smithsonian — National Museum of Asian Art Archives": {
       "total": 62,
@@ -279,10 +296,10 @@
       "withAnyImage": 0
     },
     "Smithsonian — Ralph Rinzler Folklife Archives": {
-      "total": 48,
-      "strong": 37,
+      "total": 47,
+      "strong": 36,
       "withProvenance": 0,
-      "withCredit": 47,
+      "withCredit": 46,
       "withOpenImage": 0,
       "withAnyImage": 0
     },
@@ -326,13 +343,13 @@
       "withOpenImage": 0,
       "withAnyImage": 0
     },
-    "Rijksmuseum": {
-      "total": 3,
-      "strong": 2,
+    "Smithsonian — Cooper Hewitt, Smithsonian Design Museum": {
+      "total": 1,
+      "strong": 0,
       "withProvenance": 0,
-      "withCredit": 0,
-      "withOpenImage": 0,
-      "withAnyImage": 0
+      "withCredit": 1,
+      "withOpenImage": 1,
+      "withAnyImage": 1
     },
     "Les Abattoirs, musée d'art moderne et contemporain, Toulouse": {
       "total": 1,
@@ -381,6 +398,14 @@
       "withCredit": 1,
       "withOpenImage": 0,
       "withAnyImage": 0
+    },
+    "Linden Museum": {
+      "total": 1,
+      "strong": 1,
+      "withProvenance": 0,
+      "withCredit": 1,
+      "withOpenImage": 1,
+      "withAnyImage": 1
     },
     "San Diego Museum of Art": {
       "total": 1,

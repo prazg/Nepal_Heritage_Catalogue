@@ -3,50 +3,68 @@ name: Refresh Open Museum APIs
 on:
   workflow_dispatch:
   schedule:
-    # Run once a month on the 1st at 04:00 UTC to check open APIs for new/deaccessioned records
+    # All museums, on the 1st of each month at 04:00 UTC
     - cron: "0 4 1 * *"
+    # V&A and Harvard, every Monday: their API terms limit how long content may be stored
+    # (four weeks and two weeks), so these two need a fresher copy. Merge the pull request to apply it.
+    - cron: "30 4 * * 1"
 
 permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.13"
 
-      - name: Query open collection APIs
+      # A museum that does not answer keeps its last good records (scripts/harvest_store.py) and is named
+      # in a warning on this run's page, so one failure no longer stops, or empties, the others.
+      - name: Query museum APIs
         env:
           HARVARD_API_KEY: ${{ secrets.HARVARD_API_KEY }}
+          ONLY_SHORT_TERM: ${{ github.event.schedule == '30 4 * * 1' }}
         run: |
-          python3 scripts/harvest.py
-          python3 scripts/harvest_mia.py
-          python3 scripts/harvest_rijksmuseum.py
-          python3 scripts/harvest_wikidata.py
-          python3 scripts/harvest_lacma.py
-          python3 scripts/harvest_rubin.py
+          if [ "$ONLY_SHORT_TERM" = "true" ]; then
+            python3 scripts/harvest.py vam harvard
+            exit 0
+          fi
+          for script in harvest harvest_mia harvest_rijksmuseum harvest_wikidata harvest_lacma harvest_rubin harvest_smithsonian; do
+            echo "::group::$script"
+            python3 "scripts/$script.py" || echo "::warning::$script.py stopped with an error; its last good records are kept"
+            echo "::endgroup::"
+          done
 
-      - name: Rebuild bundles & validate
+      - name: Rebuild and check
         run: |
           python3 scripts/build_data.py
           python3 scripts/validate_data.py
           python3 -m unittest discover -s tests -v
 
-      - name: Open Pull Request if catalogue records changed
-        uses: peter-evans/create-pull-request@v7
-        with:
-          commit-message: "chore(data): automated open-API catalogue refresh"
-          title: "Automated open-API catalogue refresh"
-          body: |
-            Automated monthly refresh of open museum APIs (`harvest.py`, `harvest_mia.py`, `harvest_rijksmuseum.py`, `harvest_wikidata.py`, `harvest_lacma.py`, `harvest_rubin.py`), followed by `build_data.py` and `validate_data.py`.
+      - name: Summarise what changed
+        run: python3 scripts/refresh_summary.py > refresh_summary.md && cat refresh_summary.md >> "$GITHUB_STEP_SUMMARY"
 
-            Review `data/catalogue_summary.json`, `data/harvest_log.json` (for newly 404/deaccessioned IDs), and `data/provenance_report.json` before merging.
+      # Needs Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests"
+      - name: Open a pull request if records changed
+        uses: peter-evans/create-pull-request@v8
+        with:
+          commit-message: "chore(data): refresh museum records"
+          title: "Refresh museum records"
+          body-path: refresh_summary.md
+          add-paths: |
+            data
+            llms.txt
           branch: automated/catalogue-refresh
           delete-branch: true

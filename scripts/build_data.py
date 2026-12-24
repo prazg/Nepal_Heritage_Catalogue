@@ -38,15 +38,19 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Explicit links between harvested records and repatriation entries.
 # Only add a link when a published source names or unambiguously identifies that exact object.
 CLAIM_LINKS = {
-    "aic-130700": "Return requested by Nepal in 2021; NHRC lists it as Found Heritage (see Repatriation).",
-    "aic-148368": "NHRC identifies this as stolen from Sakhona village, Lazimpat (see Repatriation).",
-    "aic-153537": "NHRC identifies this as stolen from I Baha Bahi, Patan (see Repatriation).",
-    "aic-151120": "NHRC identifies this as stolen from Khapinchhen Tole, Patan (see Repatriation).",
-    "aic-148361": "NHRC identifies this as stolen, from Lalitpur (see Repatriation).",
-    "aic-148371": "NHRC lists this accession as stolen under the title Dancing Bhairav (see Repatriation).",
+    "aic-130700": "Nepal asked for its return in 2021 (see Repatriation).",
+    "aic-148368": "NHRC lists this as stolen from Sakhona village, Lazimpat (see Repatriation).",
+    "aic-153537": "NHRC lists this as stolen from I Baha Bahi, Patan (see Repatriation).",
+    "aic-151120": "NHRC lists this as stolen from Khapinchhen Tole, Patan (see Repatriation).",
+    "aic-148361": "NHRC lists this as stolen, from Lalitpur (see Repatriation).",
+    "aic-148371": "NHRC lists this accession number as stolen, under the title Dancing Bhairav (see Repatriation).",
     "ash-358255": "Matches NHRC's description of a 7th–8th-c. stone Avalokiteshvara stolen from Ta Baha, Lagan Tole, Kathmandu (see Repatriation).",
     "lacma-40129": "Matches the 12th-c. copper Buddha with life scenes that activists have asked LACMA to return (see Repatriation).",
+    "bm-1970-0720-1": "Very probably the Uma-Maheshvara that the Department of Archaeology wrote about in 2023, stolen from Thapahiti, Patan (see Repatriation).",
 }
+# A claim means that someone has asked for the object. NHRC's "Found Heritage" list is not that: it holds
+# objects matched to records of theft. The two get different labels.
+CLAIMED = {"aic-130700", "lacma-40129", "bm-1970-0720-1"}
 
 SOURCE_FILES = [
     "objects.json",              # AIC, Met, Cleveland, V&A, Wellcome, Harvard (scripts/harvest.py)
@@ -113,10 +117,11 @@ def build() -> None:
         cand = o.pop("imageCandidate", "")
         credit = o.pop("imageCreditText", "")
         enabled_live = False
-        if key and cand and (live.get(key) or {}).get("on"):
-            o["image"] = cand
-            o["imageCredit"] = credit
-            enabled_live = True
+        if key:
+            enabled_live = bool(cand and (live.get(key) or {}).get("on"))
+            o["image"] = cand if enabled_live else ""
+            if enabled_live:
+                o["imageCredit"] = credit
 
         o["dataLicence"] = harmonize_live_licence(o.get("dataLicence", ""), enabled_live)
 
@@ -146,6 +151,7 @@ def build() -> None:
         # Repatriation claim cross-link
         if o["id"] in CLAIM_LINKS:
             o["claim"] = CLAIM_LINKS[o["id"]]
+            o["claimed"] = o["id"] in CLAIMED
 
         # Named collectors/donors/dealers in credit or provenance
         actors = extract_actors(o.get("credit", ""), o.get("provenance", ""))
@@ -159,11 +165,18 @@ def build() -> None:
                 if extra.get(k):
                     o[k] = extra[k]
 
+    # Records that left a museum's own data. Those looked into by hand are in curated.json ("withdrawn");
+    # the rest come from the harvest log, unless the record has since come back.
+    known = {w["id"] for w in curated.get("withdrawn", [])} | {o["id"] for o in objects}
+    changes = [{k: c[k] for k in ("date", "source", "id", "title", "accession", "url") if c.get(k)}
+               for c in log.get("changes", []) if c["change"] == "disappeared" and c.get("strength") != "weak" and c["id"] not in known]
+
     built_date = datetime.date.today().isoformat()
     payload = {
         "built": built_date,
         "harvested": log.get("harvested"),
-        "metMissing": log.get("met_ids_returned_404", []),
+        "sourceDates": {name: {k: e[k] for k in ("updated", "status") if e.get(k)} for name, e in log.get("sources", {}).items()},
+        "changes": changes,
         "categories": CATEGORIES,
         "synonyms": SYNONYM_GROUPS,
         "objects": objects,
@@ -198,6 +211,8 @@ def build() -> None:
     # Machine-readable summary for researchers & static consumers
     by_source = Counter(o["source"] for o in objects)
     by_country = Counter(o["country"] for o in objects)
+    # a museum counts as a holder only if at least one of its records is a strong match
+    strong_sources = len({o["source"] for o in objects if o.get("strength") != "weak"})
     by_category = Counter(o["category"] for o in objects)
     by_century = Counter(o["century"] for o in objects)
     by_rep_status = Counter(r["status"] for r in curated.get("repatriation", []))
@@ -209,7 +224,7 @@ def build() -> None:
             "objects": len(objects),
             "strongMatches": sum(o.get("strength") != "weak" for o in objects),
             "weakMatches": sum(o.get("strength") == "weak" for o in objects),
-            "collections": len(by_source),
+            "collections": strong_sources,
             "countries": len(by_country),
             "openLicenceImages": sum(bool(o.get("openImage") and (o.get("image") or o.get("thumb"))) for o in objects),
             "selfHostedThumbnails": sum(bool(o.get("thumb")) for o in objects),
@@ -231,7 +246,7 @@ def build() -> None:
     top_sources_md = "\n".join(f"- {src}: {cnt:,} records" for src, cnt in by_source.most_common(15))
     llms_txt = f"""# Nepal Heritage Catalogue (विदेशमा रहेका नेपाली सम्पदा)
 
-> A static, open-source, searchable catalogue of {len(objects):,} Nepalese objects, manuscripts, photographs, and archival records held across {len(by_source)} collections outside Nepal, built from institutional open data, museum exports used with permission, hand-curated archival finding aids, and a sourced repatriation tracker.
+> A static, open-source, searchable catalogue of {len(objects):,} Nepalese objects, manuscripts, photographs, and archival records held across {strong_sources} collections outside Nepal, built from institutional open data, museum exports used with permission, hand-curated archival finding aids, and a sourced repatriation tracker.
 
 Last built: {built_date}
 
@@ -241,6 +256,7 @@ Last built: {built_date}
 - [data/objects.csv](data/objects.csv): Flat CSV export of all object records.
 - [data/curated.json](data/curated.json): Hand-curated archival collections ({len(curated.get('archives', []))}), institutional access profiles ({len(curated.get('institutions', []))}), and sourced repatriation register ({len(curated.get('repatriation', []))} cases).
 - [data/catalogue_summary.json](data/catalogue_summary.json): Aggregate statistics by institution, country, period, category, and repatriation status.
+- [data/harvest_log.json](data/harvest_log.json): When each museum was last read, and every record that appeared in or disappeared from its data.
 - [data/provenance_report.json](data/provenance_report.json): Automated cross-reference audit between harvested museum records, named collectors/donors, and repatriation entries.
 
 ## Object Record Schema
@@ -253,7 +269,7 @@ Each object in `data/all_objects.json` and `window.NEPAL_DATA.objects` contains:
 - `credit`, `provenance`, `actors`: Credit line, published provenance/acquisition text, and indexed collector/donor names.
 - `url`, `image`, `thumb`, `openImage`, `dataLicence`: Direct link to holding institution, image URLs, and per-record reuse terms.
 - `matchBasis`, `strength`: Why the record matched (`strong` = Nepal/Kathmandu Valley/Newar in place, culture, or title; `weak` = keyword match in notes/citations).
-- `claim`: Present only when a published source links that exact object to a repatriation request or stolen-heritage listing.
+- `claim`, `claimed`: `claim` is present only when a published source links that object to a request for its return (`claimed` true) or to a listing as stolen by the Nepal Heritage Recovery Campaign (`claimed` false). A listing is not a finding by a court or by the museum.
 
 ## Top Holding Collections Covered
 
@@ -262,14 +278,14 @@ Each object in `data/all_objects.json` and `window.NEPAL_DATA.objects` contains:
 ## Ethical & Legal Caveats
 
 1. Inclusion in this catalogue implies nothing about an object's legal or ethical status. Published provenance is reproduced as given by each institution; absence of provenance is not evidence either way.
-2. Reuse terms belong to each holding institution (`CC0` for Met Open Access, AIC, Cleveland, Smithsonian, Mia, Rijksmuseum, Wikidata; `CC BY-NC-SA 4.0` for British Museum records used with permission; `Licence Ouverte 2.0` for French Joconde metadata; per-item licences for Wellcome, V&A, Harvard, LACMA, Rubin, Ashmolean, and Guimet).
+2. Reuse terms belong to each holding institution (`CC0` for Met Open Access, AIC, Cleveland, Smithsonian, Mia, Rijksmuseum, Wikidata; `CC BY-NC-SA 4.0` for British Museum records used with permission; `Licence Ouverte 2.0` for French Joconde metadata; per-item licences for Wellcome, LACMA, Rubin, Ashmolean and Guimet; V&A and Harvard allow non-commercial use only and limit how long API data may be stored). `openImage` is true only for CC0, public-domain and CC BY images.
 3. Repatriation entries summarise published reporting and NHRC documentation as of the cited dates; always verify against the linked primary sources.
 """
     (ROOT / "llms.txt").write_text(llms_txt, encoding="utf-8", newline="\n")
 
     print(
         f"wrote {out_js.relative_to(ROOT)} ({out_js.stat().st_size / 1e6:.2f} MB), "
-        f"{len(objects):,} objects across {len(by_source)} collections"
+        f"{len(objects):,} objects across {strong_sources} collections"
     )
 
 

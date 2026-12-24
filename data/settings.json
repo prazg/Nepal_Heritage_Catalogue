@@ -1,5 +1,5 @@
 {
- "_comment": "Live images: shown from each institution's own server, never copied into this repository. Turn a source on only when its terms allow it or its permission is confirmed; keep written confirmations on file.",
+ "_comment": "Live images: shown from each institution's own server, never copied into this repository. Turn a source on only when its terms allow it or its permission is confirmed; keep written confirmations on file. Openly licensed images (CC0, public domain, CC BY) need no switch.",
  "live_images": {
   "ashmolean": {
    "on": true,
@@ -16,6 +16,26 @@
   "guimet": {
    "on": true,
    "basis": "Permission from Guimet / RMN-Grand Palais confirmed by the project owner, 21 Sep 2026."
+  },
+  "bm": {
+   "on": true,
+   "basis": "British Museum images and data are licensed CC BY-NC-SA 4.0; this catalogue is non-commercial and credits the Trustees. Export used with the Museum's permission."
+  },
+  "vam": {
+   "on": true,
+   "basis": "V&A website terms allow free non-commercial use of V&A-owned content, up to 768 pixels, with credit, using the image address its API returns (checked 24 Dec 2026). The terms also say API content may not be stored for more than four weeks: keep the weekly refresh running."
+  },
+  "harvard": {
+   "on": true,
+   "basis": "Harvard's API terms allow non-commercial display from Harvard's own image address, with a link back, for images marked imagepermissionlevel 0 (checked 24 Dec 2026). The terms also say API content may not be stored for more than two weeks without written permission: refresh at least that often, or ask."
+  },
+  "lacma_rights_reserved": {
+   "on": false,
+   "basis": "22 records whose images LACMA marks as rights reserved. No terms or permission allowing display are recorded. LACMA's public-domain images are not affected."
+  },
+  "wellcome_in_copyright": {
+   "on": false,
+   "basis": "3 records whose images Wellcome marks 'In copyright'. No permission is recorded. Wellcome's CC BY and public-domain images are not affected."
   }
  }
 }

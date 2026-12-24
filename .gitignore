@@ -19,3 +19,6 @@ _site/
 Thumbs.db
 *.swp
 *~
+
+# Written by the refresh workflow for its pull request
+refresh_summary.md

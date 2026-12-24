@@ -12,7 +12,7 @@ Output: data/ashmolean_objects.json
 import csv, io, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-NEPAL = re.compile(r"nepal|kathmandu|bhaktapur|lalitpur|patan|newar|licchavi|malla", re.I)
+NEPAL = re.compile(r"nepal|kathmandu|bhaktapur|lalitpur|patan|newar(?!k)|licchavi|malla", re.I)
 
 with open(sys.argv[1], encoding="utf-8-sig") as _rf:
     raw = _rf.read()

@@ -31,7 +31,7 @@ from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 THUMBS.mkdir(parents=True, exist_ok=True)
 MAX_SIDE = 480
-UA = {"User-Agent": "nepal-heritage-abroad/1.0 (non-commercial research catalogue; thumbnails of open-licence images)"}
+UA = {"User-Agent": "nepal-heritage-abroad-catalogue/1.2 (+https://github.com/prazg/Nepal_Heritage_Catalogue; thumbnails of open-licence images)"}
 
 SELF_HOST = {
     "Metropolitan Museum of Art",

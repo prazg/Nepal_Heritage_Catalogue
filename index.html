@@ -4,14 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nepalese heritage in collections abroad — Nepal Heritage Catalogue</title>
-<meta name="description" content="A static, searchable catalogue of over 8,100 Nepalese objects, manuscripts and archives held in museums and libraries outside Nepal, built from open data, with provenance insights and a repatriation tracker.">
+<meta name="description" content="A static, searchable catalogue of more than 8,000 Nepalese objects, manuscripts and archives held in museums and libraries outside Nepal, built from open data, with provenance insights and a repatriation tracker.">
 <meta property="og:title" content="Nepalese heritage in collections abroad — Nepal Heritage Catalogue">
 <meta property="og:description" content="Searchable open-data catalogue of Nepalese sculpture, paintings, manuscripts, coins, photographs and archives held outside Nepal, with a sourced repatriation tracker.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://prazg.github.io/Nepal_Heritage_Catalogue/">
+<meta property="og:image" content="https://prazg.github.io/Nepal_Heritage_Catalogue/assets/social.jpg">
+<meta property="og:image:alt" content="Nepalese heritage in collections abroad: a searchable catalogue">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://prazg.github.io/Nepal_Heritage_Catalogue/">
+<meta name="theme-color" content="#1E2B63">
 <link rel="alternate" type="text/plain" href="llms.txt" title="LLM & AI Research Summary">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
 {
@@ -20,14 +24,14 @@
   "name": "Nepal Heritage Catalogue — Nepalese heritage in collections abroad",
   "alternateName": "विदेशमा रहेका नेपाली सम्पदा",
   "description": "A searchable catalogue of Nepalese objects, manuscripts, photographs and archival collections held in institutions outside Nepal, compiled from museum open data, permitted collection exports, finding aids and published repatriation reporting.",
-  "url": "https://github.com/prazg/Nepal_Heritage_Catalogue",
+  "url": "https://prazg.github.io/Nepal_Heritage_Catalogue/",
   "inLanguage": ["en", "ne"],
   "isAccessibleForFree": true,
   "keywords": ["Nepal", "cultural heritage", "Newar art", "Kathmandu Valley", "museum open data", "manuscripts", "provenance", "repatriation"],
   "distribution": [
-    { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "data/all_objects.json" },
-    { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "data/objects.csv" },
-    { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "data/curated.json" }
+    { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://prazg.github.io/Nepal_Heritage_Catalogue/data/all_objects.json" },
+    { "@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://prazg.github.io/Nepal_Heritage_Catalogue/data/objects.csv" },
+    { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://prazg.github.io/Nepal_Heritage_Catalogue/data/curated.json" }
   ]
 }
 </script>
@@ -43,25 +47,26 @@
     <form class="search" role="search" onsubmit="return false">
       <label for="q" class="visually-hidden">Search the catalogue (English, Nepali Devanagari, or Sanskrit transliteration)</label>
       <div class="search-box">
-        <input id="q" type="search" placeholder="Search in English or नेपाली — deity, place (Patan / पाटन), material, donor, accession… (press /)" autocomplete="off" spellcheck="false">
+        <input id="q" type="search" placeholder="Deity, place, donor, number…" autocomplete="off" spellcheck="false">
         <button type="button" id="q-clear" class="q-clear" hidden aria-label="Clear search">×</button>
       </div>
+      <p class="search-hint">In English, नेपाली or Sanskrit: <button type="button" data-try="Vasudhara">Vasudhara</button> <button type="button" data-try="पाटन">पाटन</button> <button type="button" data-try="thangka">thangka</button> <button type="button" data-try="Imre Schwaiger">Imre Schwaiger</button></p>
       <div class="search-meta" id="search-meta" aria-live="polite"></div>
     </form>
     <p class="stamp" id="stamp"></p>
   </div>
 </header>
 
-<nav class="tabs" aria-label="Catalogue sections">
-  <div class="wrap" role="tablist">
+<div class="tabs">
+  <div class="wrap" role="tablist" aria-label="Catalogue sections">
     <button role="tab" id="tab-objects" aria-controls="panel-objects" data-tab="objects" aria-selected="true" tabindex="0">Objects <span data-count="objects"></span></button>
     <button role="tab" id="tab-insights" aria-controls="panel-insights" data-tab="insights" aria-selected="false" tabindex="-1">Insights</button>
-    <button role="tab" id="tab-archives" aria-controls="panel-archives" data-tab="archives" aria-selected="false" tabindex="-1">Archives and manuscripts <span data-count="archives"></span></button>
+    <button role="tab" id="tab-archives" aria-controls="panel-archives" data-tab="archives" aria-selected="false" tabindex="-1">Archives <span data-count="archives"></span></button>
     <button role="tab" id="tab-institutions" aria-controls="panel-institutions" data-tab="institutions" aria-selected="false" tabindex="-1">Institutions <span data-count="institutions"></span></button>
     <button role="tab" id="tab-repatriation" aria-controls="panel-repatriation" data-tab="repatriation" aria-selected="false" tabindex="-1">Repatriation <span data-count="repatriation"></span></button>
     <button role="tab" id="tab-about" aria-controls="panel-about" data-tab="about" aria-selected="false" tabindex="-1">About the data</button>
   </div>
-</nav>
+</div>
 
 <main id="main" class="wrap">
 
@@ -89,7 +94,8 @@
             <label class="check"><input type="checkbox" id="f-smart" checked> Smart multilingual &amp; synonym search</label>
             <label class="field">Sort
               <select id="f-sort">
-                <option value="rel">Institution order</option>
+                <option value="rel">Best match, or a mix of all museums</option>
+                <option value="source">By museum</option>
                 <option value="old">Earliest period first</option>
                 <option value="new">Latest period first</option>
                 <option value="title">Title A–Z</option>
@@ -125,7 +131,7 @@
   </section>
 
   <section id="panel-institutions" role="tabpanel" aria-labelledby="tab-institutions" data-panel="institutions" hidden>
-    <p class="intro">Institutions covered so far. Those marked as harvested contribute records to the Objects tab; the rest need a manual search or a data export.</p>
+    <p class="intro">Institutions covered so far. Those with a number contribute records to the Objects tab; the rest need a search by hand or a data export.</p>
     <div class="tablewrap"><table class="inst" id="inst-table">
       <thead><tr><th scope="col">Institution</th><th scope="col">Records here</th><th scope="col">Access</th><th scope="col">Reuse terms</th><th scope="col">Notes</th><th scope="col">Links</th></tr></thead>
       <tbody></tbody>
@@ -133,9 +139,15 @@
   </section>
 
   <section id="panel-repatriation" role="tabpanel" aria-labelledby="tab-repatriation" data-panel="repatriation" hidden>
-    <p class="intro">Returns, agreements and open claims reported in published sources. This is not a complete register: many claims are handled privately, and entries reflect what sources reported at the time. Check the linked sources before relying on any entry.</p>
+    <p class="intro">Returns, claims and thefts reported in published sources. This is not a complete register: many claims are handled in private, and entries say what sources reported at the time. Check the linked sources before relying on one. <span id="repat-total"></span></p>
     <div class="statusfilter" id="statusfilter" role="group" aria-label="Filter by status"></div>
     <ol class="claims" id="claim-list"></ol>
+    <h2 class="sub-h">Records that have left a museum's data</h2>
+    <p class="intro">When an object is returned, sold or renumbered, its record often disappears without notice. Each refresh compares every museum's records with the last copy and lists what has gone. A missing record is a reason to look, not proof of anything.</p>
+    <div class="tablewrap"><table class="inst withdrawn">
+      <thead><tr><th scope="col">Object</th><th scope="col">Museum</th><th scope="col">When</th><th scope="col">What the museum says</th></tr></thead>
+      <tbody id="withdrawn"></tbody>
+    </table></div>
   </section>
 
   <section id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about" hidden>
@@ -156,12 +168,14 @@
 
 <footer class="foot">
   <div class="wrap foot-inner">
-    <p>Records are copied from institutional open data and remain subject to each institution's terms. Corrections and additions are welcome through the <a href="https://github.com/prazg/Nepal_Heritage_Catalogue" target="_blank" rel="noopener">project repository</a>.</p>
+    <p>Records come from each institution's own data and stay subject to its terms. Corrections and additions are welcome through the <a href="https://github.com/prazg/Nepal_Heritage_Catalogue" target="_blank" rel="noopener">project repository</a>.</p>
+    <p class="small-links"><a href="https://prazg.github.io/Nepal_Living_Heritage/">Nepal Living Heritage</a> · <a href="https://prazg.github.io/Nepal_Open_Observatory/">Nepal Open Observatory</a></p>
     <p class="small-links"><a href="data/objects.csv">CSV</a> · <a href="data/all_objects.json">JSON</a> · <a href="data/provenance_report.json">Provenance audit</a> · <a href="llms.txt">llms.txt</a></p>
   </div>
 </footer>
 
 <script src="data/data.js" defer></script>
+<script src="assets/search.js" defer></script>
 <script src="assets/app.js" defer></script>
 </body>
 </html>

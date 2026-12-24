@@ -14,7 +14,7 @@ import csv, json, pathlib, re, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 src = pathlib.Path(sys.argv[1])
-NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|lalitpur|patan \(nepal\)|newar\w*|sherpa|tharu|gurung|tamang|magar|limbu|thakali|licchavi|malla|rai)\b", re.I)
+NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|lalitpur|patan \(nepal\)|newar(?!k)\w*|sherpa|tharu|gurung|tamang|magar|limbu|thakali|licchavi|malla|rai)\b", re.I)
 # Department -> object URL prefix. Verified against live object links on 21 Sep 2026 for these two only.
 DEPT_PREFIX = {"Asia": "A", "Money and Medals": "C"}
 LICENCE = "CC BY-NC-SA 4.0 — © The Trustees of the British Museum (used with permission)"
@@ -55,12 +55,19 @@ for r in rows:
                           ("Previously: " + prev) if prev and prev != acq else "",
                           r.get("Acq notes (acq)", ""), sep=". ")
         pref = DEPT_PREFIX.get(dept)
-        url = (f"https://www.britishmuseum.org/collection/object/{pref}_{slug(num)}" if pref
-               else "https://www.britishmuseum.org/collection/search?keyword=" + urllib.parse.quote(num))
+        if pref and re.search(r"\d", num):
+            url = f"https://www.britishmuseum.org/collection/object/{pref}_{slug(num)}"
+        elif num and re.search(r"\d", num):
+            url = "https://www.britishmuseum.org/collection/search?keyword=" + urllib.parse.quote(num)
+        else:  # 19 Marsden coins are numbered only "MAR", which is not a page: link to a search that finds them
+            url = "https://www.britishmuseum.org/collection/search?" + urllib.parse.urlencode(
+                [("keyword", w) for w in ("Nepal", "coin", "Marsden")])
         rec = {"title": title[:1].upper() + title[1:], "date": r.get("Production date", ""), "type": otype.split(";")[0].strip(),
                "medium": r.get("Materials", ""), "place": place, "accession": num, "credit": people,
                "provenance": clip(provenance, 900), "description": clip(r.get("Description", ""), 400),
-               "image": r.get("Image", "") or "", "url": url, "dept": dept}
+               "image": "", "imageKey": "bm", "imageCandidate": r.get("Image", "") or "",
+               "imageCreditText": "Image © The Trustees of the British Museum, CC BY-NC-SA 4.0, shown from the Museum's server.",
+               "url": url, "dept": dept}
         placeish = " ".join([place, people, r.get("Ethnic name (assoc)", "")])
     else:  # console-export format
         num = r.get("Museum number", "")
@@ -86,5 +93,5 @@ with open(ROOT / "data" / "bm_objects.json", "w", encoding="utf-8") as _f:
     json.dump(out, _f, indent=1, ensure_ascii=False)
 from collections import Counter
 print(f"{len(out)} records from {'official export' if official else 'console export'}; "
-      f"{Counter(o['strength'] for o in out)}; with image {sum(bool(o['image']) for o in out)}; "
+      f"{Counter(o['strength'] for o in out)}; with image {sum(bool(o.get('imageCandidate')) for o in out)}; "
       f"with provenance {sum(bool(o['provenance']) for o in out)}")

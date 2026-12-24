@@ -1,4 +1,8 @@
+import contextlib
+import io
 import pathlib
+import shutil
+import subprocess
 import sys
 import unittest
 
@@ -6,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from common import (  # noqa: E402
+    NEPAL_RE,
     extract_actors,
     fold_diacritics,
     harmonize_live_licence,
@@ -13,6 +18,7 @@ from common import (  # noqa: E402
     parse_period,
     repair_url,
 )
+from harvest_store import settle  # noqa: E402
 from validate_data import validate_all  # noqa: E402
 
 
@@ -79,6 +85,72 @@ class NormalizationAndUtilityTests(unittest.TestCase):
         self.assertIn("Mary Shepherd Slusser", extract_actors("Gift of Dr. Mary Shepherd Slusser", ""))
 
 
+    def test_museum_type_decides_the_category_before_the_material(self):
+        for raw, title, medium, want in [
+            ("purse", "Purse", "cotton", "Textiles & costume"),
+            ("plough", "Plough", "wood; iron", "Tools, weapons & archaeological"),
+            ("Teapot", "Teapot, brass", "Brass", "Vessels, containers & domestic"),
+            ("Chordophone-Bowed", "Fiddle", "Wood, hide", "Musical instruments & sound"),
+            ("harness-fitting", "Harness-fitting; bell; coin", "leather; brass", "Tools, weapons & archaeological"),
+            ("Metalwork", "Processional Mask", "Gilt copper", "Masks, crowns & regalia"),
+            ("Metalwork", "Hindu Deity", "Bronze", "Sculpture & figures"),
+            ("sample", "Sample", "cotton", "Other"),
+        ]:
+            self.assertEqual(normalize_category(raw, title, medium)[0], want, raw)
+
+    def test_naming_nepal_needs_a_whole_word(self):
+        for text in ("Nepal", "Nepalese", "Patan, Nepal", "Newari", "Malla dynasty", "Sherpas", "Katmandu"):
+            self.assertTrue(NEPAL_RE.search(text), text)
+        for text in ("Mallarmé", "Patanjali", "Newark, New Jersey", "Marshall"):
+            self.assertFalse(NEPAL_RE.search(text), text)
+
+
+class HarvestStoreTests(unittest.TestCase):
+    """A museum's feed failing must never empty its part of the catalogue."""
+
+    def setUp(self):
+        self.old = [{"id": f"x-{i}", "source": "X", "title": f"T{i}", "url": "https://x/"} for i in range(100)]
+        self.log = {"sources": {}, "changes": []}
+
+    def settle(self, new, problem=""):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return settle("X", new, self.old, self.log, problem, checked="2026-12-24")
+
+    def test_failure_keeps_the_last_good_copy(self):
+        for new, problem in ((None, "HTTP 410"), ([], ""), (self.old[:80], "")):
+            self.assertIs(self.settle(new, problem), self.old)
+            self.assertEqual(self.log["sources"]["X"]["status"], "kept")
+            self.assertTrue(self.log["sources"]["X"]["problem"])
+        self.assertEqual(self.log["changes"], [])
+
+    def test_changes_are_logged(self):
+        new = self.old[1:] + [{"id": "x-new", "source": "X", "title": "New"}]
+        self.assertIs(self.settle(new), new)
+        self.assertEqual([(c["change"], c["id"]) for c in self.log["changes"]], [("disappeared", "x-0"), ("appeared", "x-new")])
+        self.assertNotIn("problem", self.log["sources"]["X"])
+
+    def test_met_search_reads_every_page(self):
+        import harvest
+        calls = []
+
+        def fake(url, **kw):
+            calls.append(url)
+            if "/search" in url:
+                offset = int(url.rsplit("offset=", 1)[1])
+                return {"total": 3, "objectIDs": [[1, 2], [3]][0 if offset == 0 else 1]}
+            oid = int(url.rsplit("/", 1)[1])
+            return None if oid == 3 else {"objectID": oid, "title": "T", "culture": "Nepal"}
+
+        real, harvest.get = harvest.get, fake
+        try:
+            out, _, extra = harvest.met()
+        finally:
+            harvest.get = real
+        self.assertEqual([o["id"] for o in out], ["met-1", "met-2"])
+        self.assertEqual(extra, {"met_ids_returned_404": [3]})
+        self.assertIn("/v1.1/search", calls[0])
+
+
 class FullCatalogueValidationTests(unittest.TestCase):
     def test_built_catalogue_passes_all_checks(self):
         errors = validate_all()
@@ -88,6 +160,20 @@ class FullCatalogueValidationTests(unittest.TestCase):
         import py_compile
         for py in list((ROOT / "scripts").glob("*.py")) + list((ROOT / "tests").glob("*.py")):
             py_compile.compile(str(py), doraise=True)
+
+    @unittest.skipUnless(shutil.which("node"), "Node is not installed")
+    def test_search_rules(self):
+        run = subprocess.run(["node", str(ROOT / "tests" / "search.test.js")], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stderr[-1500:])
+
+    def test_page_asks_no_third_party_for_fonts_or_scripts(self):
+        import re
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        css = (ROOT / "assets" / "style.css").read_text(encoding="utf-8")
+        loaded = re.findall(r'<(?:script|img|iframe)[^>]+src="([^"]+)"', html) + re.findall(r'<link[^>]+rel="(?:stylesheet|preload|preconnect)"[^>]*href="([^"]+)"', html)
+        self.assertEqual([u for u in loaded + re.findall(r"url\(\"?([^)\"]+)", css) if u.startswith(("http", "//"))], [])
+        for f in re.findall(r'url\("?(fonts/[^)"]+)', css):
+            self.assertTrue((ROOT / "assets" / f).exists(), f)
 
     def test_frontend_dom_ids_and_institution_counts(self):
         import json
@@ -103,12 +189,10 @@ class FullCatalogueValidationTests(unittest.TestCase):
         raw = (ROOT / "data" / "data.js").read_text(encoding="utf-8")
         d = json.loads(raw[len("window.NEPAL_DATA = "):].strip().rstrip(";"))
         objs = d["objects"]
+        # Exact numbers for live museums would fail on every refresh, so those have floors in validate_data.py.
         self.assertEqual(sum(o["id"].startswith("jc-") for o in objs), 47)
-        self.assertEqual(sum(o["id"].startswith("wd-") for o in objs), 8)
-        self.assertEqual(sum(o["source"] == "Musée Guimet" for o in objs), 7)
-        self.assertEqual(sum(o["source"] == "Minneapolis Institute of Art" for o in objs), 63)
-        self.assertEqual(sum(o["source"] == "Rijksmuseum" for o in objs), 3)
-        self.assertEqual(sum(o["source"].startswith("Smithsonian") for o in objs), 1269)
+        self.assertGreaterEqual(sum(o["id"].startswith("wd-") for o in objs), 8)
+        self.assertGreaterEqual(sum(o["source"] == "Musée Guimet" for o in objs), 7)
         self.assertTrue(any("पाटन" in grp and "patan" in grp and "lalitpur" in grp for grp in d.get("synonyms", [])))
 
 

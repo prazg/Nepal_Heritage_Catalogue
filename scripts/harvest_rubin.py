@@ -11,12 +11,17 @@ Politeness: identifies itself; one request at a time, 2 s apart. Images are not 
 Run:  python3 scripts/harvest_rubin.py
 Output: data/raw/rubin.json, data/rubin_objects.json
 """
-import html, json, pathlib, re, time, urllib.request
+import html, json, pathlib, re, sys, time, urllib.request
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from common import read_json
+from harvest_store import settle_file, warn
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "nepal-heritage-abroad/1.0 (non-commercial research catalogue)"}
 REGION_ID = 49
-NEPAL = re.compile(r"nepal|kathmandu|bhaktapur|lalitpur|patan|newar", re.I)
+NEPAL = re.compile(r"nepal|kathmandu|bhaktapur|lalitpur|patan|newar(?!k)", re.I)
+SIZE = re.compile(r"(overall|image|sheet|mount|dimensions|h\.|each)\b.*\bcm\b", re.I)  # a line of measurements is not a description
 LABELS = ["Title", "Dimensions", "Medium", "Origin", "Classification(s)", "Date", "Credit Line",
           "Object number", "HAR Number", "Provenance", "Inscription", "Artist", "Culture", "Period"]
 
@@ -39,13 +44,14 @@ while True:
 print(len(items), "objects listed")
 
 # 2. object pages
-raw, objects = [], []
+raw, objects, failed = [], [], []
 for n, it in enumerate(items, 1):
     time.sleep(2)
     try:
         h = get(it["link"])
     except Exception as e:
         print("  !", it["link"], e)
+        failed.append(it["link"])
         continue
     main = re.search(r"<main.*?</main>", h, re.S)
     body = re.sub(r"<script.*?</script>|<style.*?</style>", "", main.group(0) if main else h, flags=re.S)
@@ -63,7 +69,7 @@ for n, it in enumerate(items, 1):
     desc = ""
     if "Enlarge" in lines:
         after = lines[lines.index("Enlarge") + 1:]
-        desc = next((l for l in after if len(l) > 80), "")
+        desc = next((l for l in after if len(l) > 80 and not SIZE.match(l)), "")
     raw.append({"link": it["link"], "fields": f, "description": desc})
     origin = f.get("Origin", "")
     strong = bool(NEPAL.search(origin))
@@ -112,9 +118,11 @@ for o in objects:
 for o in objects:
     if o["har"]:
         o["harUrl"] = f"https://www.himalayanart.org/items/{o['har']}"
-with open(ROOT / "data" / "raw" / "rubin.json", "w", encoding="utf-8") as _f:
-    json.dump(raw, _f, indent=1, ensure_ascii=False)
-with open(ROOT / "data" / "rubin_objects.json", "w", encoding="utf-8") as _f:
-    json.dump(objects, _f, indent=1, ensure_ascii=False)
+# a page that did not load is not a page that has gone: reuse what we had for it
+if failed:
+    old = {o["url"]: o for o in read_json(ROOT / "data" / "rubin_objects.json")}
+    objects += [old[u] for u in failed if u in old]
+    warn(f"Rubin: {len(failed)} object page(s) did not load; kept the earlier copy of {sum(u in old for u in failed)}")
+objects = settle_file("Rubin Museum of Himalayan Art", objects, "rubin_objects.json", "", raw, "rubin.json")
 from collections import Counter
 print(len(objects), "objects;", Counter(o["strength"] for o in objects), "; with HAR number", sum(bool(o["har"]) for o in objects))

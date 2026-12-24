@@ -17,13 +17,14 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import century_bucket, write_json
+from common import century_bucket
+from harvest_store import settle_file
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "nepal-heritage-abroad-catalogue/1.0 (non-commercial research; open data)"}
-NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|bhadgaon|lalitpur|patan|newar\w*|licchavi|malla)\b", re.I)
+NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|bhadgaon|lalitpur|patan|newar(?!k)\w*|licchavi|malla)\b", re.I)
 QUERIES = ["country:Nepal", "Nepal", "Kathmandu", "Newar", "Patan Nepal", "Bhaktapur"]
 
 
@@ -48,11 +49,12 @@ def clean(s, limit=800):
     return s if len(s) <= limit else s[:limit].rsplit(" ", 1)[0] + "…"
 
 
-hits_by_id = {}
+hits_by_id, problem = {}, ""
 for q in QUERIES:
     encoded = urllib.parse.quote(q)
     data = fetch_json(f"https://search.artsmia.org/{encoded}?size=250")
     if not data:
+        problem = f"the search for {q!r} failed"
         continue
     raw_hits = ((data.get("hits") or {}).get("hits")) or []
     for h in raw_hits:
@@ -61,8 +63,6 @@ for q in QUERIES:
         if oid and oid not in hits_by_id:
             hits_by_id[oid] = src
     time.sleep(0.8)
-
-write_json(RAW / "mia.json", list(hits_by_id.values()))
 
 objects = []
 for oid, s in sorted(hits_by_id.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else kv[0]):
@@ -75,7 +75,9 @@ for oid, s in sorted(hits_by_id.items(), key=lambda kv: int(kv[0]) if kv[0].isdi
         continue
     strong = bool(NEPAL.search(place_blob) or NEPAL.search(title))
     has_img = s.get("image") == "valid"
-    is_pd = str(s.get("restricted", "")).strip() in ("0", "false", "False", "") and not s.get("image_copyright")
+    # Mia states the rights in rights_type ("Public Domain", "In Copyright", ...). `restricted` is not enough:
+    # it is 0 for in-copyright photographs too, among them two hospital patient portraits.
+    is_pd = str(s.get("rights_type") or "").strip().lower() == "public domain"
     img_url = f"https://1.api.artsmia.org/800/{oid}.jpg" if has_img and is_pd else ""
     objects.append({
         "source": "Minneapolis Institute of Art",
@@ -94,13 +96,14 @@ for oid, s in sorted(hits_by_id.items(), key=lambda kv: int(kv[0]) if kv[0].isdi
         "image": img_url,
         "openImage": bool(img_url),
         "url": f"https://collections.artsmia.org/art/{oid}",
-        "dataLicence": "CC0 (Minneapolis Institute of Art Open Access)" if is_pd else "Metadata CC0; image rights reserved",
+        "dataLicence": ("CC0 (Minneapolis Institute of Art Open Access)" if is_pd
+                        else f"Metadata CC0; image rights: {s.get('rights_type') or 'not stated'}"),
         "matchBasis": (f"country/culture: {place_blob}" if strong and place_blob
                        else "Nepal in title" if strong
                        else f"Keyword match in description/notes (country given as: {country_field or 'not stated'}) — check"),
         "strength": "strong" if strong else "weak",
     })
 
-write_json(ROOT / "data" / "mia_objects.json", objects)
+objects = settle_file("Minneapolis Institute of Art", objects, "mia_objects.json", problem, list(hits_by_id.values()), "mia.json")
 from collections import Counter
 print(f"Mia: {len(objects)} objects; {Counter(o['strength'] for o in objects)}; open images: {sum(o['openImage'] for o in objects)}")
