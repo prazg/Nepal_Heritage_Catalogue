@@ -13,20 +13,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.13"
 
-      - name: Check Python syntax across scripts
-        run: python3 -m py_compile scripts/*.py tests/*.py
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/app.js
+          node --check assets/search.js
 
-      - name: Run unit tests & full data validation
+      - name: Test the search rules
+        run: node tests/search.test.js
+
+      - name: Unit tests and full data validation
         run: |
           python3 -m unittest discover -s tests -v
           python3 scripts/validate_data.py
-
-      - name: Check frontend JavaScript syntax
-        run: node --check assets/app.js

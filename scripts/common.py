@@ -31,6 +31,20 @@ def write_json(path: pathlib.Path | str, data: Any, *, indent: Optional[int] = 1
         f.write("\n")
 
 
+def write_raw(path: pathlib.Path | str, data: Any) -> None:
+    """Keep an API answer as it came: one record a line, so that files stay small and changes readable."""
+    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    text = "[\n" + ",\n".join(map(dump, data)) + "\n]\n" if isinstance(data, list) else dump(data) + "\n"
+    pathlib.Path(path).write_text(text, encoding="utf-8", newline="\n")
+
+
+# Does this text name Nepal, one of its Valley cities, or a people or dynasty of Nepal?
+# Whole words only: "malla" must not match "Mallarmé", nor "patan" match "Patanjali".
+NEPAL_RE = re.compile(
+    r"\b(nepal\w*|nipal|kathmandu|katmandu|katmandou|patan|bhaktapur|bhadgaon|lalitpur|"
+    r"gurkha\w*|gorkha\w*|newar(?!k)\w*|sherpas?|licchavis?|mallas?)\b", re.I)
+
+
 def ordinal(n: int) -> str:
     suffix = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
     return f"{n}{suffix}"
@@ -279,43 +293,83 @@ _CATEGORY_RULES = [
 ]
 
 
+# Museum type terms that the broad rules above miss. Checked after them, on the museum's own type only.
+# Without these, a purse was filed under Paintings because its medium said "cotton", and a plough under
+# Sculpture because it was made of wood.
+_TYPE_TERMS = [
+    ("Musical instruments & sound", re.compile(
+        r"\b(stringed instruments?|wind instruments?|chordophones?|aerophones?|idiophones?|membranophones?|"
+        r"percussion beaters?|claquette|vi[eè]le|fl[uû]te traversi[eè]re)\b", re.I)),
+    ("Masks, crowns & regalia", re.compile(
+        r"\b(helmets?|throne|canop(?:y|ies)|elephant trappings|flags?|fly-whisk|parasols?)\b", re.I)),
+    ("Jewellery & personal ornament", re.compile(
+        r"\b(armlets?|brooch|ear drops?|nose-studs?|pins?|buttons?|gemstones?)\b", re.I)),
+    ("Textiles & costume", re.compile(
+        r"\b(purses?|waist-?bands?|accessory-waist|accessor(?:y|ies) \(?worn\)?|saris?|blouses?|slippers?|chador|chaddar|"
+        r"petticoats?|underwear|dress|ensembles?|waistcoats?|garters?|wallets?|pouch|headbands?|handkerchiefs?|"
+        r"towels?|rain-capes?|rain-guards?|eye-shades?|length of silk|seat-covers?|mattress(?:es)?|sacks?)\b", re.I)),
+    ("Tools, weapons & archaeological", re.compile(
+        r"\b(sheaths?|purba|dague|katar|khanjar|ramdao|bowcases?|bracers?|slings?|stirrups?|saddles?|harness-fittings?|"
+        r"muzzles?|elephant goads?|ploughs?|hoes?|tongs|scissors|bellows|fishing-nets?|carders?|beaters?|spatulas?|"
+        r"bobbins?|shed sticks?|spinning-wheels?|gauge rods?|press|pellets?|ropes?|string|sundials?|matrice|moule|"
+        r"wash paddles?|cages?|miscellaneous equipment|fragments?|fuel samples?)\b", re.I)),
+    ("Ritual & temple objects", re.compile(
+        r"\b(prayer-?wheels?|oil feeders?|burners?|candleholders?|candles?|chortens?|mantras?|prayers?|"
+        r"grave markers?|cintamani)\b", re.I)),
+    ("Prints, drawings & posters", re.compile(
+        r"\b(aquatints?|wood ?blocks?|printing-blocks?|calendars?|ephemera|clay impressions?|decorated paper|paper-sheet)\b", re.I)),
+    ("Paintings & paubhas", re.compile(r"\b(k[eé]k[eé]mono|volumen)\b", re.I)),
+    ("Photographs & film", re.compile(r"\b(photographies?|time based media)\b", re.I)),
+    ("Manuscripts & books", re.compile(r"\b(writing boards?|tablets)\b", re.I)),
+    ("Architectural elements", re.compile(r"\b(doorknobs?|doorstops?)\b", re.I)),
+    ("Sculpture & figures", re.compile(r"\b(st[eè]les?|ivory)\b", re.I)),
+    ("Vessels, containers & domestic", re.compile(
+        r"\b(teapots?|teacup|dish|basins?|lota|pails?|huqqa|spittoons?|urns?|cases?|[eé]crin|bo[iî]tes?|baratte|"
+        r"betel holders?|brush|padlocks?|handles?|cradles?|seats?|cosmetic-stands?|stands?|dice|vegetable cutters?|"
+        r"grain grinders?)\b", re.I)),
+]
+
+# Museum types that name a material, a shape or a shelf rather than an object: the title says more.
+_GENERAL_TYPES = {"metalwork", "woodwork", "decorative arts", "artefact", "headdresses", "tablets", "mantra", "gemstone", "ivory"}
+
+_INFERRED_TYPE = {
+    "Sculpture & figures": "Sculpture (inferred)",
+    "Paintings & paubhas": "Painting (inferred)",
+    "Manuscripts & books": "Manuscript / book (inferred)",
+    "Photographs & film": "Photograph (inferred)",
+    "Jewellery & personal ornament": "Jewellery (inferred)",
+    "Ritual & temple objects": "Ritual object (inferred)",
+    "Masks, crowns & regalia": "Mask / crown (inferred)",
+    "Architectural elements": "Architectural element (inferred)",
+}
+
+
 def normalize_category(raw_type: str, title: str = "", medium: str = "") -> Tuple[str, str]:
     """
     Return (canonical_category, display_type).
-    Preserves `raw_type` when non-empty; if `raw_type` is empty (e.g. Asian Art Museum),
-    infers a concise human-readable type and canonical category from `title` + `medium`.
+    The museum's own type decides whenever it says anything usable. Only when it is empty or too general
+    ("Metalwork", "artefact") do the title, and last the medium, decide.
     """
     rt = (raw_type or "").strip()
-    if rt:
-        # Special disambiguation: "painting, manuscript" or "manuscript cover"
-        for cat, rx in _CATEGORY_RULES:
+    general = rt.lower() in _GENERAL_TYPES
+    if rt and not general:
+        for cat, rx in _CATEGORY_RULES + _TYPE_TERMS:
             if rx.search(rt):
                 return cat, rt
 
-    # Fallback inspection of title + medium
-    combined = f"{rt} {title or ''} {medium or ''}".strip()
-    for cat, rx in _CATEGORY_RULES:
-        if rx.search(combined):
-            inferred = rt
-            if not inferred:
-                inferred = {
-                    "Sculpture & figures": "Sculpture (inferred)",
-                    "Paintings & paubhas": "Painting (inferred)",
-                    "Manuscripts & books": "Manuscript / book (inferred)",
-                    "Photographs & film": "Photograph (inferred)",
-                    "Jewellery & personal ornament": "Jewellery (inferred)",
-                    "Ritual & temple objects": "Ritual object (inferred)",
-                    "Masks, crowns & regalia": "Mask / crown (inferred)",
-                    "Architectural elements": "Architectural element (inferred)",
-                }.get(cat, cat)
-            return cat, inferred
+    for text in ((title or "", medium or "") if rt else (f"{title or ''} {medium or ''}",)):
+        for cat, rx in _CATEGORY_RULES + (_TYPE_TERMS if general else []):
+            if rx.search(text):
+                return cat, rt or _INFERRED_TYPE.get(cat, cat)
 
-    # Final heuristic for untyped museum artworks made of bronze/copper/stone/wood
-    med_l = (medium or "").lower()
-    if any(k in med_l for k in ("bronze", "copper", "brass", "gilt", "stone", "schist", "chlorite", "terracotta", "wood", "ivory")):
-        return "Sculpture & figures", rt or "Sculpture (inferred)"
-    if any(k in med_l for k in ("cotton", "pigment", "opaque watercolor", "gouache", "distemper")):
-        return "Paintings & paubhas", rt or "Painting (inferred)"
+    # Untyped museum artworks: a work in bronze or stone is most likely sculpture, one in pigment on cotton a painting.
+    # A museum that did give a type (a bone, a cane, a fibre sample) is not overruled by its material.
+    if not rt or general:
+        med_l = (medium or "").lower()
+        if any(k in med_l for k in ("bronze", "copper", "brass", "gilt", "stone", "schist", "chlorite", "terracotta", "wood", "ivory")):
+            return "Sculpture & figures", rt or "Sculpture (inferred)"
+        if any(k in med_l for k in ("cotton", "pigment", "opaque watercolor", "gouache", "distemper")):
+            return "Paintings & paubhas", rt or "Painting (inferred)"
 
     return "Other", rt or "Unspecified"
 
@@ -367,7 +421,9 @@ def fold_diacritics(text: str) -> str:
 
 
 # Bidirectional synonym & Devanagari/IAST equivalence groups for client-side smart search.
-# Each group links English, Nepali/Newar (Devanagari), IAST/Sanskrit, French, and historic spellings.
+# Each group links English, Nepali/Newar (Devanagari), IAST/Sanskrit, French, and historic spellings of ONE thing.
+# Keep related but different things apart: Tara is not Vasudhara, Garuda is not Vishnu, a butter lamp is not a
+# sukunda, and "tanka" is also a coin. The app matches short terms (up to 5 letters) as whole words only.
 SYNONYM_GROUPS = [
     # Places & polities
     ["nepal", "nipal", "nepaul", "नेपाल", "नेपाली"],
@@ -391,44 +447,62 @@ SYNONYM_GROUPS = [
     ["newar", "newari", "nepal bhasa", "nepalbhasa", "नेवार", "नेवारी", "नेपालभाषा"],
     ["licchavi", "lichhavi", "lichchhavi", "लिच्छवि"],
     ["malla", "मल्ल"],
-    ["shah", "gorkha", "gurkha", "शाह", "गोर्खा"],
+    ["shah", "शाह"],
+    ["gorkha", "gurkha", "ghurka", "goorkha", "गोर्खा"],
     ["tamang", "तामाङ"],
     ["sherpa", "शेर्पा"],
     ["gurung", "गुरुङ"],
     ["tharu", "थारू", "थारु"],
     ["magar", "मगर"],
     ["limbu", "लिम्बू"],
-    ["rai", "kirat", "राई", "किरात"],
+    ["rai", "राई"],
+    ["kirat", "kirati", "kiranti", "किरात"],
     # Deities & iconography
     ["avalokiteshvara", "avalokitesvara", "lokeshvara", "lokesvara", "lokeswor", "padmapani", "karunamaya", "machhindranath", "matsyendranath", "अवलोकितेश्वर", "लोकेश्वर", "पद्मपाणि", "करुणामय", "मच्छिन्द्रनाथ", "बुंगद्यः"],
-    ["tara", "sitatara", "syamatara", "vasudhara", "तारा", "हरित तारा", "श्वेत तारा", "वसुधारा"],
-    ["buddha", "shakyamuni", "sakyamuni", "gautama", "बुद्ध", "शाक्यमुनि"],
+    ["tara", "sitatara", "syamatara", "shyamatara", "तारा", "हरित तारा", "श्वेत तारा"],
+    ["vasudhara", "वसुधारा"],
+    ["buddha", "बुद्ध"],
+    ["shakyamuni", "sakyamuni", "gautama", "शाक्यमुनि"],
     ["maitreya", "मैत्रेय"],
     ["manjushri", "manjusri", "मञ्जुश्री"],
     ["vajrapani", "वज्रपाणि"],
     ["vajrasattva", "वज्रसत्त्व"],
-    ["vajrayogini", "vajravarahi", "dakini", "वज्रयोगिनी", "बज्रयोगिनी", "वज्रवाराही", "डाकिनी"],
-    ["chakrasamvara", "samvara", "hevajra", "चक्रसंवर", "हेवज्र"],
-    ["vishnu", "visnu", "narayana", "sridhara", "garuda", "विष्णु", "नारायण", "श्रीधर", "गरुड"],
+    ["vajrayogini", "वज्रयोगिनी", "बज्रयोगिनी"],
+    ["vajravarahi", "वज्रवाराही"],
+    ["dakini", "डाकिनी"],
+    ["chakrasamvara", "samvara", "चक्रसंवर"],
+    ["hevajra", "हेवज्र"],
+    ["vishnu", "visnu", "narayana", "sridhara", "shridhara", "विष्णु", "नारायण", "श्रीधर"],
+    ["garuda", "गरुड"],
     ["lakshmi-narayana", "lakshmi narayana", "laxmi narayan", "लक्ष्मीनारायण"],
     ["uma-maheshvara", "uma maheshvara", "uma mahesvara", "uma-mahesvara", "shiva parvati", "उमामहेश्वर", "उमा महेश्वर"],
     ["shiva", "siva", "mahadeva", "महेश्वर", "शिव", "महादेव"],
-    ["bhairava", "bhairav", "bhairab", "mahakala", "भैरव", "महाकाल"],
-    ["durga", "mahishasuramardini", "mahisasuramardini", "chamunda", "kumari", "दुर्गा", "महिषासुरमर्दिनी", "चामुण्डा", "कुमारी"],
+    ["bhairava", "bhairav", "bhairab", "भैरव"],
+    ["mahakala", "महाकाल"],
+    ["durga", "mahishasuramardini", "mahisasuramardini", "दुर्गा", "महिषासुरमर्दिनी"],
+    ["chamunda", "चामुण्डा"],
+    ["kumari", "कुमारी"],
     ["ganesha", "ganesh", "ganapati", "vinayaka", "गणेश", "गणपति", "विनायक"],
     ["indra", "इन्द्र"],
     ["surya", "सूर्य"],
     ["kubera", "jambhala", "कुबेर", "जम्भल"],
     ["dipankara", "दिपंकर", "दीपंकर"],
-    ["pancharaksha", "pancaraksha", "prajnaparamita", "पञ्चरक्षा", "प्रज्ञापारमिता"],
+    ["pancharaksha", "pancaraksha", "पञ्चरक्षा"],
+    ["prajnaparamita", "प्रज्ञापारमिता"],
     # Object types & materials
-    ["paubha", "thangka", "tanka", "पौभा", "थाङ्का"],
+    ["paubha", "thangka", "thanka", "पौभा", "थाङ्का"],
     ["torana", "tympanum", "तोरण"],
-    ["tundal", "strut", "salabhanjika", "shalabhanjika", "टुँडाल", "शालभञ्जिका"],
+    ["tundal", "tunal", "strut", "टुँडाल"],
+    ["salabhanjika", "shalabhanjika", "शालभञ्जिका"],
     ["chaitya", "stupa", "चैत्य", "स्तूप"],
     ["singing bowl", "bol chantant"],
-    ["kukri", "khukuri", "खुुकुरी", "खुकुरी"],
-    ["sukunda", "butter lamp", "सुकुन्दा"],
+    ["kukri", "khukuri", "khukri", "खुकुरी"],
+    ["sukunda", "सुकुन्दा"],
+    ["coin", "सिक्का"],
+    ["manuscript", "पाण्डुलिपि"],
+    ["mask", "मुखौटा", "मुकुण्डो"],
+    ["photograph", "तस्बिर", "फोटो"],
+    ["sculpture", "statue", "figure", "मूर्ति"],
     ["vajra", "dorje", "वज्र"],
     ["ghanta", "ritual bell", "घण्टा"],
     ["mukut", "priest crown", "vajracharya crown", "tiare", "मुकुट"],

@@ -15,6 +15,9 @@ Run:  python3 scripts/harvest_smithsonian.py            (default units)
 import json, re, sys, pathlib, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from harvest_store import settle_file
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
@@ -25,6 +28,7 @@ DEFAULT_UNITS = ["fsg", "nmaa", "fsa", "naa", "hsfa", "nmnhanthro", "cfchfolklif
 UNITS = sys.argv[1:] or DEFAULT_UNITS
 TERMS = re.compile(rb"nepal|kathmandu|katmandu|bhaktapur|lalitpur|patan, |newar|gurkha|gorkha|sherpa|nipal", re.I)
 FILES = [f"{i:02x}.txt" for i in range(256)]
+failed = []
 
 
 def scan(unit_file):
@@ -37,6 +41,7 @@ def scan(unit_file):
                     hits.append(json.loads(line))
     except Exception as e:
         print(f"  ! {unit}/{fname}: {e}", file=sys.stderr)
+        failed.append(f"{unit}/{fname}")
     return hits
 
 
@@ -48,8 +53,6 @@ with ThreadPoolExecutor(16) as ex:
         if i % 256 == 0:
             print(f"  {UNITS[i // 256 - 1]} done, {len(found)} candidate records so far")
 
-with open(RAW / "smithsonian.json", "w", encoding="utf-8") as _f:
-    json.dump(found, _f, ensure_ascii=False)
 print("candidates:", len(found))
 
 # ---------------------------------------------------------------- normalise
@@ -122,7 +125,9 @@ for r in found:
         "matchBasis": "Nepal in place/culture/title" if strength == "strong" else "Nepal mentioned only in notes or citations — check",
         "strength": strength})
 
-with open(ROOT / "data" / "smithsonian_objects.json", "w", encoding="utf-8") as _f:
-    json.dump(out, _f, indent=1, ensure_ascii=False)
+problem = f"{len(failed)} of {len(jobs)} dataset files did not load" if failed else ""
+if sys.argv[1:]:
+    problem = "run on chosen units only"  # a partial scan must not replace the full one
+out = settle_file("Smithsonian Open Access", out, "smithsonian_objects.json", problem, found, "smithsonian.json")
 from collections import Counter
 print(Counter((o["source"], o["strength"]) for o in out))

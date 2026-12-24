@@ -2,20 +2,24 @@
 
 ### विदेशमा रहेका नेपाली सम्पदा
 
-A static, searchable catalogue of **8,133 Nepalese objects, manuscripts, photographs and archival records** held across **32 collections** outside Nepal, built from institutional open data and permitted exports, with hand-curated archival finding aids, interactive provenance insights, and a sourced repatriation tracker.
+**Live site: <https://prazg.github.io/Nepal_Heritage_Catalogue/>**
 
-Works completely offline (even opened directly via `file://` from disk) and on GitHub Pages with **zero runtime dependencies, zero tracking, and zero runtime costs**.
+A static, searchable catalogue of more than **8,200 Nepalese objects, manuscripts, photographs and archival records** held outside Nepal, built from museums' open data and permitted exports, with archival finding aids entered by hand and a sourced repatriation tracker. Exact counts are in [`data/catalogue_summary.json`](data/catalogue_summary.json).
+
+The site has no server, no tracking and no runtime dependencies. Fonts, data and copies of openly licensed pictures are served with the page, and it also opens from disk (`index.html`) without a connection. Pictures that may only be shown from a museum's own server need a connection.
+
+Sister sites: [Nepal Living Heritage](https://prazg.github.io/Nepal_Living_Heritage/), on the places these objects come from, and [Nepal Open Observatory](https://prazg.github.io/Nepal_Open_Observatory/).
 
 ---
 
-## Features
+## What it does
 
-- **Smart multilingual & script-agnostic search** — search in English, Nepali Devanagari (`पाटन`, `भक्तपुर`, `तारा`, `अवलोकितेश्वर`, `पौभा`, `भैरव`), Sanskrit IAST diacritics (`Avalokiteśvara`, `Gaṇḍavyūha`, `Mañjuśrī`), French (`Katmandou`, `bol chantant`), or local/historic names (`Patan` ↔ `Lalitpur` ↔ `Yala`; `Bhaktapur` ↔ `Bhadgaon` ↔ `Khwopa`), with typo-tolerant suggestions and an instant exact-match toggle.
-- **Historical & South Asian calendar normalisation** — free-text dates are bucketed across `Pre-1st c. (BCE)` through `21st c.`, handling prehistoric BCE finds, French `siècle` labels, and standalone **Nepal Sambat / Newar Samvat** (+880 CE), **Vikram Samvat** (−57 CE), and **Saka Samvat** (+78 CE) dates.
-- **Harmonised 16-category taxonomy** — maps 500+ raw museum object-type strings (and untyped records) into 16 consistent categories while preserving each institution's original classification on the detail card.
-- **Interactive Insights & filtered exports** — explore chronological timelines, collection openness, categories, and recurring named collectors/donors in published credit lines; export any filtered slice to CSV or JSON in one click.
-- **Deep-linkable object cards, citations & related objects** — every object has a shareable `#object=<id>` permalink, one-click academic citation copy, keyboard navigation (`←` / `→`), bidirectional links with the Repatriation tracker, and content-based **Related objects across collections**.
-- **AI & researcher ready** — includes [`llms.txt`](llms.txt), Schema.org `Dataset` JSON-LD, [`data/provenance_report.json`](data/provenance_report.json), [`data/catalogue_summary.json`](data/catalogue_summary.json), and an optional build-time Gemini enrichment CLI (`scripts/ai_enrich.py`).
+- **Search in several languages.** English, Nepali (`पाटन`, `तारा`, `थाङ्का`), Sanskrit with or without diacritics, and older place names (`Patan`, `Lalitpur`, `Yala`). Short words match whole words, so `rai` does not find "portrait". The rules are in [`assets/search.js`](assets/search.js), the names in `SYNONYM_GROUPS` in [`scripts/common.py`](scripts/common.py).
+- **Dates.** Free-text dates become periods, including BCE, French `siècle`, Nepal Sambat (+880), Vikram Samvat (−57) and Saka (+78). A range is filed under its first century.
+- **Categories.** More than 500 museum terms map to 16 classes. The museum's own term decides, and stays on the record.
+- **Repatriation.** Returns, claims, thefts and halted sales, each with its sources and, for returns, where the object is now. A second list shows records that have left a museum's own data.
+- **Insights and exports.** Counts by collection, period, category and collector; any filtered view downloads as CSV or JSON.
+- **Permanent links.** Each record has an address (`#object=<id>`), a citation to copy and related objects in other museums.
 
 ---
 
@@ -31,10 +35,11 @@ export HARVARD_API_KEY=your-key
 python3 scripts/harvest.py               # AIC, Met, Cleveland, V&A, Wellcome, Harvard
 python3 scripts/harvest_mia.py           # Minneapolis Institute of Art (open search API)
 python3 scripts/harvest_rijksmuseum.py   # Rijksmuseum Linked Art Search API
-python3 scripts/harvest_wikidata.py      # Wikidata SPARQL (non-overlapping museums worldwide)
+python3 scripts/harvest_wikidata.py      # Wikidata SPARQL (museums not read directly)
 python3 scripts/harvest_rubin.py         # Rubin Museum via WordPress API + object pages (~3 min)
 python3 scripts/harvest_lacma.py         # LACMA via collections.lacma.org (~1 min)
-python3 scripts/harvest_smithsonian.py   # Streams Smithsonian Open Access S3 bucket (~10–15 min)
+python3 scripts/harvest_smithsonian.py   # Streams about 3 GB of the Smithsonian Open Access bucket (~15–40 min)
+python3 scripts/refresh_summary.py       # What came, what went, and which museum did not answer
 
 # 2. Optional: download max-480px copies of openly licensed images (requires Pillow)
 python3 scripts/fetch_thumbnails.py
@@ -49,7 +54,30 @@ python3 scripts/validate_data.py
 python3 -m unittest discover -s tests -v
 ```
 
-APIs change without notice. If a harvester fails, check that institution's current API documentation before editing the script.
+To refresh one source only: `python3 scripts/harvest.py met` (or `aic`, `cleveland`, `vam`, `wellcome`, `harvard`).
+
+### When a museum does not answer
+
+APIs change without notice. The Met retired its old search address on 1 October 2026, and the refresh of 1 December then dropped all 227 Met records and failed. Since then every harvester goes through [`scripts/harvest_store.py`](scripts/harvest_store.py):
+
+- a source that fails, stops early or returns fewer than 90% of its last records keeps its last good copy;
+- `data/harvest_log.json` records when each source was last checked and last updated, and any problem;
+- every record that appears or disappears is logged. A disappearance can mean a return, a sale, a merged record or a moved page. Once looked into, add it to `withdrawn` in `data/curated.json` with a reason and a link.
+
+`validate_data.py` also has a minimum count for each museum.
+
+### Automatic refresh
+
+`.github/workflows/refresh-data.yml` runs on the 1st of each month for all sources, and every Monday for the V&A and Harvard. It opens a pull request; nothing is published until you merge it. GitHub must be allowed to open pull requests: *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests*. Harvard also needs a `HARVARD_API_KEY` secret.
+
+### Terms that limit storage
+
+| Source | Term | What it means here |
+|---|---|---|
+| Harvard Art Museums | API content may not be stored for more than two weeks without written permission | The copy here dates from 16 September 2026. Refresh it with a key at least every two weeks, ask for permission, or remove it |
+| Victoria and Albert Museum | API content may not be stored for more than four weeks | Merge the weekly refresh |
+
+Both were read on 24 December 2026.
 
 ---
 
@@ -58,12 +86,12 @@ APIs change without notice. If a harvester fails, check that institution's curre
 | File | Contents |
 |---|---|
 | `data.js` | Generated static bundle loaded by `index.html` — **do not edit by hand** |
-| `all_objects.json`, `objects.csv` | Complete normalised dataset across all 32 collections (8,133 records) |
+| `all_objects.json`, `objects.csv` | All records, in one format |
 | `objects.json` | Records harvested by `scripts/harvest.py` (AIC, Met, Cleveland, V&A, Wellcome, Harvard) |
 | `smithsonian_objects.json`, `bm_objects.json`, `ashmolean_objects.json`, `rubin_objects.json`, `aam_objects.json`, `lacma_objects.json`, `joconde_objects.json`, `mia_objects.json`, `rijksmuseum_objects.json`, `wikidata_objects.json`, `manual_objects.json` | Normalised per-source object files merged by `build_data.py` |
-| `curated.json` | Archival collections, institutional profiles, and sourced repatriation entries |
+| `curated.json` | Entered by hand: archival collections, institution profiles, repatriation entries, records withdrawn by museums |
 | `settings.json` | Per-institution `live_images` switches and documented permission basis |
-| `harvest_log.json` | Harvest date and Met object IDs that returned `404` |
+| `harvest_log.json` | When each source was last read, any problem, and every record that came or went |
 | `thumbs.json` | Map of record ID to self-hosted thumbnail path (`images/thumbs/...`) |
 | `catalogue_summary.json` | Generated counts by collection, country, period, category, and repatriation status |
 | `provenance_report.json` | Generated cross-reference audit between museum records, collectors/donors, and claims |
@@ -76,7 +104,7 @@ APIs change without notice. If a harvester fails, check that institution's curre
 | Institution | Endpoint / Source | Selection rule |
 |---|---|---|
 | Art Institute of Chicago | `api.artic.edu/api/v1/artworks/search` | `place_of_origin` matches Nepal, Kathmandu, Patan, Bhaktapur or Lalitpur |
-| Metropolitan Museum of Art | `collectionapi.metmuseum.org/public/collection/v1` | `geoLocation=Nepal` |
+| Metropolitan Museum of Art | `collectionapi.metmuseum.org/public/collection` (`v1.1/search`, `v1/objects`) | `geoLocation=Nepal` |
 | Cleveland Museum of Art | `openaccess-api.clevelandart.org/api/artworks/` | `culture=Nepal`, kept only if culture names Nepal |
 | Victoria and Albert Museum | `api.vam.ac.uk/v2` | `q_place_name=Nepal` |
 | Wellcome Collection | `api.wellcomecollection.org/catalogue/v2/works` | keyword `Nepal`; weak matches flagged |
@@ -89,8 +117,8 @@ APIs change without notice. If a harvester fails, check that institution's curre
 | Ashmolean Museum, Oxford | Collections Online CSV + item JSON (`scripts/import_ashmolean.py`, `enrich_ashmolean.py`) | Place or period names Nepal/Licchavi/Malla (strong) |
 | French museums (Joconde) | `pop.culture.gouv.fr` / `data.gouv.fr` (`scripts/import_joconde.py`) | Nepal in school or place fields across 8 French museums |
 | Minneapolis Institute of Art | `search.artsmia.org` (`scripts/harvest_mia.py`) | Open search API for Nepal, Kathmandu Valley cities & Newar culture |
-| Rijksmuseum | `data.rijksmuseum.nl/search/collection` (`scripts/harvest_rijksmuseum.py`) | Linked Art Search API records associated with Nepal |
-| Wikidata (other collections) | `query.wikidata.org/sparql` (`scripts/harvest_wikidata.py`) | Origin/creation/discovery in Nepal or Newar/Licchavi culture, excluding directly harvested museums |
+| Rijksmuseum | `data.rijksmuseum.nl/search/collection` (`scripts/harvest_rijksmuseum.py`) | Titles and descriptions naming Nepal, Kathmandu or the Malla dynasty, in Dutch or English |
+| Wikidata (other collections) | `query.wikidata.org/sparql` (`scripts/harvest_wikidata.py`) | Origin, creation or discovery in Nepal, or Newar or Licchavi culture, in museums not read directly |
 
 ### British Museum records
 
@@ -112,21 +140,26 @@ French museum records are drawn from **Joconde** (Licence Ouverte 2.0, Ministèr
 
 ## Live images (one switch per institution)
 
-Some images are shown directly from the holding institution's own server and are **never copied** into this repository. Each non-CC0 live source is controlled by an explicit switch in [`data/settings.json`](data/settings.json) under `live_images`, with the basis for display recorded alongside it:
+Some images are shown from the holding institution's own server and are **never copied** into this repository. Every source whose images are not openly licensed has a switch in [`data/settings.json`](data/settings.json) under `live_images`, with the basis written beside it:
 
-| Key | Institution | Default | Basis recorded in `data/settings.json` |
+| Key | Institution | On | Basis |
 |---|---|---|---|
-| `ashmolean` | Ashmolean Museum, Oxford | `true` | Written permission confirmed (Ashmolean Picture Library, 21 Sep 2026) |
-| `rubin` | Rubin Museum of Himalayan Art | `true` | Website terms permit limited non-commercial educational use with citation |
-| `joconde` | French museums (POP / Joconde) | `true` | Permission confirmed with Joconde rights holders (21 Sep 2026); `DIFFU=non` excluded |
-| `guimet` | Musée Guimet / RMN-Grand Palais | `true` | Permission confirmed with Guimet / RMN-Grand Palais (21 Sep 2026) |
+| `ashmolean` | Ashmolean Museum, Oxford | yes | Written permission (Ashmolean Picture Library, 21 Sep 2026) |
+| `rubin` | Rubin Museum of Himalayan Art | yes | Website terms allow limited non-commercial educational use with citation |
+| `joconde` | French museums (POP / Joconde) | yes | Permission from the rights holders (21 Sep 2026); `DIFFU=non` excluded |
+| `guimet` | Musée Guimet / RMN-Grand Palais | yes | Permission (21 Sep 2026) |
+| `bm` | British Museum | yes | CC BY-NC-SA 4.0, and the Museum's permission |
+| `vam` | Victoria and Albert Museum | yes | Terms allow non-commercial use of V&A-owned content, with credit, from the API's image address |
+| `harvard` | Harvard Art Museums | yes | API terms allow non-commercial display from Harvard's address where `imagepermissionlevel` is 0 |
+| `lacma_rights_reserved` | LACMA, 22 images | **no** | Marked rights reserved; no permission recorded |
+| `wellcome_in_copyright` | Wellcome Collection, 3 images | **no** | Marked in copyright; no permission recorded |
 
 Set `"on": false` in `data/settings.json` and rerun `python3 scripts/build_data.py` to disable live images for any source immediately.
 
 ## Self-hosted open-licence thumbnails
 
-- `images/thumbs/<source>/` holds small (max 480 px) copies of **openly licensed images only**: Met Open Access, Cleveland, Smithsonian Open Access (all CC0), Wellcome images marked Public Domain Mark / CC0 / CC BY 4.0, and LACMA public-domain works.
-- Thumbnails are split into one folder per source (`met/`, `cma/`, `wc/`, `si/`, `lacma/`) because GitHub's web interface displays at most 1,000 files per directory; sources exceeding 900 thumbnails split automatically into 16 MD5-prefix subfolders (`scripts/thumbpaths.py`).
+- `images/thumbs/<source>/` holds small (max 480 px) copies of **openly licensed images only**: Met Open Access, Cleveland, Smithsonian Open Access (all CC0), Wellcome images marked Public Domain Mark / CC0 / CC BY 4.0, and the public-domain works of LACMA, the Minneapolis Institute of Art and the Rijksmuseum.
+- Thumbnails are split into one folder per source (`met/`, `cma/`, `wc/`, `si/`, `lacma/`, `mia/`, `rijks/`) because GitHub's web interface displays at most 1,000 files per directory; sources exceeding 900 thumbnails split automatically into 16 MD5-prefix subfolders (`scripts/thumbpaths.py`).
 - Art Institute of Chicago's IIIF server returns `403` with `Cross-Origin-Resource-Policy: same-origin`, so Chicago cards display the API's tiny `lqip` colour preview and link to the museum record.
 
 ---
@@ -139,5 +172,7 @@ Set `"on": false` in `data/settings.json` and rerun `python3 scripts/build_data.
 - Never commit API keys (`HARVARD_API_KEY`, `GEMINI_API_KEY`). `.gitignore` excludes `.env` files automatically.
 
 ## Adding a repatriation link to an object
+
+Two labels are used. "Return requested" (id also in `CLAIMED`) needs a source that reports a request for that object. "Listed as stolen" is for objects that the Nepal Heritage Recovery Campaign lists as Found Heritage, which means matched to a record of theft, not claimed.
 
 Edit `CLAIM_LINKS` in `scripts/build_data.py`, then run `python3 scripts/build_data.py` and `python3 scripts/validate_data.py`. Only add a link when a published source identifies that exact object.

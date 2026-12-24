@@ -8,7 +8,7 @@
   const INITIAL_SOURCES_SHOWN = 12;
   const TABS = ["objects", "insights", "archives", "institutions", "repatriation", "about"];
 
-  if (!D) {
+  if (!D || !window.CatalogueSearch) {
     $("#main").innerHTML = '<p class="empty">The data file did not load. Run <code>python3 scripts/build_data.py</code> to create <code>data/data.js</code>.</p>';
     return;
   }
@@ -19,33 +19,9 @@
     if (dr) dr.removeAttribute("open");
   }
 
-  // ---------- diacritic folding & multilingual synonym engine ----------
-  function fold(str) {
-    if (!str) return "";
-    let s = String(str).toLowerCase()
-      .replace(/ś|ṣ/g, "sh")
-      .replace(/ñ/g, "ny")
-      .replace(/ṛ|ṝ/g, "ri")
-      .replace(/ḷ/g, "li")
-      .replace(/ṁ|ṃ/g, "m")
-      .replace(/ḥ/g, "h")
-      .replace(/æ/g, "ae")
-      .replace(/œ/g, "oe");
-    if (s.normalize) {
-      // Strip Latin combining diacritics while keeping Devanagari (\u0900-\u097F) intact
-      s = s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
-    }
-    return s;
-  }
-
-  const SYNONYM_MAP = new Map();
-  (D.synonyms || []).forEach((group) => {
-    const normGroup = [...new Set(group.flatMap((t) => [t.toLowerCase(), fold(t)]).filter(Boolean))];
-    normGroup.forEach((term) => {
-      const prev = SYNONYM_MAP.get(term) || [];
-      SYNONYM_MAP.set(term, [...new Set([...prev, ...normGroup])]);
-    });
-  });
+  // ---------- search rules (assets/search.js) ----------
+  const { words, haystack, has, matches } = window.CatalogueSearch;
+  const search = window.CatalogueSearch.create(D.synonyms);
 
   // ---------- precompute ----------
   const bySource = {};
@@ -68,32 +44,24 @@
     o._i = i;
     ObjectById.set(o.id, o);
     if (o.url) ObjectByUrl.set(o.url.replace(/\/$/, ""), o);
-    const rawText = [
-      o.id, o.title, o.title_ne, o.date, o.category, o.type, o.medium,
-      o.place, o.accession, o.credit, o.provenance, o.description, o.source,
-      (o.tags || []).join(" "), (o.actors || []).join(" "),
-    ].filter(Boolean).join(" ");
-    const low = rawText.toLowerCase();
-    const fld = fold(rawText);
-    o._hay = low === fld ? low : low + " " + fld;
+    o._title = haystack(o.title, o.title_ne);
+    o._what = haystack(o.type, o.place, o.accession, o.tags || []);
+    o._hay = o._title + o._what + haystack(o.id, o.date, o.medium, o.credit, o.provenance, o.description, o.source, o.actors || []);
 
     // Build lightweight vocabulary for typo suggestions & similarity
-    const sigWords = fold([o.title, o.place, o.category, o.type, o.medium, (o.actors || []).join(" ")].join(" "))
-      .split(/[^a-z0-9\u0900-\u097f]+/)
+    const sigWords = words([o.title, o.place, o.category, o.type, o.medium, (o.actors || []).join(" ")].join(" "))
+      .split(" ")
       .filter((w) => w.length >= 4 && !STOP_WORDS.has(w) && !/^\d+$/.test(w));
     o._terms = [...new Set(sigWords)];
     o._terms.forEach((w) => vocabCounts.set(w, (vocabCounts.get(w) || 0) + 1));
   });
 
-  SYNONYM_MAP.forEach((_, k) => {
+  search.synonyms.forEach((_, k) => {
     if (k.length >= 4 && !k.includes(" ")) vocabCounts.set(k, (vocabCounts.get(k) || 0) + 5);
   });
   const VOCAB = [...vocabCounts.entries()].filter(([, n]) => n >= 2).map(([w]) => w);
 
-  const hayOf = (obj) => {
-    const raw = Object.values(obj).flat().join(" ");
-    return raw.toLowerCase() + " " + fold(raw);
-  };
+  const hayOf = (obj) => haystack(Object.values(obj).flat());
   D.archives.forEach((a) => (a._hay = hayOf(a)));
   D.repatriation.forEach((r) => (r._hay = hayOf(r)));
   D.institutions.forEach((r) => (r._hay = hayOf(r)));
@@ -119,42 +87,15 @@
   let currentModalObj = null;
 
   // ---------- query parsing, synonym expansion & typo suggestions ----------
-  function parseQueryGroups() {
-    const q = state.q.trim();
-    if (!q) return { groups: [], expandedTerms: [] };
-    const rawTokens = q.toLowerCase().split(/\s+/).filter(Boolean);
-    const expandedSet = new Set();
-    const groups = rawTokens.map((tok) => {
-      const fTok = fold(tok);
-      const base = [...new Set([tok, fTok].filter(Boolean))];
-      if (!state.smart) return base;
-      const syns = new Set(base);
-      base.forEach((b) => {
-        const direct = SYNONYM_MAP.get(b);
-        if (direct) direct.forEach((x) => { syns.add(x); if (x !== tok && x !== fTok) expandedSet.add(x); });
-      });
-      return [...syns];
-    });
-    // Also check multi-word phrase synonym (e.g. "singing bowl", "uma maheshvara")
-    if (state.smart && rawTokens.length >= 2) {
-      const phrase = fold(q);
-      const pSyns = SYNONYM_MAP.get(phrase);
-      if (pSyns) {
-        pSyns.forEach((x) => { if (x !== phrase) expandedSet.add(x); });
-        return {
-          groups: [[q.toLowerCase(), phrase, ...pSyns]],
-          expandedTerms: [...expandedSet],
-        };
-      }
-    }
-    return { groups, expandedTerms: [...expandedSet] };
-  }
+  let activeQuery = search.parse("", true);
+  const matchQ = (hay) => matches(hay, activeQuery);
 
-  let activeQuery = { groups: [], expandedTerms: [] };
-
-  function matchQ(hay) {
-    if (!activeQuery.groups.length) return true;
-    return activeQuery.groups.every((alts) => alts.some((term) => hay.includes(term)));
+  // Name first, then what and where it is, then everything else.
+  function relevance(o) {
+    let score = 0;
+    for (const alts of activeQuery.groups) score += has(o._title, alts) ? 4 : has(o._what, alts) ? 2 : 0;
+    if (o._title.includes(` ${activeQuery.text} `)) score += 2;
+    return score + (hasPicture(o) ? 0.5 : 0);
   }
 
   function editDistance(a, b) {
@@ -177,9 +118,9 @@
   }
 
   function suggestCorrections(query) {
-    const words = fold(query).split(/\s+/).filter((w) => w.length >= 4);
-    if (!words.length) return [];
-    const target = words[0];
+    const typed = words(query).split(" ").filter((w) => w.length >= 4);
+    if (!typed.length) return [];
+    const target = typed[0];
     const scored = [];
     for (const cand of VOCAB) {
       if (cand === target) continue;
@@ -195,7 +136,8 @@
   const fmt = (n) => Number(n || 0).toLocaleString("en-GB");
   const STRONG_TOTAL = D.objects.filter((o) => o.strength !== "weak").length;
   const WEAK_TOTAL = D.objects.length - STRONG_TOTAL;
-  $("#stamp").textContent = `${fmt(D.objects.length)} records across ${SOURCE_ORDER.length} collections, gathered from museum open APIs, the Smithsonian Open Access dataset, Joconde, Wikidata and collection exports used with permission. Last updated ${D.built}. Figures change as institutions update their catalogues.`;
+  const HOLDERS = new Set(D.objects.filter((o) => o.strength !== "weak").map((o) => o.source)).size;
+  $("#stamp").textContent = `${fmt(D.objects.length)} records across ${HOLDERS} collections, gathered from museum open APIs, the Smithsonian Open Access dataset, Joconde, Wikidata and collection exports used with permission. Built ${D.built}; each museum's own date is under Institutions.`;
 
   // ---------- filter controls ----------
   function renderSourceCheckboxes() {
@@ -208,7 +150,7 @@
       toggleBtn.hidden = false;
       toggleBtn.textContent = state.showAllSources
         ? "Show fewer collections"
-        : `Show all ${SOURCE_ORDER.length} collections`;
+        : "Show all collections";
     } else {
       toggleBtn.hidden = true;
     }
@@ -265,6 +207,10 @@
       (!state.prov || o.provenance) &&
       (!state.claim || o.claim) &&
       matchQ(o._hay));
+    if (state.sort === "rel") list = activeQuery.groups.length
+      ? list.map((o) => [relevance(o), o]).sort((a, b) => b[0] - a[0] || a[1]._mix - b[1]._mix).map((x) => x[1])
+      : list.sort((a, b) => a._mix - b._mix);
+    if (state.sort === "source") list = list.slice().sort((a, b) => a._i - b._i);
     if (state.sort === "old") list = list.slice().sort(sortYearAsc);
     if (state.sort === "new") list = list.slice().sort(sortYearDesc);
     if (state.sort === "title") list = list.slice().sort((a, b) => a.title.localeCompare(b.title));
@@ -278,13 +224,35 @@
     const list = preferLarge ? [remote, o.thumb] : [o.thumb, remote];
     return list.filter(Boolean);
   }
+  const hasPicture = (o) => imageSources(o).length > 0;
+
+  // Default order: one illustrated record from each kind of object in each museum, then the next one of each,
+  // so the first screen shows the range of the catalogue instead of one museum's list.
+  (function mixRecords() {
+    const seen = new Map();
+    const kinds = new Map();
+    const keyed = D.objects.map((o) => {
+      const kind = `${o.source}|${o.category}`;
+      if (!kinds.has(o.source)) kinds.set(o.source, new Map());
+      const ofSource = kinds.get(o.source);
+      if (!ofSource.has(o.category)) ofSource.set(o.category, ofSource.size);
+      const shown = hasPicture(o) && o.strength !== "weak";
+      const nth = seen.get(kind + shown) || 0;
+      seen.set(kind + shown, nth + 1);
+      const nearby = o.thumb ? 0 : o.openImage ? 1 : 2; // pictures kept here load fastest
+      return [shown ? 0 : 1, nth, nearby, ofSource.get(o.category), SOURCE_ORDER.indexOf(o.source), o];
+    });
+    keyed.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2] || a[3] - b[3] || a[4] - b[4]);
+    keyed.forEach((k, i) => (k[5]._mix = i));
+  })();
+
   function placeholder(o) {
     if (o.lqip) {
       return `<span class="lqip" style="background-image:url('${esc(o.lqip)}')" aria-hidden="true"></span>
         <span class="noimg over">Colour preview only. The museum&#39;s image server currently refuses display on other websites — view at source</span>`;
     }
     if (o.image || o.thumb) return `<span class="noimg">Image did not load — view at source</span>`;
-    return `<span class="noimg">No open image in this record — view at source</span>`;
+    return `<span class="noimg">No picture that can be shown here — view at source</span>`;
   }
   window.__nextImg = function (img) {
     const rest = JSON.parse(img.dataset.rest || "[]");
@@ -309,7 +277,7 @@
       <div class="thumb">${imgTag(o, false)}</div>
       <h3>${esc(o.title)}</h3>
       <p class="meta">${esc(o.date || "Undated")}<br>${esc(o.source)}</p>
-      ${o.claim ? '<span class="flag claim">Repatriation claim</span>' : ""}
+      ${o.claim ? `<span class="flag claim">${o.claimed ? "Return requested" : "Listed as stolen"}</span>` : ""}
     </button></li>`;
   }
 
@@ -502,7 +470,7 @@
     $("#insights-body").innerHTML = `
       <div class="kpi-strip">
         <div class="kpi"><div class="num">${fmt(STRONG_TOTAL)}</div><div class="lbl">Strong Nepal records (${fmt(D.objects.length)} incl. weak)</div></div>
-        <div class="kpi green"><div class="num">${fmt(SOURCE_ORDER.length)}</div><div class="lbl">Holding collections outside Nepal</div></div>
+        <div class="kpi green"><div class="num">${fmt(HOLDERS)}</div><div class="lbl">Holding collections outside Nepal</div></div>
         <div class="kpi green"><div class="num">${fmt(openCount)}</div><div class="lbl">Openly licensed images</div></div>
         <div class="kpi gold"><div class="num">${fmt(provCount)}</div><div class="lbl">Records with published provenance</div></div>
         <div class="kpi red"><div class="num">${fmt(D.repatriation.length)}</div><div class="lbl">Sourced repatriation entries</div></div>
@@ -586,10 +554,21 @@
     return bySource[r.name] || 0;
   }
 
+  const DATE_KEYS = {
+    "Smithsonian Institution": "Smithsonian Open Access",
+    "Musée Guimet": "Musée Guimet",
+    "Asian Art Museum, San Francisco": "Asian Art Museum, San Francisco",
+  };
+  function lastRead(r) {
+    const e = (D.sourceDates || {})[DATE_KEYS[r.name] || r.name];
+    if (!e || !e.updated) return "";
+    return `<br><span class="no">${e.status === "kept" ? "Last refresh failed; data" : "Data"} from ${esc(e.updated)}</span>`;
+  }
+
   function renderInstitutions() {
     const list = D.institutions.filter((r) => matchQ(r._hay));
     $('[data-count="institutions"]').textContent = `(${list.length})`;
-    $("#inst-table tbody").innerHTML = list.map((r) => {
+    $("#inst-table tbody").innerHTML = !list.length ? `<tr><td colspan="6">No institutions match “${esc(state.q)}”.</td></tr>` : list.map((r) => {
       const n = countForInstitution(r);
       const canFilter = bySource[r.name] > 0;
       const countCell = n > 0
@@ -599,7 +578,7 @@
         : '<span class="no">Not harvested</span>';
       return `<tr>
         <td data-l="Institution">${esc(r.name)}<br><span class="no">${esc(r.country)}</span></td>
-        <td data-l="Records here">${countCell}</td>
+        <td data-l="Records here">${countCell}${n > 0 ? lastRead(r) : ""}</td>
         <td data-l="Access">${esc(r.access)}</td><td data-l="Reuse terms">${esc(r.licence)}</td><td data-l="Notes">${esc(r.notes)}</td>
         <td data-l="Links">
           ${r.web ? `<a href="${esc(r.web)}" target="_blank" rel="noopener">Institution</a>` : ""}
@@ -610,10 +589,18 @@
   }
 
   // ---------- repatriation ----------
-  const STATUSES = ["All", "Returned", "Agreed, not returned", "Claimed", "Auction halted"];
-  $("#statusfilter").innerHTML = STATUSES.map((s) => `<button type="button" aria-pressed="${s === "All"}" data-s="${esc(s)}">${esc(s)}</button>`).join("");
+  const STATUSES = ["All", "Returned", "Back in place", "Claimed", "Listed as stolen", "Auction halted"];
+  const inStatus = (r, s) => s === "All" || (s === "Back in place" ? !!r.back : r.status.startsWith(s));
+  $("#statusfilter").innerHTML = STATUSES.map((s) =>
+    `<button type="button" aria-pressed="${s === "All"}" data-s="${esc(s)}">${esc(s)} <span class="n">${D.repatriation.filter((r) => inStatus(r, s)).length}</span></button>`).join("");
+
+  const totals = D.repatriationTotals;
+  if (totals) {
+    $("#repat-total").innerHTML = `<a href="${esc(totals.source)}" target="_blank" rel="noopener">The Rising Nepal</a> reported in ${esc(totals.asOf)} that ${fmt(totals.fromAllCountries)} objects had been returned from all countries, ${fmt(totals.fromUnitedStates)} of them from the United States. The list here covers only cases with a published source that names the object; one entry can hold several.`;
+  }
 
   function safeHost(u) {
+    if (u.includes("web.archive.org")) return "web.archive.org";
     try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; }
   }
 
@@ -626,15 +613,17 @@
   }
 
   function renderClaims() {
-    const list = D.repatriation.filter((r) => (state.status === "All" || r.status.startsWith(state.status)) && matchQ(r._hay));
+    const list = D.repatriation.filter((r) => inStatus(r, state.status) && matchQ(r._hay));
     $('[data-count="repatriation"]').textContent = `(${list.length})`;
     $("#claim-list").innerHTML = list.length ? list.map((r) => {
       const linkedObj = findLinkedCatalogueObject(r);
+      const place = /^(not stated|original location unknown)$/i.test(r.origin) ? "" : `From ${esc(r.origin)}. `;
       return `<li data-s="${esc(r.status)}">
         <div><div class="st">${esc(r.status)}</div><div class="yr">${esc(r.year)}</div></div>
         <div><h3>${esc(r.object)}</h3>
           <p class="who">${esc(r.holder)}</p>
-          <p>${/^not stated$/i.test(r.origin) ? "" : `From ${esc(r.origin)}. `}${esc(r.detail)}</p>
+          <p>${place}${esc(r.detail)}</p>
+          ${r.now && r.now !== "Not stated" ? `<p class="now${r.back ? " back" : ""}"><strong>Now:</strong> ${esc(r.now)}.</p>` : ""}
           <p class="srcs">Sources: ${(r.sources || []).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(safeHost(u))}</a>`).join("")}</p>
           ${linkedObj ? `<button type="button" class="cat-jump" data-open-id="${esc(linkedObj.id)}">View object in catalogue (${esc(linkedObj.accession || linkedObj.id)}) →</button>` : ""}
         </div>
@@ -642,22 +631,60 @@
     }).join("") : `<li class="empty">No entries match.</li>`;
   }
 
+  // Records that a museum has taken out of its own data
+  (function renderWithdrawn() {
+    const rows = [...(D.withdrawn || []), ...(D.changes || []).map((c) => ({
+      ...c, date: `Noticed ${c.date}`, reason: "No longer in the museum's data; the reason has not been looked into",
+    }))];
+    $("#withdrawn").innerHTML = rows.map((w) => `<tr>
+      <td data-l="Object">${esc(w.title)}${w.accession ? `<br><span class="no">${esc(w.accession)}</span>` : ""}</td>
+      <td data-l="Museum">${esc(w.source)}</td>
+      <td data-l="When">${esc(w.date || "Not stated")}</td>
+      <td data-l="What the museum says">${esc(w.reason)}${w.url ? ` <a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(safeHost(w.url))}</a>` : ""}</td>
+    </tr>`).join("");
+  })();
+
   // ---------- about ----------
+  const openPictures = D.objects.filter((o) => o.openImage && (o.image || o.thumb)).length;
   $("#about").innerHTML = `
     <h2>What this is</h2>
-    <p>A starting catalogue of Nepalese material held outside Nepal, built from data that institutions publish openly or allow to be exported for non-commercial research, plus hand-entered archival collections and a repatriation tracker drawn from published reporting. It is incomplete by design: several major holders still do not publish machine-readable open data.</p>
-    <h2>How records were selected &amp; normalised</h2>
-    <p>Each harvested record carries a “Why listed” note. Art Institute of Chicago: place of origin names Nepal or a Kathmandu Valley city. Met: the API&#39;s <code>geoLocation=Nepal</code> filter. Cleveland: culture field contains Nepal. V&amp;A: place name Nepal. Minneapolis Institute of Art: open search API records naming Nepal, Kathmandu Valley cities or Newar culture. Rijksmuseum: Linked Art Search API records associated with Nepal (including a Malla-dynasty royal portrait). Smithsonian: records from the CC0 Open Access dataset on AWS whose place, culture or title names Nepal or a Kathmandu Valley city; records that only mention Nepal in notes or citations are marked weak. French museums: records from Joconde, the national catalogue of the Musées de France (Licence Ouverte 2.0, Ministère de la Culture), where Nepal appears in the school or place-of-creation fields, plus Musée Guimet highlights and Wikidata entries. British Museum: records exported from its collection search with the Museum&#39;s permission; they are licensed CC BY-NC-SA 4.0 (© The Trustees of the British Museum) and marked on each record. Ashmolean: its Collections Online CSV export enriched with item credit and IIIF image links. Rubin Museum: objects grouped under &#39;Nepalese Regions&#39;, read via its public WordPress API and object pages. Asian Art Museum, San Francisco: a search for Place of Origin Nepal in its Himalayan Art department, saved from a browser because the site uses a bot challenge. LACMA: records from collections.lacma.org searched for Nepal and Nepalese place names. Harvard: place ID for Nepal plus culture ID for Nepalese, merged. Wikidata: CC0 SPARQL query surfacing Nepalese holdings in institutions not otherwise harvested here (such as San Diego Museum of Art, Museum aan de Stroom, Khalili Collections, Museum of Oriental Art Turin and Royal College of Music). Wellcome: keyword search, with records lacking a Nepalese term in title or place marked weak and hidden by default.</p>
-    <p>Period buckets are derived automatically from free-text dates (converting BCE prehistoric dates, French <code>siècle</code> labels, and standalone Nepal Sambat / Vikram Samvat / Saka dates) and remain approximate. Object categories group over 500 institutional type labels into 16 consistent classes while keeping each museum&#39;s original term on the object detail card.</p>
-    <h2>Smart search &amp; offline provenance tools</h2>
-    <p>Search runs entirely in your browser with zero external requests or tracking. When smart search is enabled, queries automatically match across English, Nepali Devanagari (e.g. <code>पाटन</code>, <code>तारा</code>, <code>भैरव</code>), Sanskrit IAST diacritics (e.g. <code>Avalokiteśvara</code>, <code>Gaṇḍavyūha</code>), and historic/local place names (<code>Patan</code> ↔ <code>Lalitpur</code> ↔ <code>Yala</code>; <code>Bhaktapur</code> ↔ <code>Bhadgaon</code> ↔ <code>Khwopa</code>).</p>
-    <h2>Reuse terms &amp; caveats</h2>
-    <p>Terms differ by institution and sometimes by record; each object card states its <code>Data terms</code>. The Met search index returned ${D.metMissing.length} object IDs whose records now return “not found”: ${D.metMissing.map(esc).join(", ")}. They may have been deaccessioned, repatriated or merged.</p>
-    <p>Provenance text is reproduced as published by each museum. An absence of provenance, or a clean-looking provenance, is not evidence that an object left Nepal lawfully. Equally, appearing in this catalogue says nothing about an object&#39;s legal status. Major collections such as the Museum of Fine Arts, Boston remain listed under Institutions for manual search where full open exports are not yet available.</p>
-    <h2>Images</h2>
-    <p>Openly licensed images from the Met, Cleveland, Wellcome, the Smithsonian and LACMA (public-domain works) are served as small copies stored with this catalogue, with Minneapolis Institute of Art, Rijksmuseum and Wikimedia Commons open-licence images served directly under their open terms. V&amp;A, Harvard, British Museum, Ashmolean (with permission), Rubin (under educational terms), Joconde and Musée Guimet images are shown live from the institutions&#39; own servers and never copied into this repository. The Art Institute of Chicago&#39;s image server blocks cross-site embedding, so Chicago records show the API&#39;s colour preview and link to the museum page.</p>
-    <h2>Downloads &amp; machine-readable files</h2>
-    <p><a href="data/objects.csv">objects.csv</a> (complete flat table, ${fmt(D.objects.length)} rows), <a href="data/all_objects.json">all_objects.json</a> (complete normalised JSON), <a href="data/curated.json">curated.json</a> (archives, institutions, repatriation), <a href="data/catalogue_summary.json">catalogue_summary.json</a> (summary statistics), <a href="data/provenance_report.json">provenance_report.json</a> (automated provenance &amp; claim audit), and <a href="llms.txt">llms.txt</a>. Built ${esc(D.built)}.</p>`;
+    <p>A catalogue of Nepalese material held outside Nepal, built from data that institutions publish openly or allow to be exported for non-commercial research, plus archival collections entered by hand and a repatriation tracker drawn from published reports. It is not complete: several major holders publish no open data.</p>
+    <p>It has two sister sites: <a href="https://prazg.github.io/Nepal_Living_Heritage/">Nepal Living Heritage</a>, on the monuments, shrines and traditions that these objects come from, including returned images now back in their shrines, and <a href="https://prazg.github.io/Nepal_Open_Observatory/">Nepal Open Observatory</a>, on the country's land, weather and wildlife.</p>
+
+    <h2>How records were chosen</h2>
+    <p>Each record carries a “Why listed” note. Records that name Nepal only in their notes, or whose place is something else, are marked weak and hidden unless you ask for them.</p>
+    <dl class="how">
+      <dt>Art Institute of Chicago</dt><dd>Place of origin names Nepal or a Kathmandu Valley city.</dd>
+      <dt>Metropolitan Museum of Art</dt><dd>The API's <code>geoLocation=Nepal</code> filter.</dd>
+      <dt>Cleveland Museum of Art</dt><dd>Culture field names Nepal.</dd>
+      <dt>Victoria and Albert Museum</dt><dd>Place name Nepal.</dd>
+      <dt>Harvard Art Museums</dt><dd>Place Nepal and culture Nepalese, merged.</dd>
+      <dt>Wellcome Collection</dt><dd>Keyword search; weak unless the title or place names Nepal.</dd>
+      <dt>Minneapolis Institute of Art</dt><dd>Records naming Nepal, a Valley city or Newar culture.</dd>
+      <dt>Rijksmuseum</dt><dd>Titles and descriptions that name Nepal, Kathmandu or the Malla dynasty, in Dutch or English.</dd>
+      <dt>LACMA</dt><dd>Searches of collections.lacma.org for Nepal and Nepalese place names.</dd>
+      <dt>Smithsonian</dt><dd>Open Access dataset; place, culture or title names Nepal or a Valley city.</dd>
+      <dt>Rubin Museum</dt><dd>Objects grouped under “Nepalese Regions”.</dd>
+      <dt>British Museum</dt><dd>Export of its collection search, used with the Museum's permission. CC BY-NC-SA 4.0, © The Trustees of the British Museum.</dd>
+      <dt>Ashmolean Museum</dt><dd>Export from Collections Online, with credit lines and image links added.</dd>
+      <dt>Asian Art Museum, San Francisco</dt><dd>Place of Origin Nepal in the Himalayan Art department, saved from a browser.</dd>
+      <dt>French museums</dt><dd>Joconde, the national catalogue of the Musées de France (Licence Ouverte 2.0), where the school or place of creation names Nepal; Musée Guimet highlights entered by hand.</dd>
+      <dt>Other museums</dt><dd>Wikidata items made or found in Nepal and held by a museum not read directly here.</dd>
+    </dl>
+    <p>Periods are worked out from each museum's free-text date, including BCE dates, French <code>siècle</code> and Nepal Sambat, Vikram Samvat or Saka years. A range such as “10th–14th century” is filed under its first century. Categories group more than 500 museum terms into ${D.categories.length} classes; the museum's own term stays on the record.</p>
+
+    <h2>Search</h2>
+    <p>Search runs in your browser; nothing you type is sent anywhere. It ignores diacritics (<code>Avalokiteśvara</code>, <code>Avalokitesvara</code>) and, with smart search on, also matches other names for the same thing in English, Nepali and Sanskrit: <code>पाटन</code>, Patan, Lalitpur and Yala, or <code>थाङ्का</code>, thangka and paubha. Short words match whole words only.</p>
+
+    <h2>Provenance and legal status</h2>
+    <p>Provenance text is copied as each museum publishes it. Missing provenance, or a clean-looking one, is not evidence that an object left Nepal lawfully; and being listed here says nothing about an object's legal status. “Return requested” means that a published source reports a request for that object. “Listed as stolen” means that the Nepal Heritage Recovery Campaign has matched it to a record of theft; it is not a finding by a court or by the museum.</p>
+
+    <h2>Terms and pictures</h2>
+    <p>Terms differ by institution and sometimes by record; each record states its own. ${fmt(openPictures)} records have an openly licensed picture (CC0, public domain or CC BY). Those from the Met, Cleveland, Wellcome, Minneapolis, the Rijksmuseum, the Smithsonian and LACMA are small copies kept with this catalogue. Those on Wikimedia Commons load from there.</p>
+    <p>Pictures from the V&amp;A, Harvard, the British Museum, the Ashmolean, the Rubin, Joconde and the Musée Guimet are not openly licensed. They are shown from each museum's server, with credit, under its terms or its permission, and are never copied. Your browser asks those servers for them as it would on the museum's own site. Pictures that a museum marks as in copyright or rights reserved are not shown. The Art Institute of Chicago's image server refuses to serve other websites, so its records show a colour preview and a link.</p>
+
+    <h2>Downloads</h2>
+    <p><a href="data/objects.csv">objects.csv</a> (flat table, ${fmt(D.objects.length)} rows), <a href="data/all_objects.json">all_objects.json</a> (all records), <a href="data/curated.json">curated.json</a> (archives, institutions, repatriation), <a href="data/catalogue_summary.json">catalogue_summary.json</a> (counts), <a href="data/provenance_report.json">provenance_report.json</a> (provenance and claim checks), <a href="data/harvest_log.json">harvest_log.json</a> (when each museum was read, and which records came and went) and <a href="llms.txt">llms.txt</a>. Built ${esc(D.built)}.</p>`;
 
   // ---------- export current filtered view ----------
   function downloadBlob(filename, content, mime) {
@@ -671,7 +698,7 @@
   }
 
   $("#export-json").addEventListener("click", () => {
-    const clean = currentFiltered.map(({ _i, _hay, _terms, ...rest }) => rest);
+    const clean = currentFiltered.map((o) => Object.fromEntries(Object.entries(o).filter(([k]) => !k.startsWith("_"))));
     downloadBlob(`nepal_heritage_filtered_${clean.length}.json`, JSON.stringify(clean, null, 2), "application/json;charset=utf-8");
   });
 
@@ -739,7 +766,7 @@
 
   // ---------- events ----------
   function renderAll() {
-    activeQuery = parseQueryGroups();
+    activeQuery = search.parse(state.q, state.smart);
     renderSearchMeta();
     renderObjects();
     renderArchives();
@@ -756,6 +783,15 @@
       state.shown = PAGE;
       renderAll();
     }, 140);
+  });
+
+  $(".search-hint").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-try]");
+    if (!b) return;
+    $("#q").value = b.dataset.try;
+    state.q = b.dataset.try;
+    state.shown = PAGE;
+    renderAll();
   });
 
   $("#q-clear").addEventListener("click", () => {

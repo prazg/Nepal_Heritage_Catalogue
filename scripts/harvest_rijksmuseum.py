@@ -17,13 +17,14 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from common import century_bucket, write_json
+from common import century_bucket
+from harvest_store import settle_file
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "nepal-heritage-abroad-catalogue/1.0 (non-commercial research)", "Accept": "application/ld+json, application/json"}
-NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|bhadgaon|lalitpur|patan|newar\w*|licchavi|malla)\b", re.I)
+NEPAL = re.compile(r"\b(nepal\w*|kathmandu|katmandu|bhaktapur|bhadgaon|lalitpur|patan|newar(?!k)\w*|licchavi|malla)\b", re.I)
 
 
 def get_json(url: str):
@@ -40,14 +41,23 @@ def get_json(url: str):
             time.sleep(1.5 * (attempt + 1))
 
 
+def one(x):
+    """Linked Art gives some properties as an object and sometimes as a list of them."""
+    return (x[0] if x else {}) if isinstance(x, list) else (x or {})
+
+
 uris = []
 seen = set()
-for param in ("place=Nepal", "description=Nepal", "description=Kathmandu"):
+problem = ""
+# `place` is no longer an accepted parameter (24 Dec 2026), so search titles and descriptions
+for param in ("title=Nepal", "description=Nepal", "description=Nepalees", "description=Nepalese",
+              "title=Kathmandu", "description=Kathmandu", "description=Malla-dynastie"):
     page_url = f"https://data.rijksmuseum.nl/search/collection?{param}"
     pages = 0
     while page_url and pages < 5:
         doc = get_json(page_url)
         if not doc:
+            problem = f"the search for {param} failed"
             break
         for it in doc.get("orderedItems") or []:
             u = it.get("id") if isinstance(it, dict) else ""
@@ -68,65 +78,83 @@ for u in uris[:250]:
     d = get_json(u)
     if d and d.get("id"):
         raw_items.append(d)
+if len(raw_items) < len(uris[:250]):
+    problem = problem or f"{len(uris[:250]) - len(raw_items)} of {len(uris[:250])} item records did not load"
 
-write_json(RAW / "rijksmuseum.json", raw_items)
+AAT = "http://vocab.getty.edu/aat/"
+OBJECT_NUMBER, ENGLISH = AAT + "300312355", AAT + "300388277"
+CREDIT, PROVENANCE, SIZE = AAT + "300026687", AAT + "300444174", AAT + "300435430"
+PUBLIC_DOMAIN = "https://creativecommons.org/publicdomain/"
+
+
+def label(x):
+    """The museum's English name for a type, material or place, else its Dutch name."""
+    notation = x.get("notation") or []
+    names = {n.get("@language"): n.get("@value") for n in ([notation] if isinstance(notation, dict) else notation)}
+    return names.get("en") or names.get("nl") or x.get("_label") or next(
+        (n.get("content") for n in x.get("identified_by") or [] if n.get("type") == "Name"), "") or ""
+
+
+def classes(x):
+    return {c.get("id") for c in x.get("classified_as") or [] if isinstance(c, dict)}
+
+
+def image_of(d):
+    """(IIIF address, rights) for the object's picture, following object -> visual item -> digital file."""
+    shown = one(d.get("shows"))
+    item = get_json(shown["id"]) if shown.get("id") else None
+    if not item:
+        return "", ""
+    rights = next((c.get("id", "") for r in item.get("subject_to") or [] for c in r.get("classified_as") or []), "")
+    if not rights.startswith(PUBLIC_DOMAIN):
+        return "", rights
+    for dig in item.get("digitally_shown_by") or []:
+        time.sleep(0.15)
+        for ap in (get_json(dig["id"]) or {}).get("access_point") or []:
+            if "/full/max/" in ap.get("id", ""):
+                return ap["id"].replace("/full/max/", "/full/!600,600/"), rights
+    return "", rights
+
 
 objects = []
 for d in raw_items:
     rid = d.get("id", "").rsplit("/", 1)[-1]
-    titles = []
-    acc = ""
-    for ident in d.get("identified_by") or []:
-        t = ident.get("type")
-        c = (ident.get("content") or "").strip()
-        if not c:
-            continue
-        if t == "Name":
-            titles.append(c)
-        elif t == "Identifier" and not acc:
-            acc = c
-    title = titles[0] if titles else (d.get("_label") or "Untitled")
+    idents = d.get("identified_by") or []
+    acc = next((i["content"] for i in idents if i.get("type") == "Identifier" and OBJECT_NUMBER in classes(i)), "")
+    names = [i for i in idents if i.get("type") == "Name" and i.get("content")]
+    english = [n for n in names if ENGLISH in {l.get("id") for l in n.get("language") or []}]
+    title = ((english or names or [{}])[0].get("content") or d.get("_label") or "Untitled").strip()
 
-    prod = d.get("produced_by") or {}
-    ts = prod.get("timespan") or {}
-    date_str = ""
-    for nm in ts.get("identified_by") or []:
-        if nm.get("content"):
-            date_str = nm["content"].strip()
-            break
+    prod = one(d.get("produced_by"))
+    parts = [prod] + [x for x in prod.get("part") or [] if isinstance(x, dict)]
+    ts = one(prod.get("timespan"))
+    date_str = next((n["content"].strip() for n in ts.get("identified_by") or [] if n.get("content")), "")
     if not date_str and ts.get("begin_of_the_begin"):
         date_str = str(ts["begin_of_the_begin"])[:4]
 
-    places = [p.get("_label", "") for p in (prod.get("took_place_at") or []) if isinstance(p, dict) and p.get("_label")]
-    types = [c.get("_label", "") for c in (d.get("classified_as") or []) if isinstance(c, dict) and c.get("_label")]
-    mats = [m.get("_label", "") for m in (d.get("made_of") or []) if isinstance(m, dict) and m.get("_label")]
+    places = list(dict.fromkeys(filter(None, (label(x) for pt in parts for x in pt.get("took_place_at") or [] if isinstance(x, dict)))))
+    types = list(dict.fromkeys(filter(None, (label(c) for c in d.get("classified_as") or [] if isinstance(c, dict)))))
+    mats = list(dict.fromkeys(filter(None, (label(m) for m in d.get("made_of") or [] if isinstance(m, dict)))))
 
-    descs, credits = [], []
+    descs, credits, history = [], [], []
     for ref in d.get("referred_to_by") or []:
-        c = (ref.get("content") or "").strip()
+        c = re.sub(r"\s+", " ", ref.get("content") or "").strip()
         if not c:
             continue
-        cls = json.dumps(ref.get("classified_as") or []).lower()
-        if "credit" in cls or "acquisition" in cls:
-            credits.append(c)
-        else:
+        in_english = ENGLISH in {l.get("id") for l in ref.get("language") or []}
+        if CREDIT in classes(ref):
+            credits.insert(0, c) if in_english else credits.append(c)
+        elif PROVENANCE in classes(ref):
+            history.insert(0, c) if in_english else history.append(c)
+        elif SIZE not in classes(ref):
             descs.append(c)
 
-    img_url = ""
-    for rep in d.get("shows") or d.get("representation") or []:
-        if isinstance(rep, dict):
-            for dig in rep.get("digitally_shown_by") or []:
-                for ap in dig.get("access_point") or []:
-                    if ap.get("id", "").startswith("http"):
-                        img_url = ap["id"]
-                        break
-
-    web_url = f"https://www.rijksmuseum.nl/en/collection/{urllib.parse.quote(acc)}" if acc else d.get("id", "")
     place_str = "; ".join(places)
-    all_blob = " ".join([title, place_str, " ".join(descs)])
-    if not NEPAL.search(all_blob):
+    if not NEPAL.search(" ".join([title, place_str, " ".join(descs)])):
         continue
     strong = bool(NEPAL.search(place_str) or NEPAL.search(title))
+    time.sleep(0.15)
+    img_url, rights = image_of(d)
 
     objects.append({
         "source": "Rijksmuseum",
@@ -135,21 +163,22 @@ for d in raw_items:
         "title": title[:300],
         "date": date_str,
         "century": century_bucket(date_str),
-        "type": "; ".join(types[:2]),
+        "type": "; ".join(types[:3]),
         "medium": "; ".join(mats[:3]),
-        "place": place_str or "Nepal (associated)",
+        "place": place_str or ("Nepal (named in title)" if strong else ""),
         "accession": acc,
-        "credit": "; ".join(credits)[:400],
-        "provenance": "",
+        "credit": credits[0][:400] if credits else "",
+        "provenance": re.sub(r"\{Note RMA\.\}", "", history[0])[:900] if history else "",
         "description": " ".join(descs)[:400],
         "image": img_url,
         "openImage": bool(img_url),
-        "url": web_url,
-        "dataLicence": "CC0 1.0 (Rijksmuseum Open Data)",
+        "url": f"https://www.rijksmuseum.nl/en/collection/{urllib.parse.quote(acc)}" if acc else d.get("id", ""),
+        "dataLicence": "CC0 1.0 (Rijksmuseum data); " + ("public-domain image" if img_url else
+                       "image in copyright, not shown" if rights and not rights.startswith(PUBLIC_DOMAIN) else "no image published"),
         "matchBasis": f"Rijksmuseum place/title: {place_str or title[:60]}" if strong else "Nepal mentioned in description — check",
         "strength": "strong" if strong else "weak",
     })
 
-write_json(ROOT / "data" / "rijksmuseum_objects.json", objects)
+objects = settle_file("Rijksmuseum", objects, "rijksmuseum_objects.json", problem, raw_items, "rijksmuseum.json")
 from collections import Counter
 print(f"Rijksmuseum: {len(objects)} objects; {Counter(o['strength'] for o in objects)}; open images: {sum(o['openImage'] for o in objects)}")

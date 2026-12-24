@@ -17,7 +17,7 @@
   "openImage": true,
   "url": "https://www.khalilicollections.org/collections/islamic-art/khalili-collection-islamic-art-turban-crown-jly1071/",
   "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -26,7 +26,7 @@
   "id": "wd-Q126871085",
   "title": "Vajravarahi",
   "date": "1400",
-  "century": "14th c.",
+  "century": "15th c.",
   "type": "sculpture",
   "medium": "bronze",
   "place": "Nepal",
@@ -38,7 +38,28 @@
   "openImage": false,
   "url": "https://www.maotorino.it/it/archivio-catalogo/vajravarahi/",
   "dataLicence": "CC0 (Wikidata)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
+  "strength": "strong"
+ },
+ {
+  "source": "Linden Museum",
+  "country": "Germany",
+  "id": "wd-Q126910208",
+  "title": "Bodhisattva Avalokiteśvara",
+  "date": "2000",
+  "century": "21st c.",
+  "type": "sculpture",
+  "medium": "bronze",
+  "place": "Nepal",
+  "accession": "SA 36799 S",
+  "credit": "Catalogued via Wikidata (Q126910208)",
+  "provenance": "",
+  "description": "sculpture from Dolpo",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bodhisattva%20Avalokitesvara%2C%20Dolpo%2C%20northwest%20Nepal%20or%20southwest%20Tibet%2C%2013th-14th%20century%20AD%2C%20bronze%20-%20Linden-Museum%20-%20Stuttgart%2C%20Germany%20-%20DSC03657.jpg?width=600",
+  "openImage": true,
+  "url": "https://www.wikidata.org/entity/Q126910208",
+  "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -47,7 +68,7 @@
   "id": "wd-Q18713957",
   "title": "Raja Surendra Vikram Shah at the age of 15 with his prime minister",
   "date": "1800",
-  "century": "18th c.",
+  "century": "19th c.",
   "type": "painting; watercolor painting",
   "medium": "gold; watercolor paint; paper",
   "place": "Nepal",
@@ -59,7 +80,7 @@
   "openImage": true,
   "url": "http://www.sdmart.org/collections/Asia/item/1990.174",
   "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -68,7 +89,7 @@
   "id": "wd-Q42765487",
   "title": "Kartrikā-MA 211",
   "date": "1900",
-  "century": "19th c.",
+  "century": "20th c.",
   "type": "Kartika",
   "medium": "quartz",
   "place": "Nepal",
@@ -80,7 +101,7 @@
   "openImage": true,
   "url": "https://www.wikidata.org/entity/Q42765487",
   "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -101,7 +122,7 @@
   "openImage": true,
   "url": "https://www.wikidata.org/entity/Q42898375",
   "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -122,7 +143,7 @@
   "openImage": true,
   "url": "http://search.mas.be/details/collect/115545",
   "dataLicence": "Metadata CC0 (Wikidata); image via Wikimedia Commons (open licence)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -143,7 +164,7 @@
   "openImage": false,
   "url": "http://museumcollections.rcm.ac.uk/collection/Details/collect/1824",
   "dataLicence": "CC0 (Wikidata)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  },
  {
@@ -152,7 +173,7 @@
   "id": "wd-Q91804712",
   "title": "Vishnu",
   "date": "1600",
-  "century": "16th c.",
+  "century": "17th c.",
   "type": "sculpture",
   "medium": "copper; gold",
   "place": "Nepal",
@@ -164,7 +185,7 @@
   "openImage": false,
   "url": "https://www.wikidata.org/entity/Q91804712",
   "dataLicence": "CC0 (Wikidata)",
-  "matchBasis": "Wikidata: country of origin / creation or discovery place in Nepal, or Newar/Licchavi culture",
+  "matchBasis": "Wikidata: country of origin, or place of creation or discovery, in Nepal; or Newar or Licchavi culture",
   "strength": "strong"
  }
 ]
