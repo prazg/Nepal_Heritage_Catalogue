@@ -1,58 +1,59 @@
 {
- "harvested": "2026-12-24",
+ "harvested": "2027-01-01",
  "sources": {
   "Art Institute of Chicago": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 84
   },
   "Metropolitan Museum of Art": {
-   "checked": "2026-12-24",
-   "status": "updated",
+   "checked": "2027-01-01",
+   "status": "kept",
    "records": 227,
-   "updated": "2026-12-24"
+   "updated": "2026-12-24",
+   "problem": "HTTP 403 from https://collectionapi.metmuseum.org/public/collection/v1/objects/39117"
   },
   "Cleveland Museum of Art": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 459
   },
   "Victoria and Albert Museum": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 666
   },
   "Minneapolis Institute of Art": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 68
   },
   "Rijksmuseum": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
    "records": 63,
-   "updated": "2026-12-24"
+   "updated": "2027-01-01"
   },
   "Wikidata (other collections)": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
    "records": 9,
-   "updated": "2026-12-24"
+   "updated": "2027-01-01"
   },
   "Rubin Museum of Himalayan Art": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
-   "records": 83
+   "updated": "2027-01-01",
+   "records": 80
   },
   "Wellcome Collection": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 395
   },
   "British Museum": {
@@ -92,15 +93,15 @@
    "records": 116
   },
   "Smithsonian Open Access": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 1272
   },
   "Los Angeles County Museum of Art": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "status": "updated",
-   "updated": "2026-12-24",
+   "updated": "2027-01-01",
    "records": 861
   }
  },
@@ -865,6 +866,36 @@
    "title": "Bodhisattva Avalokiteśvara",
    "accession": "SA 36799 S",
    "url": "https://www.wikidata.org/entity/Q126910208",
+   "strength": "strong"
+  },
+  {
+   "date": "2027-01-01",
+   "change": "disappeared",
+   "source": "Rubin Museum of Himalayan Art",
+   "id": "rubin-c2006-66-631",
+   "title": "Goddess Shri or Lakshmi",
+   "accession": "C2006.66.631",
+   "url": "https://rubinmuseum.org/collection/c2006-66-631/",
+   "strength": "strong"
+  },
+  {
+   "date": "2027-01-01",
+   "change": "disappeared",
+   "source": "Rubin Museum of Himalayan Art",
+   "id": "rubin-c2006-66-655",
+   "title": "Flying Celestial Figure",
+   "accession": "C2006.66.655",
+   "url": "https://rubinmuseum.org/collection/c2006-66-655/",
+   "strength": "strong"
+  },
+  {
+   "date": "2027-01-01",
+   "change": "disappeared",
+   "source": "Rubin Museum of Himalayan Art",
+   "id": "rubin-sc2018-1-9",
+   "title": "Padmasambhava with Consorts",
+   "accession": "SC2018.1.9",
+   "url": "https://rubinmuseum.org/collection/sc2018-1-9/",
    "strength": "strong"
   }
  ]

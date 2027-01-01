@@ -1,12 +1,12 @@
 # Nepal Heritage Catalogue (विदेशमा रहेका नेपाली सम्पदा)
 
-> A static, open-source, searchable catalogue of 8,204 Nepalese objects, manuscripts, photographs, and archival records held across 32 collections outside Nepal, built from institutional open data, museum exports used with permission, hand-curated archival finding aids, and a sourced repatriation tracker.
+> A static, open-source, searchable catalogue of 8,201 Nepalese objects, manuscripts, photographs, and archival records held across 32 collections outside Nepal, built from institutional open data, museum exports used with permission, hand-curated archival finding aids, and a sourced repatriation tracker.
 
-Last built: 2026-12-24
+Last built: 2027-01-01
 
 ## Key Datasets & Machine-Readable Endpoints
 
-- [data/all_objects.json](data/all_objects.json): Complete normalised object catalogue (8,204 records, UTF-8 JSON).
+- [data/all_objects.json](data/all_objects.json): Complete normalised object catalogue (8,201 records, UTF-8 JSON).
 - [data/objects.csv](data/objects.csv): Flat CSV export of all object records.
 - [data/curated.json](data/curated.json): Hand-curated archival collections (16), institutional access profiles (20), and sourced repatriation register (42 cases).
 - [data/catalogue_summary.json](data/catalogue_summary.json): Aggregate statistics by institution, country, period, category, and repatriation status.
@@ -39,8 +39,8 @@ Each object in `data/all_objects.json` and `window.NEPAL_DATA.objects` contains:
 - Smithsonian — Human Studies Film Archives: 95 records
 - Asian Art Museum, San Francisco: 92 records
 - Art Institute of Chicago: 84 records
-- Rubin Museum of Himalayan Art: 83 records
 - Ashmolean Museum, Oxford: 81 records
+- Rubin Museum of Himalayan Art: 80 records
 - Minneapolis Institute of Art: 68 records
 
 ## Ethical & Legal Caveats

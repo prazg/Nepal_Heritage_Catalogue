@@ -1,8 +1,8 @@
 {
   "note": "Automated cross-reference report generated from open museum metadata and published repatriation entries. Presence of a collector/donor name or unlinked accession match is a research pointer, not a statement on legal status.",
-  "totalObjects": 8204,
+  "totalObjects": 8201,
   "totalWithProvenance": 3776,
-  "totalWithCredit": 6639,
+  "totalWithCredit": 6636,
   "linkedClaimMatches": [
     {
       "id": "lacma-40129",
@@ -91,7 +91,7 @@
   "namedActorsInMetadata": [
     {
       "name": "Mary Shepherd Slusser",
-      "records": 568
+      "records": 567
     },
     {
       "name": "Nasli & Alice Heeramaneck",
@@ -255,14 +255,6 @@
       "withOpenImage": 81,
       "withAnyImage": 81
     },
-    "Rubin Museum of Himalayan Art": {
-      "total": 83,
-      "strong": 82,
-      "withProvenance": 0,
-      "withCredit": 83,
-      "withOpenImage": 0,
-      "withAnyImage": 83
-    },
     "Ashmolean Museum, Oxford": {
       "total": 81,
       "strong": 75,
@@ -270,6 +262,14 @@
       "withCredit": 81,
       "withOpenImage": 0,
       "withAnyImage": 43
+    },
+    "Rubin Museum of Himalayan Art": {
+      "total": 80,
+      "strong": 79,
+      "withProvenance": 0,
+      "withCredit": 80,
+      "withOpenImage": 0,
+      "withAnyImage": 80
     },
     "Minneapolis Institute of Art": {
       "total": 68,
